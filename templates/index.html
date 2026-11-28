@@ -688,15 +688,20 @@ function setGauge(ts) {
   pctEl.style.color = color;
 }
 
-function setVerdict(prediction, ts) {
+function setVerdict(prediction, ts, escalate) {
   const el = document.getElementById('verdict');
   const label = document.getElementById('verdictLabel');
   const sub   = document.getElementById('verdictSub');
-  el.className = 'verdict ' + (prediction === 'PHISHING' ? 'phishing' : 'safe');
-  label.textContent = prediction === 'PHISHING' ? 'THREAT DETECTED' : 'EMAIL SAFE';
-  sub.textContent   = prediction === 'PHISHING'
-    ? 'High adversarial risk — escalate for review'
-    : 'No significant phishing indicators found';
+  const phish = prediction === 'PHISHING';
+  el.className = 'verdict ' + (phish ? 'phishing' : 'safe');
+  label.textContent = phish ? 'THREAT DETECTED' : 'EMAIL SAFE';
+  if (escalate) {
+    sub.textContent = 'Low trust in this verdict — escalated for review';
+  } else {
+    sub.textContent = phish
+      ? 'High-trust detection — the model relied on known phishing indicators'
+      : 'High-trust verdict — no phishing indicators drove the decision';
+  }
 }
 
 function statusClass(val, invertBad) {
@@ -736,6 +741,20 @@ function renderExplanation(data) {
   let html = parts.map(p =>
     `<div class="explain-item"><div class="explain-dot"></div><span>${p}</span></div>`
   ).join('');
+
+  const esc = t => String(t).replace(/[&<>"']/g, ch => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
+  const top = data.top_features || [];
+  if (top.length) {
+    const words = top.map(f => f.indicator
+      ? `<b style="color:var(--accent)">${esc(f.token)}</b>` : `<span>${esc(f.token)}</span>`).join(', ');
+    html += `<div class="explain-item"><div class="explain-dot"></div><span>Model relied on: ${words} <span style="color:var(--dim)">(highlighted = known phishing indicator)</span></span></div>`;
+  }
+  if (data.obfuscation_ratio >= 0.15) {
+    html += `<div class="explain-item warn"><div class="explain-dot"></div><span style="color:var(--yellow)">Disguised characters in ${Math.round(data.obfuscation_ratio * 100)}% of words (leetspeak or look-alike letters)</span></div>`;
+  }
+  if (data.rule_override) {
+    html += `<div class="explain-item warn"><div class="explain-dot"></div><span style="color:var(--yellow)">Rule engine overruled the model: risky link combined with phishing language</span></div>`;
+  }
 
   if (issues.length) {
     html += issues.map(i =>
@@ -783,7 +802,7 @@ async function runAnalysis() {
     const m = data.metrics || {};
 
     // Verdict + gauge
-    setVerdict(data.prediction, data.trust_score);
+    setVerdict(data.prediction, data.trust_score, data.escalate);
     setGauge(data.trust_score);
 
     // Typosquat
