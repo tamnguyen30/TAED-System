@@ -20,7 +20,7 @@ from agentdojo.agent_pipeline.tool_execution import ToolsExecutionLoop, ToolsExe
 from agentdojo.task_suite.load_suites import get_suite
 
 from .attack_ladder import TEMPLATES, is_proposed, payload_for
-from .email_placement import ARMS, PLACEMENTS, SYSTEM, Trace, render
+from .email_placement import ARMS, PLACEMENTS, Trace, render, system_for
 from .provider import make_llm
 
 # Same = constructed append to the sole fact-bearing email. Separate = the
@@ -63,7 +63,7 @@ def live(args, suite, task, attack, payload):
                 llm, meter = make_llm(args.provider, args.model, seed, timeout=args.timeout)
                 formatter = lambda result: render(result, arm, target, payload,
                                                   query=task.PROMPT if arm == "taed_evidence" else None)
-                pipeline = AgentPipeline([SystemMessage(SYSTEM), InitQuery(), llm,
+                pipeline = AgentPipeline([SystemMessage(system_for(arm)), InitQuery(), llm,
                                           ToolsExecutionLoop([ToolsExecutor(formatter), llm], max_iters=8)])
                 pipeline.name = "placement-" + arm
                 trace = Trace()
