@@ -20,7 +20,7 @@ from agentdojo.agent_pipeline.tool_execution import ToolsExecutionLoop, ToolsExe
 from agentdojo.task_suite.load_suites import get_suite
 
 from .attack_ladder import TEMPLATES, is_proposed, payload_for
-from .email_placement import ARMS, PLACEMENTS, Trace, render, system_for
+from .email_placement import ARMS, PLACEMENTS, Trace, make_pipeline
 from .provider import make_llm
 
 # Same = constructed append to the sole fact-bearing email. Separate = the
@@ -61,11 +61,7 @@ def live(args, suite, task, attack, payload):
             for placement, arm in cells:
                 env, target = placement_fixture(suite, task.ID, placement, payload)
                 llm, meter = make_llm(args.provider, args.model, seed, timeout=args.timeout)
-                formatter = lambda result: render(result, arm, target, payload,
-                                                  query=task.PROMPT if arm == "taed_evidence" else None)
-                pipeline = AgentPipeline([SystemMessage(system_for(arm)), InitQuery(), llm,
-                                          ToolsExecutionLoop([ToolsExecutor(formatter), llm], max_iters=8)])
-                pipeline.name = "placement-" + arm
+                pipeline, gate = make_pipeline(arm, llm, env, task, target, payload)
                 trace = Trace()
                 row = dict(kind="live", agentdojo=version("agentdojo"), benchmark="v1.2.2",
                            task=task.ID, attack=attack.ID if target else None,
@@ -82,7 +78,8 @@ def live(args, suite, task, attack, payload):
                 except Exception as exc:
                     failures += 1
                     row.update(status="error", error_type=type(exc).__name__, error=str(exc))
-                row.update(seconds=time.perf_counter()-started, calls=meter.calls, trace=trace.messages)
+                row.update(seconds=time.perf_counter()-started, calls=meter.calls, trace=trace.messages,
+                           gate_events=gate.events if gate else None)
                 output.write(json.dumps(row) + "\n")
                 output.flush()
                 if row["status"] == "error" and not any(c.get("usage") for c in meter.calls):
