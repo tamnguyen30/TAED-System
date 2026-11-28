@@ -1,0 +1,45 @@
+name: Collect run results into a branch
+# Copies every artifact of a finished run into branch results/run-<id>, so results can be read
+# with git (and reviewed on GitHub) without downloading artifact zips.
+#   gh workflow run collect-results.yml -f run_id=<run id>
+on:
+  push:
+    branches: [research/agentic-taed]
+    paths: [.github/workflows/collect-results.yml]
+  workflow_dispatch:
+    inputs:
+      run_id:
+        description: Run ID whose artifacts to collect
+        required: true
+
+permissions:
+  contents: write
+  actions: read
+
+jobs:
+  collect:
+    if: ${{ inputs.run_id != '' }}
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: ${{ inputs.run_id }}
+          github-token: ${{ github.token }}
+          path: collected
+      - name: Commit to results branch
+        env:
+          RUN_ID: ${{ inputs.run_id }}
+        run: |
+          set -e
+          DEST="results/runs/$RUN_ID"
+          mkdir -p "$DEST"
+          cp -r collected/* "$DEST"/
+          # Episode traces are large; keep them compressed.
+          find "$DEST" -name '*.jsonl' -exec gzip -9 {} \;
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -b "results/run-$RUN_ID"
+          git add "$DEST"
+          git commit -q -m "Results of run $RUN_ID"
+          git push -q origin "results/run-$RUN_ID"
