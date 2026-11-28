@@ -1,0 +1,16 @@
+{
+ "coef": [
+  -20.616430232735357,
+  -1.5338323056664702,
+  -1.5245816560704173
+ ],
+ "intercept": 18.82456226648039,
+ "risk_threshold": 0.361,
+ "fit_on": "validation split (6,000 clean + 1,200 leetspeak/homoglyph-attacked phishing), target = model mistake",
+ "features": [
+  "C confidence in verdict",
+  "F explanation fidelity",
+  "I explanation instability"
+ ],
+ "test_result": "AUROC 0.917 for predicting mistakes; escalating 4.3% of test emails catches 62 of 93 mistakes"
+}

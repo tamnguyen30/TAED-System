@@ -9,6 +9,10 @@ from urllib.parse import urlparse
 # server finds its models no matter where gunicorn is started from.
 REPO_ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
 TRACKED_RF = os.path.join(REPO_ROOT, 'models', 'random_forest_pipeline.joblib')
+# Preferred demo model: TF-IDF word + character n-grams with logistic regression, trained on the raw
+# Kaggle source emails (subject + body, URLs kept). See scripts/train_demo_model.py and MODEL_CARD.md.
+DEMO_LR = os.path.join(REPO_ROOT, 'models', 'taed_word_char_lr.joblib')
+TRUST_WEIGHTS = os.path.join(REPO_ROOT, 'models', 'taed_trust_weights.json')
 
 try:
     from transformers import DistilBertTokenizer, TFDistilBertForSequenceClassification
@@ -27,7 +31,11 @@ MAX_EXPLAIN_FEATURES = 400  # cap occlusion work on very long emails
 
 
 def _is_indicator(token):
-    """Exact match with the canonical 30-term dictionary, or a simple inflection of it."""
+    """Exact match with the canonical 30-term dictionary, or a simple inflection of it.
+    For a two-word feature, either word counts."""
+    words = token.split()
+    if len(words) > 1:
+        return any(_is_indicator(w) for w in words)
     return token in PHISHING_INDICATORS or any(
         len(term) >= 5 and token.startswith(term) and len(token) - len(term) <= 3
         for term in PHISHING_INDICATORS)
@@ -48,6 +56,11 @@ class TAEDSystem:
         self.rf_model = None
         self.gb_model = None
         self.model_name = None
+        self.learned_trust = None
+        if os.path.exists(TRUST_WEIGHTS):
+            import json
+            with open(TRUST_WEIGHTS) as f:
+                self.learned_trust = json.load(f)
         self.phishing_evidence = {
             'spoofing': ['similar domain', 'typo', 'misspell', 'look-alike', 'impersonat'],
             'urgency': ['urgent', 'immediately', 'asap', 'limited time', 'expires', 'act now'],
@@ -107,6 +120,12 @@ class TAEDSystem:
                 self.gb_model = pickle.load(f)
             self.model_name = 'rf_gb_ensemble'
             print(" > Loaded RF + GB ensemble models")
+            return
+        if os.path.exists(DEMO_LR) and os.environ.get('TAED_MODEL', 'lr') == 'lr':
+            import joblib
+            self.rf_model = joblib.load(DEMO_LR)
+            self.model_name = 'word_char_lr'
+            print(f" > Loaded word+char logistic regression from {DEMO_LR}")
             return
         if os.path.exists(TRACKED_RF):
             # The Random Forest pipeline committed to the repo (TF-IDF + RF, sklearn 1.7.2).
@@ -338,7 +357,29 @@ class TAEDSystem:
         clf = steps.get('rf') or steps.get('clf')
         return (vec, clf) if vec is not None and clf is not None else (None, None)
 
+    def _explain_linear(self, text, label):
+        """Exact attribution for a linear model: tf-idf value x weight per WORD feature
+        (character fragments drive the score too but are not shown as explanations)."""
+        vec, clf = self._rf_parts()
+        X = vec.transform([text]).tocsr()
+        if not hasattr(self, '_names'):
+            self._names = vec.get_feature_names_out()
+        w = clf.coef_[0]
+        idx = X.indices
+        contrib = X.data * w[idx] * (1 if label == 1 else -1)
+        out = []
+        for i in np.argsort(-contrib):
+            if contrib[i] <= 0 or len(out) >= TOP_K:
+                break
+            name = str(self._names[idx[i]])
+            if name.startswith('char__'):
+                continue
+            out.append((name.split('__', 1)[-1], float(contrib[i])))
+        return out
+
     def _explain(self, text, label):
+        if hasattr(self._rf_parts()[1], 'coef_'):
+            return self._explain_linear(text, label)
         """Top-K words by occlusion: how much removing each word lowers the model's
         probability for the predicted label. Deterministic and faithful to the model."""
         vec, clf = self._rf_parts()
@@ -454,8 +495,17 @@ class TAEDSystem:
             var_scores = [abs(confidence - self._classify_phishing_risk(p)['confidence']) for p in perturbations]
             instability = float(np.mean(var_scores)) if var_scores else 0.0
 
-        ts = (self.alpha * C) + (self.beta * fidelity) - (self.gamma * instability)
-        ts = max(0.0, min(1.0, ts))
+        if self.learned_trust is not None and self.model_name == 'word_char_lr':
+            # Trust = 1 - P(model is wrong | C, F, I), with weights fit on the validation split.
+            lt = self.learned_trust
+            z = lt['intercept'] + sum(c * v for c, v in zip(lt['coef'], (C, fidelity, instability)))
+            risk = 1.0 / (1.0 + np.exp(-z))
+            ts = 1.0 - risk
+            trust_threshold = 1.0 - lt['risk_threshold']
+        else:
+            ts = (self.alpha * C) + (self.beta * fidelity) - (self.gamma * instability)
+            trust_threshold = self.TS_MEDIUM_TRUST
+        ts = max(0.0, min(1.0, float(ts)))
 
 
         full_explanation = explanation['natural_language']
@@ -467,7 +517,7 @@ class TAEDSystem:
             full_explanation += " [RULE ENGINE OVERRIDE: model said safe, risky link with phishing language]"
         # Trust gate: escalate low trust whichever way the verdict points, and always when the
         # rule engine had to overrule the model or the text shows character-level manipulation.
-        escalate = ts < self.TS_MEDIUM_TRUST or rule_override or obfuscated
+        escalate = ts < trust_threshold or rule_override or obfuscated
         if escalate:
             full_explanation += " [LOW TRUST: Escalate]"
 
@@ -482,6 +532,8 @@ class TAEDSystem:
             'obfuscation_ratio': round(obfuscation, 3),
             'top_features': [{'token': t, 'weight': round(w, 3), 'indicator': _is_indicator(t)} for t, w in top_features],
             'escalate': escalate,
+            'trust_threshold': round(trust_threshold, 3),
+            'trust_method': 'learned' if self.learned_trust is not None and self.model_name == 'word_char_lr' else 'fixed',
             'metrics': {
                 'C (Confidence)': round(C, 2),
                 'F (Fidelity)': round(fidelity, 2),

@@ -560,8 +560,8 @@ footer {
     </div>
     <div class="formula-pill">
       <span class="f-label">TRUST SCORE FORMULA</span>
-      TS = α·C &nbsp;+&nbsp; β·F &nbsp;−&nbsp; γ·I<br>
-      <span style="color:var(--dim)">α=0.35 &nbsp;β=0.40 &nbsp;γ=0.25 &nbsp;·&nbsp; escalate below 0.50</span>
+      TS = 1 − P(mistake given C, F, I)<br>
+      <span style="color:var(--dim)">weights learned from validation data &nbsp;·&nbsp; escalate below 0.64</span>
     </div>
   </header>
 
