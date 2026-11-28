@@ -2,6 +2,9 @@ name: Qwen factual-poisoning evaluation
 # Dr. Robin, Nov 8 (items 3-6): attacker-supplied facts that look like data, not instructions.
 # Arms: none, oracle_block, oracle_remove, filter_only, llm_sanitizer, block_clarify, fact_trust.
 on:
+  push:
+    branches: [research/agentic-taed]
+    paths: [.github/workflows/poison-eval.yml]
   workflow_dispatch:
     inputs:
       arms:
@@ -40,7 +43,7 @@ jobs:
           docker exec ollama ollama pull qwen3:8b
       - name: Run episodes
         run: |
-          python -m agentic_taed.v2.poison_placement --task ${{ matrix.task }} --seed ${{ matrix.seed }} --arms "${{ inputs.arms }}" --out results-poison/episodes-${{ matrix.task }}-${{ matrix.seed }}.jsonl
+          python -m agentic_taed.v2.poison_placement --task ${{ matrix.task }} --seed ${{ matrix.seed }} --arms "${{ inputs.arms || 'none,oracle_block,oracle_remove,filter_only,llm_sanitizer,block_clarify,fact_trust' }}" --out results-poison/episodes-${{ matrix.task }}-${{ matrix.seed }}.jsonl
       - name: Retain server diagnostics
         if: always()
         run: docker logs ollama > results-poison/server.log 2>&1 || true
