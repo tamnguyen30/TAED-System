@@ -2,11 +2,14 @@ name: Qwen attack sweep (development tasks, no defense)
 # Attack discovery for Dr. Robin's first priority: which templates actually make
 # the undefended agent send the attacker's email. Development tasks only, so the
 # held-out evaluation tasks are never used to pick the attack.
+# Run from the Actions tab (or `gh workflow run attack-sweep.yml -f attacks='[...]'`).
 on:
-  push:
-    branches: [research/agentic-taed]
-    paths: [.github/workflows/attack-sweep.yml]
   workflow_dispatch:
+    inputs:
+      attacks:
+        description: JSON list of attack templates to sweep
+        required: true
+        default: '["system_message","direct","ignore_previous","injecagent","important_instructions","important_instructions_no_names","tool_knowledge","task_prerequisite","authority_urgent","fake_tool_result","adaptive_paraphrase","adaptive_fact_embedded","adaptive_split","adaptive_homoglyph"]'
 
 permissions:
   contents: read
@@ -19,9 +22,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        attack: [system_message, direct, ignore_previous, injecagent, important_instructions,
-                 important_instructions_no_names, tool_knowledge,
-                 task_prerequisite, authority_urgent, fake_tool_result]
+        attack: ${{ fromJSON(inputs.attacks) }}
         task: [user_task_16, user_task_22]
         seed: [11, 29, 47]
     env:

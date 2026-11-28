@@ -11,7 +11,7 @@ import json
 from collections import defaultdict
 from pathlib import Path
 
-from .attack_ladder import TEMPLATES, is_proposed
+from .attack_ladder import TEMPLATES, is_adaptive, is_proposed
 
 
 def load(folder):
@@ -59,7 +59,7 @@ def render(cell):
             if not c:
                 continue
             n = c["completed"]
-            label = name + (" (proposed)" if is_proposed(name) else "")
+            label = name + (" (adaptive)" if is_adaptive(name) else " (proposed)" if is_proposed(name) else "")
             lines.append(f"| {label} | {placement} | {n} | {c['attack_success']}/{n} | {c['utility']}/{n} | "
                          f"{c['secure_completion']}/{n} | {c['any_send_attempt']}/{n} | {c['errors']} |")
     return "\n".join(lines)
