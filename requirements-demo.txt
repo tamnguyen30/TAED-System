@@ -1,0 +1,9 @@
+# Minimal dependencies for the hosted TAED demo (Random Forest path, no GPU libraries).
+# scikit-learn is pinned to the version models/random_forest_pipeline.joblib was saved with.
+flask==3.1.3
+flask-cors==6.0.5
+gunicorn==27.0.1
+scikit-learn==1.7.2
+joblib==1.6.0
+numpy==2.5.5
+pandas==3.1.1

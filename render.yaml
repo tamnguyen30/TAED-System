@@ -2,6 +2,10 @@ services:
   - type: web
     name: taed-phishing-demo
     runtime: python
-    buildCommand: pip install -r "requirements(1).txt" gunicorn
-    startCommand: PYTHONPATH=src python -m gunicorn backend:app --bind 0.0.0.0:$PORT --timeout 120
     plan: free
+    buildCommand: pip install -r requirements-demo.txt
+    startCommand: gunicorn --chdir src backend:app --bind 0.0.0.0:$PORT --workers 1 --timeout 120
+    healthCheckPath: /health
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.8

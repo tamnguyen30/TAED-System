@@ -1,31 +1,50 @@
-from flask import Flask, request, jsonify, render_template
+import os
+
+from flask import Flask, jsonify, render_template, request
 from flask_cors import CORS
+
 from hybrid_defense import TAEDSystem
 
-import os
+MAX_EMAIL_CHARS = 20000
+
 app = Flask(__name__, template_folder=os.path.join(os.path.dirname(__file__), '..', 'templates'))
+app.config['MAX_CONTENT_LENGTH'] = 256 * 1024  # reject oversized requests
 CORS(app)
 
 print(" [Server] Loading TAED Engine...")
 system = TAEDSystem()
 
+
 @app.route('/')
 def home():
     return render_template('index.html')
 
+
+@app.route('/health')
+def health():
+    return jsonify({'status': 'ok', 'model': system.model_name})
+
+
 @app.route('/analyze', methods=['POST'])
 def analyze():
+    data = request.get_json(silent=True) or {}
+    email_text = data.get('text', '') or data.get('email', '')
+    if not isinstance(email_text, str) or not email_text.strip():
+        return jsonify({'error': 'No text provided'}), 400
+    if len(email_text) > MAX_EMAIL_CHARS:
+        return jsonify({'error': f'Email is too long (limit {MAX_EMAIL_CHARS} characters)'}), 413
     try:
-        data = request.json
-        email_text = data.get('text', '') or data.get('email', '')
-        feedback = data.get('feedback')
-        if not email_text: return jsonify({'error': 'No text provided'}), 400
-        result = system.analyze_email(email_text, user_feedback=feedback)
-        print(f"DEBUG: text='{email_text[:50]}' prediction={result['prediction']} confidence={result['metrics']['C (Confidence)']}")
-        return jsonify(result)
-    except Exception as e:
-        print(f"Error: {e}")
-        return jsonify({'error': str(e)}), 500
+        result = system.analyze_email(email_text, user_feedback=data.get('feedback'))
+    except Exception:
+        # Log the traceback on the server; never send internals or email text back to the browser.
+        app.logger.exception('analyze failed')
+        return jsonify({'error': 'Analysis failed'}), 500
+    # Log the outcome only, not the email contents: visitors may paste real emails.
+    app.logger.info('prediction=%s trust=%.2f', result['prediction'], result['trust_score'])
+    return jsonify(result)
+
 
 if __name__ == '__main__':
-    app.run(host='0.0.0.0', port=5000, debug=True)
+    # Debug mode exposes an interactive debugger; only enable it on your own machine.
+    app.run(host='0.0.0.0', port=int(os.environ.get('PORT', 5000)),
+            debug=os.environ.get('FLASK_DEBUG') == '1')

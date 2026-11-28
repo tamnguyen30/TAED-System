@@ -561,7 +561,7 @@ footer {
     <div class="formula-pill">
       <span class="f-label">TRUST SCORE FORMULA</span>
       TS = α·C &nbsp;+&nbsp; β·F &nbsp;−&nbsp; γ·I<br>
-      <span style="color:var(--dim)">RF: α=0.40 β=0.45 γ=0.15 &nbsp;|&nbsp; GB: α=0.30 β=0.40 γ=0.30</span>
+      <span style="color:var(--dim)">α=0.35 &nbsp;β=0.40 &nbsp;γ=0.25 &nbsp;·&nbsp; escalate below 0.50</span>
     </div>
   </header>
 
@@ -617,7 +617,7 @@ footer {
         <div class="metric-tag">Confidence · C</div>
         <div class="metric-val" id="valC">0.00</div>
         <div class="metric-bar-wrap"><div class="metric-bar" id="barC" style="width:0%"></div></div>
-        <div class="metric-desc">Model certainty about its prediction (RF + GB ensemble).</div>
+        <div class="metric-desc">Model certainty about its prediction.</div>
       </div>
       <div class="metric-card f-card">
         <div class="metric-tag">Fidelity · F</div>
@@ -636,19 +636,19 @@ footer {
     <!-- Secondary metrics -->
     <div class="secondary-grid">
       <div class="sec-card">
-        <div class="sec-tag">I · RF Stage</div>
+        <div class="sec-tag">Model</div>
         <div class="sec-val" id="valIRF">—</div>
       </div>
       <div class="sec-card">
-        <div class="sec-tag">I · GB Stage</div>
+        <div class="sec-tag">Trust Gate</div>
         <div class="sec-val" id="valIGB">—</div>
       </div>
       <div class="sec-card">
-        <div class="sec-tag">Auth Score</div>
+        <div class="sec-tag">Rule Engine</div>
         <div class="sec-val" id="valAuth">—</div>
       </div>
       <div class="sec-card">
-        <div class="sec-tag">Domain Override</div>
+        <div class="sec-tag">Trust Score</div>
         <div class="sec-val" id="valOverride">—</div>
       </div>
     </div>
@@ -814,19 +814,17 @@ async function runAnalysis() {
     document.getElementById('barI').style.width  = pct(I) + '%';
 
     // Secondary
-    document.getElementById('valIRF').textContent   = m.I_rf !== undefined ? fmt(m.I_rf) : '—';
-    document.getElementById('valIGB').textContent   = m.I_gb !== undefined ? fmt(m.I_gb) : '—';
-    document.getElementById('valAuth').textContent  = m.auth_score !== undefined ? fmt(m.auth_score) : '—';
-
-    const ov = m.domain_override;
-    const ovEl = document.getElementById('valOverride');
-    if (ov === null || ov === undefined) {
-      ovEl.textContent  = 'LIME';
-      ovEl.className    = 'sec-val none';
-    } else {
-      ovEl.textContent  = ov.toFixed(2);
-      ovEl.className    = 'sec-val ' + (ov >= 0.5 ? 'pass' : 'fail');
-    }
+    const modelNames = { random_forest: 'RANDOM FOREST', rf_gb_ensemble: 'RF + GB', distilbert: 'DISTILBERT' };
+    document.getElementById('valIRF').textContent = modelNames[data.model_used] || (data.model_used || '—');
+    const gateEl = document.getElementById('valIGB');
+    gateEl.textContent = data.escalate ? 'ESCALATE' : 'PASS';
+    gateEl.className   = 'sec-val ' + (data.escalate ? 'fail' : 'pass');
+    const ruleEl = document.getElementById('valAuth');
+    ruleEl.textContent = data.rule_override ? 'OVERRIDE' : 'NO CHANGE';
+    ruleEl.className   = 'sec-val ' + (data.rule_override ? 'fail' : 'none');
+    const tsEl = document.getElementById('valOverride');
+    tsEl.textContent = fmt(data.trust_score ?? 0);
+    tsEl.className   = 'sec-val ' + ((data.trust_score ?? 0) >= 0.5 ? 'pass' : 'fail');
 
     // Secondary value colors
     const irfEl = document.getElementById('valIRF');

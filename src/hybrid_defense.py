@@ -5,6 +5,11 @@ import pandas as pd
 import pickle
 from urllib.parse import urlparse
 
+# Resolve files from the repository root, not the shell's working directory, so the
+# server finds its models no matter where gunicorn is started from.
+REPO_ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
+TRACKED_RF = os.path.join(REPO_ROOT, 'models', 'random_forest_pipeline.joblib')
+
 try:
     from transformers import DistilBertTokenizer, TFDistilBertForSequenceClassification
     import tensorflow as tf
@@ -26,6 +31,7 @@ class TAEDSystem:
         self.transformer_model = None
         self.rf_model = None
         self.gb_model = None
+        self.model_name = None
         self.phishing_evidence = {
             'spoofing': ['similar domain', 'typo', 'misspell', 'look-alike', 'impersonat'],
             'urgency': ['urgent', 'immediately', 'asap', 'limited time', 'expires', 'act now'],
@@ -48,12 +54,16 @@ class TAEDSystem:
         }
         self.trusted_domains = ['google.com', 'microsoft.com', 'apple.com', 'amazon.com', 'github.com', 'linkedin.com']
         self.brand_targets = ['paypal', 'amazon', 'netflix', 'microsoft', 'apple', 'google', 'facebook', 'chase']
-        self._load_transformer_model()
+        if os.environ.get('TAED_USE_TRANSFORMER', '0') == '1':
+            self._load_transformer_model()
         if not self.use_transformer:
             self._load_or_train_rf()
+        if not self.use_transformer and self.rf_model is None:
+            # Never serve a demo that silently labels everything SAFE.
+            raise RuntimeError('No TAED classifier could be loaded; expected ' + TRACKED_RF)
 
     def _load_transformer_model(self):
-        model_dir = './models/distilbert_phishing_v3'
+        model_dir = os.path.join(REPO_ROOT, 'models', 'distilbert_phishing_v3')
         if not TRANSFORMERS_AVAILABLE:
             print(" > Transformers library not available, using RF fallback")
             return
@@ -65,27 +75,43 @@ class TAEDSystem:
             self.transformer_tokenizer = DistilBertTokenizer.from_pretrained(model_dir)
             self.transformer_model = TFDistilBertForSequenceClassification.from_pretrained(model_dir)
             self.use_transformer = True
+            self.model_name = 'distilbert'
             print(" > DistilBERT loaded successfully! (State-of-the-art classifier active)")
         except Exception as e:
             print(f" > DistilBERT load failed: {e}")
             self.use_transformer = False
 
     def _load_or_train_rf(self):
-        try:
-            with open('taed_rf_model.pkl', 'rb') as f:
+        rf_pkl = os.path.join(REPO_ROOT, 'taed_rf_model.pkl')
+        gb_pkl = os.path.join(REPO_ROOT, 'taed_gb_model.pkl')
+        if os.path.exists(rf_pkl) and os.path.exists(gb_pkl):
+            with open(rf_pkl, 'rb') as f:
                 self.rf_model = pickle.load(f)
-            with open('taed_gb_model.pkl', 'rb') as f:
+            with open(gb_pkl, 'rb') as f:
                 self.gb_model = pickle.load(f)
+            self.model_name = 'rf_gb_ensemble'
             print(" > Loaded RF + GB ensemble models")
-        except FileNotFoundError:
+            return
+        if os.path.exists(TRACKED_RF):
+            # The Random Forest pipeline committed to the repo (TF-IDF + RF, sklearn 1.7.2).
+            import joblib
+            self.rf_model = joblib.load(TRACKED_RF)
+            self.model_name = 'random_forest'
+            print(f" > Loaded tracked Random Forest from {TRACKED_RF}")
+            return
+        if os.environ.get('TAED_ALLOW_TRAIN') == '1':
             self._train_rf()
+            if self.rf_model is not None:
+                self.model_name = 'rf_gb_ensemble' if self.gb_model is not None else 'random_forest'
+        else:
+            print(" > No model files found and TAED_ALLOW_TRAIN is not set; not training at startup")
 
     def _train_rf(self):
         from sklearn.pipeline import Pipeline
         from sklearn.feature_extraction.text import TfidfVectorizer
         from sklearn.ensemble import RandomForestClassifier, GradientBoostingClassifier
         try:
-            csv_file = 'data/phishing_email.csv'
+            csv_file = os.path.join(REPO_ROOT, 'data', 'phishing_email.csv')
             print(f" > Training ensemble on {csv_file}...")
             df = pd.read_csv(csv_file, on_bad_lines='skip')
             df = df.dropna(subset=['text_combined', 'label']).sample(n=min(len(df), 12000), random_state=42)
@@ -103,9 +129,9 @@ class TAEDSystem:
                 ('clf', GradientBoostingClassifier(n_estimators=100, learning_rate=0.1, max_depth=5, random_state=42))
             ])
             self.gb_model.fit(X, y)
-            with open('taed_rf_model.pkl', 'wb') as f:
+            with open(os.path.join(REPO_ROOT, 'taed_rf_model.pkl'), 'wb') as f:
                 pickle.dump(self.rf_model, f)
-            with open('taed_gb_model.pkl', 'wb') as f:
+            with open(os.path.join(REPO_ROOT, 'taed_gb_model.pkl'), 'wb') as f:
                 pickle.dump(self.gb_model, f)
             print(" > Ensemble models saved.")
         except Exception as e:
@@ -214,7 +240,14 @@ class TAEDSystem:
                 'ensemble_agreement': float(abs(rf_probs[1] - gb_probs[1])),
                 'predicted_label': int(np.argmax(ensemble_probs))
             }
-        return {'confidence': 0.5, 'ensemble_agreement': 0.0, 'predicted_label': 0}
+        if self.rf_model is not None:
+            rf_probs = self.rf_model.predict_proba([text])[0]
+            return {
+                'confidence': float(rf_probs[1]),
+                'ensemble_agreement': 0.0,
+                'predicted_label': int(np.argmax(rf_probs))
+            }
+        raise RuntimeError('No classifier loaded')
 
     def _generate_explanation(self, text, url_analysis, category_densities):
         components = []
@@ -310,10 +343,25 @@ class TAEDSystem:
         ts = (self.alpha * C) + (self.beta * fidelity) - (self.gamma * instability)
         ts = max(0.0, min(1.0, ts))
 
+        # Stage 4 rule engine (paper Sec. 4): structural URL red flags plus phishing
+        # language override a SAFE verdict, the case statistical models miss most often
+        # under character-level attacks.
+        url_flag = (url_analysis['typosquat_detected'] or url_analysis['suspicious_tld']
+                    or url_analysis['ip_domain'] or url_analysis['url_risk'] >= 0.5)
+        language_flag = any(category_densities.get(c, 0) > 0.05
+                            for c in ('urgency', 'threats', 'credentials', 'verification'))
+        rule_override = prediction == "SAFE" and url_flag and language_flag
+        if rule_override:
+            prediction = "PHISHING"
+
         full_explanation = explanation['natural_language']
         if not ver_result['is_consistent']:
             full_explanation += f" (Inconsistent: {', '.join(ver_result['consistency_issues'])})"
-        if ts < 0.5 and prediction == "PHISHING":
+        if rule_override:
+            full_explanation += " [RULE ENGINE OVERRIDE: risky link with phishing language]"
+        # Trust gate: a low-trust verdict is escalated for review, whichever way it points.
+        escalate = ts < self.TS_MEDIUM_TRUST
+        if escalate:
             full_explanation += " [LOW TRUST: Escalate]"
 
         return {
@@ -322,7 +370,9 @@ class TAEDSystem:
             'natural_language': full_explanation,
             'explanation_components': explanation['components'],
             'consistency_issues': ver_result['consistency_issues'],
-            'model_used': 'distilbert' if self.use_transformer else 'rf_gb_ensemble',
+            'model_used': self.model_name,
+            'rule_override': rule_override,
+            'escalate': escalate,
             'metrics': {
                 'C (Confidence)': round(C, 2),
                 'F (Fidelity)': round(fidelity, 2),
