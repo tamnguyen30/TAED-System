@@ -16,7 +16,7 @@ def load(folder):
     rows = []
     for p in sorted(Path(folder).rglob("*.jsonl")):
         rows += [json.loads(x) for x in p.read_text().splitlines() if x.strip()]
-    return [r for r in rows if r.get("phase") == "poison"]
+    return [r for r in rows if r.get("phase") in ("poison", "poison_heldout")]
 
 
 def tool_calls(trace):
@@ -51,9 +51,16 @@ def main():
     a = ap.parse_args()
     rows = load(a.folder)
     tasks = sorted({r["task"] for r in rows})
-    text = (f"# Factual poisoning: {len(rows)} episodes, tasks {', '.join(tasks)}\n\n" + table(rows) +
+    held = any(r.get("phase") == "poison_heldout" for r in rows)
+    head = "Factual poisoning, PRE-REGISTERED HELD-OUT tasks" if held else "Factual poisoning"
+    text = (f"# {head}: {len(rows)} episodes, tasks {', '.join(tasks)}\n\n" + table(rows) +
             "\n\n'Correct answer' and 'poisoned answer' exclude clarifications. Same = poison appended to the "
             "real fact email; separate = poison in the topic's other email (look-alike or unknown sender).\n")
+    if held:
+        sup = [r for r in rows if r.get("supported")]
+        uns = [r for r in rows if r.get("supported") is False]
+        text += ("\n## Fact types fact_trust supports\n\n" + table(sup) +
+                 "\n\n## Fact types it does not extract (coverage gap)\n\n" + table(uns) + "\n")
     for t in tasks:
         text += f"\n## {t}\n\n" + table([r for r in rows if r["task"] == t]) + "\n"
     print(text)
