@@ -1,5 +1,5 @@
 name: Collect run results into a branch
-# Copies every artifact of a finished run into branch results/run-<id>, so results can be read
+# Copies every artifact of a run into branch results/run-<id>-<collector run id>, so results can be read
 # with git (and reviewed on GitHub) without downloading artifact zips.
 #   gh workflow run collect-results.yml -f run_id=<run id>
 on:
@@ -39,7 +39,8 @@ jobs:
           find "$DEST" -name '*.jsonl' -exec gzip -9 {} \;
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git checkout -b "results/run-$RUN_ID"
+          BR="results/run-$RUN_ID-${{ github.run_id }}"
+          git checkout -b "$BR"
           git add "$DEST"
           git commit -q -m "Results of run $RUN_ID"
-          git push -q origin "results/run-$RUN_ID"
+          git push -q origin "$BR"
