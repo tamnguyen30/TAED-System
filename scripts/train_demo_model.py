@@ -5,6 +5,7 @@ python scripts/build_demo_dataset.py && python scripts/train_demo_model.py
 Outputs models/taed_word_char_lr.joblib and models/taed_trust_weights.json.
 """
 import json
+import os
 import random
 import sys
 
@@ -17,7 +18,19 @@ from sklearn.pipeline import FeatureUnion, Pipeline
 
 df = pd.read_parquet("data/demo_emails.parquet")
 df["text"] = df.subject.fillna("") + "\n" + df.body
-train = df[df.split == "train"]
+train = df[df.split == "train"][["text", "label"]]
+# Optional: half of PhishNChips (AreLit/PhishNChips core_emails.csv, MIT) for link-only phishing and
+# modern workplace email. The other half (same seed) is the held-out PhishNChips test set.
+PNC = "data/phishnchips/core_emails.csv"
+if os.path.exists(PNC):
+    pn = pd.read_csv(PNC)
+    def render(s):
+        e = json.loads(s)
+        return f"{e.get('subject', '')}\n{e.get('body', '')}\n{e.get('link_display_text', '')} {e.get('link_url', '')}"
+    pn["text"], pn["label"] = pn.email_content.map(render), pn.phish_label
+    pn = pn.sample(frac=1, random_state=20261130)
+    half = [i for lab in (0, 1) for i in list(pn.index[pn.label == lab])[: (pn.label == lab).sum() // 2]]
+    train = pd.concat([train, pn.loc[half, ["text", "label"]]])
 word = TfidfVectorizer(ngram_range=(1, 2), min_df=2, max_features=120000, sublinear_tf=True,
                        strip_accents="unicode", stop_words="english")
 char = TfidfVectorizer(analyzer="char_wb", ngram_range=(3, 5), min_df=3, max_features=150000, sublinear_tf=True)
