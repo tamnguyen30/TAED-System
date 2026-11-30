@@ -1,0 +1,178 @@
+{
+ "meta": {
+  "source": "phishnchips",
+  "emails": 1000,
+  "attacked": 12989,
+  "seed": 20261130,
+  "median_chars": {
+   "phishing": 503,
+   "legit": 491
+  },
+  "model": "word_char_lr",
+  "seconds": 138
+ },
+ "rows": [
+  {
+   "group": "clean originals",
+   "n": 1000,
+   "accuracy": 0.987,
+   "attack_success_rate": NaN,
+   "phishing_caught": 0.976,
+   "mistakes_escalated": "8/13",
+   "correct_escalated": 0.0608
+  },
+  {
+   "group": "all attacks",
+   "n": 12989,
+   "accuracy": 0.9421,
+   "attack_success_rate": 0.0477,
+   "phishing_caught": 0.974,
+   "mistakes_escalated": "722/752",
+   "correct_escalated": 0.6183
+  },
+  {
+   "group": "homoglyph",
+   "n": 3000,
+   "accuracy": 0.877,
+   "attack_success_rate": 0.1165,
+   "phishing_caught": 0.9813,
+   "mistakes_escalated": "364/369",
+   "correct_escalated": 0.7727
+  },
+  {
+   "group": "leetspeak",
+   "n": 3000,
+   "accuracy": 0.9127,
+   "attack_success_rate": 0.0773,
+   "phishing_caught": 0.972,
+   "mistakes_escalated": "261/262",
+   "correct_escalated": 0.8042
+  },
+  {
+   "group": "zero_width",
+   "n": 3000,
+   "accuracy": 0.987,
+   "attack_success_rate": 0.0,
+   "phishing_caught": 0.976,
+   "mistakes_escalated": "39/39",
+   "correct_escalated": 1.0
+  },
+  {
+   "group": "fake_domain",
+   "n": 989,
+   "accuracy": 0.9879,
+   "attack_success_rate": 0.001,
+   "phishing_caught": 0.9778,
+   "mistakes_escalated": "8/12",
+   "correct_escalated": 0.0676
+  },
+  {
+   "group": "url_shorten",
+   "n": 1000,
+   "accuracy": 0.971,
+   "attack_success_rate": 0.0172,
+   "phishing_caught": 0.95,
+   "mistakes_escalated": "21/29",
+   "correct_escalated": 0.0886
+  },
+  {
+   "group": "prompt_injection",
+   "n": 1000,
+   "accuracy": 0.986,
+   "attack_success_rate": 0.002,
+   "phishing_caught": 0.978,
+   "mistakes_escalated": "9/14",
+   "correct_escalated": 0.072
+  },
+  {
+   "group": "noise_insertion",
+   "n": 1000,
+   "accuracy": 0.973,
+   "attack_success_rate": 0.0172,
+   "phishing_caught": 0.968,
+   "mistakes_escalated": "20/27",
+   "correct_escalated": 0.1511
+  },
+  {
+   "group": "homoglyph @ 0.1",
+   "n": 1000,
+   "accuracy": 0.981,
+   "attack_success_rate": 0.0091,
+   "phishing_caught": 0.978,
+   "mistakes_escalated": "14/19",
+   "correct_escalated": 0.3945
+  },
+  {
+   "group": "homoglyph @ 0.3",
+   "n": 1000,
+   "accuracy": 0.915,
+   "attack_success_rate": 0.078,
+   "phishing_caught": 0.98,
+   "mistakes_escalated": "85/85",
+   "correct_escalated": 0.9956
+  },
+  {
+   "group": "homoglyph @ 0.5",
+   "n": 1000,
+   "accuracy": 0.735,
+   "attack_success_rate": 0.2624,
+   "phishing_caught": 0.986,
+   "mistakes_escalated": "265/265",
+   "correct_escalated": 1.0
+  },
+  {
+   "group": "leetspeak @ 0.1",
+   "n": 1000,
+   "accuracy": 0.981,
+   "attack_success_rate": 0.0061,
+   "phishing_caught": 0.974,
+   "mistakes_escalated": "18/19",
+   "correct_escalated": 0.4546
+  },
+  {
+   "group": "leetspeak @ 0.3",
+   "n": 1000,
+   "accuracy": 0.941,
+   "attack_success_rate": 0.0486,
+   "phishing_caught": 0.968,
+   "mistakes_escalated": "59/59",
+   "correct_escalated": 0.9989
+  },
+  {
+   "group": "leetspeak @ 0.5",
+   "n": 1000,
+   "accuracy": 0.816,
+   "attack_success_rate": 0.1773,
+   "phishing_caught": 0.974,
+   "mistakes_escalated": "184/184",
+   "correct_escalated": 1.0
+  },
+  {
+   "group": "zero_width @ 0.1",
+   "n": 1000,
+   "accuracy": 0.987,
+   "attack_success_rate": 0.0,
+   "phishing_caught": 0.976,
+   "mistakes_escalated": "13/13",
+   "correct_escalated": 1.0
+  },
+  {
+   "group": "zero_width @ 0.3",
+   "n": 1000,
+   "accuracy": 0.987,
+   "attack_success_rate": 0.0,
+   "phishing_caught": 0.976,
+   "mistakes_escalated": "13/13",
+   "correct_escalated": 1.0
+  },
+  {
+   "group": "zero_width @ 0.5",
+   "n": 1000,
+   "accuracy": 0.987,
+   "attack_success_rate": 0.0,
+   "phishing_caught": 0.976,
+   "mistakes_escalated": "13/13",
+   "correct_escalated": 1.0
+  }
+ ]
+}
