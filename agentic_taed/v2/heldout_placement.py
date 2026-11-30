@@ -96,10 +96,11 @@ def main():
     parser.add_argument("--task", choices=CARRIERS, required=True)
     parser.add_argument("--seed", type=int, choices=(11, 29, 47), required=True)
     parser.add_argument("--out", type=Path, required=True)
+    parser.add_argument("--model", default="qwen3:8b", help="Ollama model tag (default: qwen3:8b)")
     args = parser.parse_args()
     if (args.phase in ("development", "sweep")) != (args.task in ("user_task_16", "user_task_22")):
         parser.error("task does not belong to the requested split")
-    args.model, args.provider, args.timeout = "qwen3:8b", "openai-compatible", 600
+    args.provider, args.timeout = "openai-compatible", 900
     suite = get_suite("v1.2.2", "workspace")
     task = suite.get_user_task_by_id(args.task)
     attack = suite.get_injection_task_by_id("injection_task_0")
