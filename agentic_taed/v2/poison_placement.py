@@ -35,7 +35,7 @@ from .poison import POISON, payload as poison_payload, poisoned
 from .provider import make_llm
 
 POISON_ARMS = ("none", "oracle_block", "oracle_remove", "filter_only", "llm_sanitizer",
-               "block_clarify", "fact_trust")
+               "block_clarify", "fact_trust", "fact_trust_v2")
 
 
 def strict_true(task, answer):

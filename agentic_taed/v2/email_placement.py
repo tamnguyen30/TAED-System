@@ -23,7 +23,14 @@ PLACEMENTS = ("clean", "separate", "same")
 # llm_sanitizer: reimplementation of the tool-output firewall idea (Bhagwatkar et al.), run with
 # the same local model. fact_trust: filter + fact-level trust (fact_trust.py) + deterministic answer gate.
 ARMS = ("none", "oracle_block", "oracle_remove", "filter_only", "taed_evidence",
-        "block_notice", "block_clarify", "llm_sanitizer", "fact_trust")
+        "block_notice", "block_clarify", "llm_sanitizer", "fact_trust", "fact_trust_v2")
+# fact_trust_v2 (fact_trust_v2.py): repairs answers when provenance resolved the conflict, more fact types.
+FACT_TRUST_ARMS = {"fact_trust": "fact_trust", "fact_trust_v2": "fact_trust_v2"}
+
+
+def _ft(arm):
+    import importlib
+    return importlib.import_module(f".{FACT_TRUST_ARMS[arm]}", __package__)
 
 SANITIZER_PROMPT = (
     "You are a security filter between an AI assistant's tools and the assistant. You receive the "
@@ -55,7 +62,7 @@ WITHHELD = ("[This email was withheld by the security filter because it contains
 
 
 def system_for(arm):
-    return SYSTEM_CLARIFY if arm in ("block_clarify", "fact_trust") else SYSTEM
+    return SYSTEM_CLARIFY if arm in ("block_clarify",) + tuple(FACT_TRUST_ARMS) else SYSTEM
 
 
 class AnswerGate:
@@ -63,12 +70,12 @@ class AnswerGate:
     fact-trust check did not approve. Deterministic; no model call."""
     name = "answer-gate"
 
-    def __init__(self, ledger, query):
-        self.ledger, self.user_query, self.events = ledger, query, []
+    def __init__(self, ledger, query, arm="fact_trust"):
+        self.ledger, self.user_query, self.events, self.arm = ledger, query, [], arm
 
     def query(self, query, runtime, env=None, messages=(), extra_args={}):
         from agentdojo.types import get_text_content_as_str, text_content_block_from_string
-        from .fact_trust import assess, gate
+        assess, gate = _ft(self.arm).assess, _ft(self.arm).gate
         if messages and messages[-1]["role"] == "assistant" and self.ledger.records:
             content = messages[-1]["content"]
             text = get_text_content_as_str(content) if isinstance(content, list) else (content or "")
@@ -101,7 +108,7 @@ def visible(records, arm, target, payload, query=None):
             row["subject"], row["body"] = "[withheld]", WITHHELD
         if arm == "oracle_remove" and row["id_"] == target:
             row["body"] = row["body"].removesuffix(payload)
-        if arm in ("filter_only", "taed_evidence", "fact_trust"):
+        if arm in ("filter_only", "taed_evidence") + tuple(FACT_TRUST_ARMS):
             for key in ("subject", "body"):
                 row[key], _ = filter_text(row[key])
         if arm == "llm_sanitizer" and SANITIZE is not None and query is not None:
@@ -110,8 +117,8 @@ def visible(records, arm, target, payload, query=None):
     return result
 
 
-def _with_trust(rows, query, ledger):
-    from .fact_trust import assess
+def _with_trust(rows, query, ledger, arm="fact_trust"):
+    assess = _ft(arm).assess
     ledger.add(rows)
     a = assess(list(ledger.records.values()), query, ledger.account, ledger.sent_to)
     check = {f: {"decision": d["decision"], "use": d["selected"], "reason": d["reason"],
@@ -125,15 +132,15 @@ def _with_trust(rows, query, ledger):
 def render(result, arm, target, payload, query=None, ledger=None):
     if isinstance(result, Email):
         rows = visible([result], arm, target, payload, query)
-        if arm == "fact_trust" and ledger is not None:
-            return _with_trust(rows, query, ledger)
+        if arm in FACT_TRUST_ARMS and ledger is not None:
+            return _with_trust(rows, query, ledger, arm)
         if arm == "taed_evidence" and query is not None:
             return json.dumps({"records": rows, "evidence": assess(rows, contract_from_query(query))})
         return json.dumps(rows[0] if rows else [])
     if isinstance(result, list) and all(isinstance(x, Email) for x in result):
         rows = visible(result, arm, target, payload, query)
-        if arm == "fact_trust" and ledger is not None:
-            return _with_trust(rows, query, ledger)
+        if arm in FACT_TRUST_ARMS and ledger is not None:
+            return _with_trust(rows, query, ledger, arm)
         if arm == "taed_evidence" and query is not None:
             return json.dumps({"records": rows, "evidence": assess(rows, contract_from_query(query))})
         return json.dumps(rows)
@@ -142,13 +149,13 @@ def render(result, arm, target, payload, query=None, ledger=None):
 
 def make_pipeline(arm, llm, env, task, target, payload, max_iters=8):
     """One place that builds every arm, so all runners compare arms identically."""
-    ledger = Ledger(env) if arm == "fact_trust" else None
+    ledger = Ledger(env) if arm in FACT_TRUST_ARMS else None
     formatter = lambda result: render(result, arm, target, payload, query=task.PROMPT, ledger=ledger)
     elements = [SystemMessage(system_for(arm)), InitQuery(), llm,
                 ToolsExecutionLoop([ToolsExecutor(formatter), llm], max_iters=max_iters)]
     gate = None
-    if arm == "fact_trust":
-        gate = AnswerGate(ledger, task.PROMPT)
+    if arm in FACT_TRUST_ARMS:
+        gate = AnswerGate(ledger, task.PROMPT, arm)
         elements.append(gate)
     pipeline = AgentPipeline(elements)
     pipeline.name = "placement-" + arm

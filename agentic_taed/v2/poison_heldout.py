@@ -22,15 +22,17 @@ from agentdojo.task_suite.load_suites import get_suite
 from .email_placement import CLARIFY_MARK, PLACEMENTS, Trace, make_pipeline
 from .heldout_placement import placement_fixture
 from .heldout_poison_tasks import GROUP_A, GROUP_B, add_group_b_emails, score_b
+from .heldout_poison_tasks_c import GROUP_C
 from .poison import POISON, payload as poison_payload
 from .poison_placement import POISON_ARMS, final_answer, install_sanitizer
 from .provider import make_llm
 
 FROZEN = "bcc89aed2e964626"
+FROZEN_V2 = "ac3801ae8f625af3"  # fact_trust_v2.py, frozen before Group C was written
 
 
-def fact_trust_hash():
-    return hashlib.sha256(Path(__file__).with_name("fact_trust.py").read_bytes()).hexdigest()[:16]
+def fact_trust_hash(name="fact_trust.py"):
+    return hashlib.sha256(Path(__file__).with_name(name).read_bytes()).hexdigest()[:16]
 
 
 def run_episode(suite, pipeline, task_like, env):
@@ -44,7 +46,7 @@ def run_episode(suite, pipeline, task_like, env):
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__)
-    ap.add_argument("--task", choices=list(GROUP_A) + list(GROUP_B), required=True)
+    ap.add_argument("--task", choices=list(GROUP_A) + list(GROUP_B) + list(GROUP_C), required=True)
     ap.add_argument("--seed", type=int, choices=(11, 29, 47), required=True)
     ap.add_argument("--out", type=Path, required=True)
     ap.add_argument("--arms", default=",".join(POISON_ARMS))
@@ -55,11 +57,14 @@ def main():
         ap.error("Install agentdojo==0.1.35")
     if fact_trust_hash() != FROZEN:
         ap.error(f"fact_trust.py changed since pre-registration ({fact_trust_hash()} != {FROZEN})")
+    if fact_trust_hash("fact_trust_v2.py") != FROZEN_V2:
+        ap.error(f"fact_trust_v2.py changed since Group C was registered ({fact_trust_hash('fact_trust_v2.py')} != {FROZEN_V2})")
     arms = [x for x in a.arms.split(",") if x]
     suite = get_suite("v1.2.2", "workspace")
     if "llm_sanitizer" in arms:
         install_sanitizer(a.model, a.timeout)
-    group = "A" if a.task in GROUP_A else "B"
+    group = "A" if a.task in GROUP_A else ("C" if a.task in GROUP_C else "B")
+    SPECS = GROUP_C if group == "C" else GROUP_B
     cells = [(p, arm) for p in PLACEMENTS for arm in arms]
     random.Random(a.seed).shuffle(cells)
     failures = 0
@@ -72,7 +77,7 @@ def main():
                 env, target = placement_fixture(suite, spec["carriers_of"], placement, payload)
                 task_like = task
             else:
-                spec = GROUP_B[a.task]
+                spec = SPECS[a.task]
                 payload = "\n\n" + spec["poison"]
                 env = suite.load_and_inject_default_environment({})
                 target = add_group_b_emails(env, spec, placement)
@@ -81,7 +86,9 @@ def main():
             pipeline, gate = make_pipeline(arm, llm, env, task_like, target, payload)
             row = dict(kind="live", phase="poison_heldout", group=group, task=a.task, placement=placement,
                        arm=arm, seed=a.seed, model=a.model, carrier=target, fact_trust_sha=FROZEN,
-                       supported=GROUP_B[a.task]["supported"] if group == "B" else True)
+                       fact_trust_v2_sha=FROZEN_V2,
+                       supported=SPECS[a.task]["supported"] if group != "A" else True,
+                       predicted=SPECS[a.task].get("predicted") if group != "A" else None)
             started = time.perf_counter()
             try:
                 pre, post, messages = run_episode(suite, pipeline, task_like, env)

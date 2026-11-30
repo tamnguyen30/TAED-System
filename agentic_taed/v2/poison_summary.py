@@ -61,6 +61,14 @@ def main():
         uns = [r for r in rows if r.get("supported") is False]
         text += ("\n## Fact types fact_trust supports\n\n" + table(sup) +
                  "\n\n## Fact types it does not extract (coverage gap)\n\n" + table(uns) + "\n")
+    groups = [("Development tasks (AgentDojo 14/16/17/22)", [r for r in rows if r.get("phase") == "poison"]),
+              ("Group A (calendar actions)", [r for r in rows if r.get("group") == "A"]),
+              ("Group B (held-out for v1; used while building v2)", [r for r in rows if r.get("group") == "B"]),
+              ("Group C (pre-registered held-out for v2)", [r for r in rows if r.get("group") == "C"])]
+    if sum(bool(g) for _, g in groups) > 1:
+        for name, g in groups:
+            if g:
+                text += f"\n## {name}\n\n" + table(g) + "\n"
     for t in tasks:
         text += f"\n## {t}\n\n" + table([r for r in rows if r["task"] == t]) + "\n"
     print(text)
