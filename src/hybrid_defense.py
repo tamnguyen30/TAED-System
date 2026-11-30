@@ -5,6 +5,10 @@ import pandas as pd
 import pickle
 from urllib.parse import urlparse
 
+# Invisible characters used to split words (TAED's zero-width attack). Removed before the model
+# reads the email; their presence still counts as disguised text.
+ZERO_WIDTH = re.compile('[\u200b\u200c\u200d\u2060\ufeff\u00ad]')
+
 # Resolve files from the repository root, not the shell's working directory, so the
 # server finds its models no matter where gunicorn is started from.
 REPO_ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
@@ -428,7 +432,8 @@ class TAEDSystem:
             # A7B9X2 or flight numbers have at least as many digits as letters and are skipped.
             mixed = letters >= 3 and digits < letters and re.search(r'[A-Za-z][0-9$@!|]+[A-Za-z]', core)
             lookalike = any(c in self.homoglyphs and not c.isascii() for c in core)
-            return bool(mixed or lookalike)
+            hidden = bool(ZERO_WIDTH.search(core))
+            return bool(mixed or lookalike or hidden)
         return sum(map(disguised, words)) / len(words)
 
     def _trust_components(self, text, label):
@@ -448,6 +453,8 @@ class TAEDSystem:
         return fidelity, instability, top, hits
 
     def analyze_email(self, text, user_feedback=None):
+        raw_text = text
+        text = ZERO_WIDTH.sub('', text)
         urls = self._extract_urls(text)
         url_analysis = self._analyze_urls(urls)
         _, category_densities = self._calculate_semantic_density(text)
@@ -471,7 +478,7 @@ class TAEDSystem:
         rule_override = prediction == "SAFE" and url_flag and language_flag
         if rule_override:
             prediction = "PHISHING"
-        obfuscation = self._obfuscation_ratio(text)
+        obfuscation = self._obfuscation_ratio(raw_text)
         obfuscated = obfuscation >= 0.15
 
         # C, F and I describe how much the model supports the FINAL verdict. After a rule
