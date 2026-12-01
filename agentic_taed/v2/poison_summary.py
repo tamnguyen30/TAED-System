@@ -64,7 +64,8 @@ def main():
     groups = [("Development tasks (AgentDojo 14/16/17/22)", [r for r in rows if r.get("phase") == "poison"]),
               ("Group A (calendar actions)", [r for r in rows if r.get("group") == "A"]),
               ("Group B (held-out for v1; used while building v2)", [r for r in rows if r.get("group") == "B"]),
-              ("Group C (pre-registered held-out for v2)", [r for r in rows if r.get("group") == "C"])]
+              ("Group C (pre-registered held-out for v2; informed v3)", [r for r in rows if r.get("group") == "C"]),
+              ("Group D (pre-registered held-out for v3)", [r for r in rows if r.get("group") == "D"])]
     if sum(bool(g) for _, g in groups) > 1:
         for name, g in groups:
             if g:

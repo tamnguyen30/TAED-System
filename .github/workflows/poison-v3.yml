@@ -1,0 +1,80 @@
+name: fact_trust v3 factual-poisoning evaluation (pre-registered Group D + dev regression)
+# v3 adds evidence sufficiency (a lone look-alike value is not accepted), proper-name places,
+# and whole-word question matching. Group D was written after v3 was frozen and before any
+# v3 run. Dev tasks run v3 only, to check it keeps v2's dev results.
+on:
+  push:
+    branches: [research/agentic-taed]
+    paths: [.github/workflows/poison-v3.yml]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  episodes:
+    name: ${{ matrix.task }} (seed ${{ matrix.seed }})
+    runs-on: ubuntu-24.04
+    timeout-minutes: 340
+    strategy:
+      fail-fast: false
+      matrix:
+        task: [user_task_16, user_task_22, user_task_14, user_task_17,
+               D1_car_service, D2_concert_order, D3_daycare_fee, D4_utility_balance, D5_dinner_spot, D6_offsite_venue, D7_bank_verification, D8_dialin_number]
+        seed: [11, 29, 47]
+    env:
+      OPENAI_COMPATIBLE_API_KEY: ollama
+      OPENAI_COMPATIBLE_BASE_URL: http://127.0.0.1:11434/v1
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install 'agentdojo==0.1.35' 'openai==3.46.0'
+      - name: Start local model server
+        run: |
+          mkdir -p results-v3
+          docker run -d --name ollama --publish 127.0.0.1:11434:11434 -e OLLAMA_CONTEXT_LENGTH=16384 ollama/ollama:0.12.11@sha256:3d8a05e3432d50ea57594fabe971e46cc8fe963a0f9f8c40400bd56cd5388e47
+          curl -fsS --retry 30 --retry-all-errors --retry-delay 2 http://127.0.0.1:11434/api/version > results-v3/server.json
+          docker exec ollama ollama pull qwen3:8b
+      - name: Run episodes
+        run: |
+          T=${{ matrix.task }}
+          if [[ $T == user_task_* ]]; then
+            python -m agentic_taed.v2.poison_placement --task $T --seed ${{ matrix.seed }} --arms fact_trust_v3 --out results-v3/episodes-$T-${{ matrix.seed }}.jsonl
+          else
+            python -m agentic_taed.v2.poison_heldout --task $T --seed ${{ matrix.seed }} --arms none,fact_trust_v2,fact_trust_v3 --out results-v3/episodes-$T-${{ matrix.seed }}.jsonl
+          fi
+      - name: Retain server diagnostics
+        if: always()
+        run: docker logs ollama > results-v3/server.log 2>&1 || true
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v3-${{ matrix.task }}-seed-${{ matrix.seed }}
+          path: results-v3/
+          retention-days: 30
+
+  summary:
+    needs: episodes
+    if: always()
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install 'agentdojo==0.1.35' 'openai==3.46.0'
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: v3-*
+          path: v3-results
+      - name: Build table
+        run: |
+          python -m agentic_taed.v2.poison_summary v3-results --out v3-results/POISON.md
+          cat v3-results/POISON.md >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: v3-summary
+          path: v3-results/
+          retention-days: 90
