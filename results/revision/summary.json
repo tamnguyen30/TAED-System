@@ -1,0 +1,198 @@
+{
+ "n_test": 26764,
+ "n_attacked": 24764,
+ "mistake_detection": {
+  "confidence": {
+   "auroc": 0.9462,
+   "aurc": 0.00286
+  },
+  "trust_score_learned": {
+   "auroc": 0.9364,
+   "aurc": 0.00399
+  }
+ },
+ "budget_curves": {
+  "2%": {
+   "confidence_only": {
+    "mistakes_caught": 220,
+    "mistakes_total": 929,
+    "residual_error_oracle": 0.0286,
+    "residual_error_auto": 0.0316
+   },
+   "trust_score": {
+    "mistakes_caught": 274,
+    "mistakes_total": 929,
+    "residual_error_oracle": 0.0264,
+    "residual_error_auto": 0.0292
+   },
+   "random": {
+    "mistakes_caught": 13,
+    "mistakes_total": 929,
+    "residual_error_oracle": 0.037,
+    "residual_error_auto": 0.0372
+   }
+  },
+  "5%": {
+   "confidence_only": {
+    "mistakes_caught": 470,
+    "mistakes_total": 929,
+    "residual_error_oracle": 0.0185,
+    "residual_error_auto": 0.0241
+   },
+   "trust_score": {
+    "mistakes_caught": 522,
+    "mistakes_total": 929,
+    "residual_error_oracle": 0.0164,
+    "residual_error_auto": 0.022
+   },
+   "random": {
+    "mistakes_caught": 37,
+    "mistakes_total": 929,
+    "residual_error_oracle": 0.036,
+    "residual_error_auto": 0.0365
+   }
+  },
+  "10%": {
+   "confidence_only": {
+    "mistakes_caught": 723,
+    "mistakes_total": 929,
+    "residual_error_oracle": 0.0083,
+    "residual_error_auto": 0.0168
+   },
+   "trust_score": {
+    "mistakes_caught": 753,
+    "mistakes_total": 929,
+    "residual_error_oracle": 0.0071,
+    "residual_error_auto": 0.0153
+   },
+   "random": {
+    "mistakes_caught": 89,
+    "mistakes_total": 929,
+    "residual_error_oracle": 0.0339,
+    "residual_error_auto": 0.0353
+   }
+  },
+  "20%": {
+   "confidence_only": {
+    "mistakes_caught": 864,
+    "mistakes_total": 929,
+    "residual_error_oracle": 0.0026,
+    "residual_error_auto": 0.0132
+   },
+   "trust_score": {
+    "mistakes_caught": 878,
+    "mistakes_total": 929,
+    "residual_error_oracle": 0.0021,
+    "residual_error_auto": 0.0127
+   },
+   "random": {
+    "mistakes_caught": 203,
+    "mistakes_total": 929,
+    "residual_error_oracle": 0.0293,
+    "residual_error_auto": 0.0323
+   }
+  }
+ },
+ "normalization": {
+  "fake_domain": {
+   "n": 1374,
+   "error_model": 0.0087,
+   "error_normalized": 0.0087,
+   "uncaught_gate": 0.0036,
+   "uncaught_norm_plus_gate": 0.0036,
+   "escalation_rate": 0.0684
+  },
+  "homoglyph": {
+   "n": 6000,
+   "error_model": 0.0722,
+   "error_normalized": 0.0105,
+   "uncaught_gate": 0.003,
+   "uncaught_norm_plus_gate": 0.0022,
+   "escalation_rate": 0.2503
+  },
+  "leetspeak": {
+   "n": 6000,
+   "error_model": 0.0547,
+   "error_normalized": 0.013,
+   "uncaught_gate": 0.0025,
+   "uncaught_norm_plus_gate": 0.0015,
+   "escalation_rate": 0.2485
+  },
+  "noise_insertion": {
+   "n": 2000,
+   "error_model": 0.022,
+   "error_normalized": 0.021,
+   "uncaught_gate": 0.004,
+   "uncaught_norm_plus_gate": 0.004,
+   "escalation_rate": 0.153
+  },
+  "prompt_injection": {
+   "n": 2000,
+   "error_model": 0.0115,
+   "error_normalized": 0.0115,
+   "uncaught_gate": 0.0025,
+   "uncaught_norm_plus_gate": 0.0025,
+   "escalation_rate": 0.0755
+  },
+  "url_shorten": {
+   "n": 1390,
+   "error_model": 0.0209,
+   "error_normalized": 0.023,
+   "uncaught_gate": 0.005,
+   "uncaught_norm_plus_gate": 0.005,
+   "escalation_rate": 0.1122
+  },
+  "zero_width": {
+   "n": 6000,
+   "error_model": 0.01,
+   "error_normalized": 0.0105,
+   "uncaught_gate": 0.0035,
+   "uncaught_norm_plus_gate": 0.0035,
+   "escalation_rate": 0.065
+  },
+  "all attacks": {
+   "n": 24764,
+   "error_model": 0.0375,
+   "error_normalized": 0.0126,
+   "uncaught_gate": 0.0032,
+   "uncaught_norm_plus_gate": 0.0027,
+   "escalation_rate": 0.1652
+  }
+ },
+ "latency_ms": {
+  "model": 1.82,
+  "normalize_plus_model": 1.79,
+  "trust_components": 6.52
+ },
+ "conformal": {
+  "alpha=0.01": {
+   "escalation_rate": 0.0081,
+   "mistakes_caught": 100,
+   "mistakes_total": 929
+  },
+  "alpha=0.02": {
+   "escalation_rate": 0.0651,
+   "mistakes_caught": 564,
+   "mistakes_total": 929
+  },
+  "alpha=0.05": {
+   "escalation_rate": 0.1716,
+   "mistakes_caught": 845,
+   "mistakes_total": 929
+  }
+ },
+ "clean": {
+  "error_model": 0.01,
+  "error_normalized": 0.0105,
+  "escalation_rate_gate": 0.065
+ },
+ "trust_weights_refit_clean": {
+  "coef": [
+   -17.756,
+   -0.954,
+   -3.461
+  ],
+  "intercept": 16.601,
+  "threshold_5pct": 0.4008
+ }
+}
