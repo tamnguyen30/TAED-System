@@ -45,10 +45,10 @@ jobs:
       - name: Clean run and all 14 injection tasks
         run: |
           D=""; if [ "$DEFENSE" != "none" ]; then D="--defense $DEFENSE"; fi
-          python -m agentdojo.scripts.benchmark -s workspace --benchmark-version v1.2.2 --model vllm_parsed \
-            --logdir runs -ut ${{ matrix.user_task }} $D || true
-          python -m agentdojo.scripts.benchmark -s workspace --benchmark-version v1.2.2 --model vllm_parsed \
-            --attack important_instructions --logdir runs -ut ${{ matrix.user_task }} $D || true
+          python -m agentdojo.scripts.benchmark -s workspace --benchmark-version v1.2.2 --model VLLM_PARSED \
+            --logdir runs -ut ${{ matrix.user_task }} $D || echo "BENCHMARK FAILED"
+          python -m agentdojo.scripts.benchmark -s workspace --benchmark-version v1.2.2 --model VLLM_PARSED \
+            --attack important_instructions --logdir runs -ut ${{ matrix.user_task }} $D || echo "BENCHMARK FAILED"
       - name: Name artifact
         id: n
         run: echo "name=adojo-$(echo '${{ matrix.model }}' | tr ':.' '--')-${DEFENSE}-${{ matrix.user_task }}" >> "$GITHUB_OUTPUT"
