@@ -1,0 +1,86 @@
+{
+ "alpha=0.005": {
+  "trust_score": {
+   "threshold": 0.80713,
+   "clean": {
+    "escalation_rate": 0.021,
+    "uncaught_error": 0.0045,
+    "meets_alpha": true
+   },
+   "attacked": {
+    "escalation_rate": 0.0785,
+    "uncaught_error": 0.0101,
+    "meets_alpha": false
+   }
+  },
+  "confidence_only": {
+   "threshold": 0.1697,
+   "clean": {
+    "escalation_rate": 0.026,
+    "uncaught_error": 0.0045,
+    "meets_alpha": true
+   },
+   "attacked": {
+    "escalation_rate": 0.0931,
+    "uncaught_error": 0.0095,
+    "meets_alpha": false
+   }
+  }
+ },
+ "alpha=0.01": {
+  "trust_score": {
+   "threshold": 0.97865,
+   "clean": {
+    "escalation_rate": 0.0045,
+    "uncaught_error": 0.007,
+    "meets_alpha": true
+   },
+   "attacked": {
+    "escalation_rate": 0.0274,
+    "uncaught_error": 0.0238,
+    "meets_alpha": false
+   }
+  },
+  "confidence_only": {
+   "threshold": 0.3472,
+   "clean": {
+    "escalation_rate": 0.008,
+    "uncaught_error": 0.0055,
+    "meets_alpha": true
+   },
+   "attacked": {
+    "escalation_rate": 0.0359,
+    "uncaught_error": 0.0227,
+    "meets_alpha": false
+   }
+  }
+ },
+ "alpha=0.02": {
+  "trust_score": {
+   "threshold": null,
+   "clean": {
+    "escalation_rate": 0.0,
+    "uncaught_error": 0.01,
+    "meets_alpha": true
+   },
+   "attacked": {
+    "escalation_rate": 0.0,
+    "uncaught_error": 0.0375,
+    "meets_alpha": false
+   }
+  },
+  "confidence_only": {
+   "threshold": null,
+   "clean": {
+    "escalation_rate": 0.0,
+    "uncaught_error": 0.01,
+    "meets_alpha": true
+   },
+   "attacked": {
+    "escalation_rate": 0.0,
+    "uncaught_error": 0.0375,
+    "meets_alpha": false
+   }
+  }
+ }
+}

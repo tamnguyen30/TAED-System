@@ -1,0 +1,202 @@
+{
+ "alpha=0.005": {
+  "homoglyph": {
+   "trust_score": {
+    "escalation_rate": 0.1558,
+    "uncaught_error": 0.006,
+    "meets_alpha": false,
+    "clean_escalation": 0.0375
+   },
+   "confidence_only": {
+    "escalation_rate": 0.2088,
+    "uncaught_error": 0.008,
+    "meets_alpha": false,
+    "clean_escalation": 0.048
+   }
+  },
+  "leetspeak": {
+   "trust_score": {
+    "escalation_rate": 0.1572,
+    "uncaught_error": 0.0065,
+    "meets_alpha": false,
+    "clean_escalation": 0.0365
+   },
+   "confidence_only": {
+    "escalation_rate": 0.187,
+    "uncaught_error": 0.007,
+    "meets_alpha": false,
+    "clean_escalation": 0.0415
+   }
+  },
+  "zero_width": {
+   "trust_score": {
+    "escalation_rate": 0.0585,
+    "uncaught_error": 0.004,
+    "meets_alpha": true,
+    "clean_escalation": 0.0585
+   },
+   "confidence_only": {
+    "escalation_rate": 0.057,
+    "uncaught_error": 0.0035,
+    "meets_alpha": true,
+    "clean_escalation": 0.057
+   }
+  },
+  "fake_domain": {
+   "trust_score": {
+    "escalation_rate": 0.0495,
+    "uncaught_error": 0.0044,
+    "meets_alpha": true,
+    "clean_escalation": 0.0505
+   },
+   "confidence_only": {
+    "escalation_rate": 0.0604,
+    "uncaught_error": 0.0029,
+    "meets_alpha": true,
+    "clean_escalation": 0.0545
+   }
+  },
+  "url_shorten": {
+   "trust_score": {
+    "escalation_rate": 0.0741,
+    "uncaught_error": 0.0094,
+    "meets_alpha": false,
+    "clean_escalation": 0.042
+   },
+   "confidence_only": {
+    "escalation_rate": 0.0849,
+    "uncaught_error": 0.005,
+    "meets_alpha": false,
+    "clean_escalation": 0.053
+   }
+  },
+  "prompt_injection": {
+   "trust_score": {
+    "escalation_rate": 0.062,
+    "uncaught_error": 0.0045,
+    "meets_alpha": true,
+    "clean_escalation": 0.0505
+   },
+   "confidence_only": {
+    "escalation_rate": 0.0635,
+    "uncaught_error": 0.003,
+    "meets_alpha": true,
+    "clean_escalation": 0.0545
+   }
+  },
+  "noise_insertion": {
+   "trust_score": {
+    "escalation_rate": 0.106,
+    "uncaught_error": 0.009,
+    "meets_alpha": false,
+    "clean_escalation": 0.0395
+   },
+   "confidence_only": {
+    "escalation_rate": 0.1235,
+    "uncaught_error": 0.0035,
+    "meets_alpha": true,
+    "clean_escalation": 0.053
+   }
+  }
+ },
+ "alpha=0.01": {
+  "homoglyph": {
+   "trust_score": {
+    "escalation_rate": 0.0647,
+    "uncaught_error": 0.0277,
+    "meets_alpha": false,
+    "clean_escalation": 0.006
+   },
+   "confidence_only": {
+    "escalation_rate": 0.0837,
+    "uncaught_error": 0.038,
+    "meets_alpha": false,
+    "clean_escalation": 0.012
+   }
+  },
+  "leetspeak": {
+   "trust_score": {
+    "escalation_rate": 0.0587,
+    "uncaught_error": 0.022,
+    "meets_alpha": false,
+    "clean_escalation": 0.0065
+   },
+   "confidence_only": {
+    "escalation_rate": 0.0752,
+    "uncaught_error": 0.027,
+    "meets_alpha": false,
+    "clean_escalation": 0.011
+   }
+  },
+  "zero_width": {
+   "trust_score": {
+    "escalation_rate": 0.0165,
+    "uncaught_error": 0.006,
+    "meets_alpha": true,
+    "clean_escalation": 0.0165
+   },
+   "confidence_only": {
+    "escalation_rate": 0.024,
+    "uncaught_error": 0.0045,
+    "meets_alpha": true,
+    "clean_escalation": 0.024
+   }
+  },
+  "fake_domain": {
+   "trust_score": {
+    "escalation_rate": 0.0116,
+    "uncaught_error": 0.0073,
+    "meets_alpha": true,
+    "clean_escalation": 0.0135
+   },
+   "confidence_only": {
+    "escalation_rate": 0.0146,
+    "uncaught_error": 0.0051,
+    "meets_alpha": true,
+    "clean_escalation": 0.0155
+   }
+  },
+  "url_shorten": {
+   "trust_score": {
+    "escalation_rate": 0.0302,
+    "uncaught_error": 0.0129,
+    "meets_alpha": false,
+    "clean_escalation": 0.0135
+   },
+   "confidence_only": {
+    "escalation_rate": 0.0295,
+    "uncaught_error": 0.0086,
+    "meets_alpha": true,
+    "clean_escalation": 0.0135
+   }
+  },
+  "prompt_injection": {
+   "trust_score": {
+    "escalation_rate": 0.0165,
+    "uncaught_error": 0.007,
+    "meets_alpha": true,
+    "clean_escalation": 0.0135
+   },
+   "confidence_only": {
+    "escalation_rate": 0.021,
+    "uncaught_error": 0.005,
+    "meets_alpha": true,
+    "clean_escalation": 0.0155
+   }
+  },
+  "noise_insertion": {
+   "trust_score": {
+    "escalation_rate": 0.0485,
+    "uncaught_error": 0.0125,
+    "meets_alpha": false,
+    "clean_escalation": 0.0125
+   },
+   "confidence_only": {
+    "escalation_rate": 0.0485,
+    "uncaught_error": 0.01,
+    "meets_alpha": true,
+    "clean_escalation": 0.013
+   }
+  }
+ }
+}
