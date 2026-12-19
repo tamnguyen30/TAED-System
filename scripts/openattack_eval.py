@@ -71,11 +71,29 @@ class TAEDVictim(oa.Classifier):
         return self.get_prob(input_).argmax(axis=1)
 
 
+def use_nltk_resources():
+    """OpenAttack's own data server (data.thunlp.org) has an expired TLS certificate. The three
+    resources these attackers need are standard NLTK data, so load them from NLTK's official
+    source instead of turning certificate checks off."""
+    import nltk
+    from nltk.corpus import wordnet
+    from OpenAttack.data_manager import DataManager
+    for pkg in ("punkt", "punkt_tab", "averaged_perceptron_tagger", "averaged_perceptron_tagger_eng", "wordnet", "omw-1.4"):
+        nltk.download(pkg, quiet=True)
+    local = {"TProcess.NLTKSentTokenizer": nltk.sent_tokenize,
+             "TProcess.NLTKPerceptronPosTagger": nltk.pos_tag,
+             "TProcess.NLTKWordNet": wordnet}
+    original = DataManager.load
+
+    def load(name, cached=True):
+        return local[name] if name in local else original(name, cached)
+    DataManager.load = load
+
+
 ATTACKERS = {
     "DeepWordBug": lambda: oa.attackers.DeepWordBugAttacker(),   # character edits
     "TextBugger": lambda: oa.attackers.TextBuggerAttacker(),     # character + word
     "PWWS": lambda: oa.attackers.PWWSAttacker(),                 # word synonyms (WordNet)
-    "TextFooler": lambda: oa.attackers.TextFoolerAttacker(),     # word synonyms (embeddings)
 }
 
 
@@ -91,6 +109,7 @@ def main():
     a = ap.parse_args()
     os.makedirs(a.out, exist_ok=True)
     from hybrid_defense import TAEDSystem
+    use_nltk_resources()
     victim = TAEDVictim(TAEDSystem(), a.victim, a.budget)
     attacker = ATTACKERS[a.attacker]()
 

@@ -18,7 +18,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        attacker: [DeepWordBug, TextBugger, PWWS, TextFooler]
+        attacker: [DeepWordBug, TextBugger, PWWS]
         victim: [model, normalized, full]
     steps:
       - uses: actions/checkout@v4
