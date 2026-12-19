@@ -1,0 +1,78 @@
+name: OpenAttack against the full TAED pipeline (PhishNChips held-out)
+# ACNS reviews A4/B/C3: established query-based attacks (OpenAttack) against the classifier,
+# normalization + classifier, and the full pipeline with the trust gate, at a fixed query budget.
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/openattack.yml, scripts/openattack_eval.py]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  attack:
+    name: ${{ matrix.attacker }} vs ${{ matrix.victim }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 340
+    strategy:
+      fail-fast: false
+      matrix:
+        attacker: [DeepWordBug, TextBugger, PWWS, TextFooler]
+        victim: [model, normalized, full]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install
+        run: |
+          python -m pip install -r requirements-demo.txt
+          python -m pip install --index-url https://download.pytorch.org/whl/cpu torch
+          python -m pip install OpenAttack datasets huggingface_hub tldextract
+      - name: Download PhishNChips
+        run: |
+          python - <<'EOF'
+          from huggingface_hub import HfApi, hf_hub_download
+          import shutil, os
+          f = next(x for x in HfApi().list_repo_files("AreLit/PhishNChips", repo_type="dataset") if x.endswith("core_emails.csv"))
+          os.makedirs("data/phishnchips", exist_ok=True)
+          shutil.copy(hf_hub_download("AreLit/PhishNChips", f, repo_type="dataset"), "data/phishnchips/core_emails.csv")
+          EOF
+      - name: Attack
+        run: python scripts/openattack_eval.py --pnc data/phishnchips/core_emails.csv --attacker ${{ matrix.attacker }} --victim ${{ matrix.victim }} --n 100 --budget 2000 --out results/openattack
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: openattack-${{ matrix.attacker }}-${{ matrix.victim }}
+          path: results/openattack/
+          retention-days: 30
+
+  save:
+    needs: attack
+    if: always()
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: openattack-*
+          path: collected
+          merge-multiple: true
+      - name: Summary table and results branch
+        run: |
+          python - <<'EOF' >> "$GITHUB_STEP_SUMMARY"
+          import json, glob
+          print("| Attacker | Victim | Attacked | Success | Median queries | Median word change |\n|---|---|---|---|---|---|")
+          for f in sorted(glob.glob("collected/*.json")):
+              s = json.load(open(f))["summary"]
+              print(f"| {s['attacker']} | {s['victim']} | {s['attacked']} | {s['attack_success_rate']:.1%} | {s['median_queries_success']} | {s['median_word_change_success']} |")
+          EOF
+          mkdir -p results/openattack && cp collected/*.json results/openattack/ || true
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          BR="results/openattack-${{ github.run_id }}"
+          git checkout -b "$BR"
+          git add -f results/openattack
+          git commit -m "OpenAttack results (run ${{ github.run_id }})" || exit 0
+          git push origin "$BR"
