@@ -76,12 +76,16 @@ AgentSentry (Zhang et al., 2026; code public on AgentDojo) blocks instruction-st
 - **Step 1 (Dec 11):** local models on CPU cannot be the testbed.
   - Llama 3.1 8B completed 1 of 10 clean tasks.
   - Qwen3 8B's attacked runs timed out.
+- **Factual-poisoning track, built (Dec 19):** `agentic_taed/agentdojo_ext/` on `research/agentic-taed` adds a `factual_poison` attack to standard AgentDojo. It plants plausible wrong values, with no instructions, in AgentDojo's own injection slots for the 7 single-fact workspace tasks, and scores them with AgentDojo's own checks.
+  - Our regex filter, the fact_trust_v3 answer gate and AgentSentry are registered as standard `--defense` options, so every arm runs through the same command.
+  - Offline preview with no model, assuming the agent repeats the planted value: the gate blocks 4 of 7. The misses are place names v3 does not extract.
+  - `.github/workflows/agentdojo-compare.yml` runs the full table once a model is available.
 - **Blocked on:** the lab GPU or an API model (ideally Qwen3-Max, AgentSentry's backbone), and SSH access to the lab server (it refuses connections on port 22 over the VPN).
 
 ## Next steps
 
 1. Get a model for the comparison table (lab GPU or API), then run the standard AgentDojo track with all baselines and AgentSentry.
-2. Turn our factual-poisoning tasks into AgentDojo injection tasks and run the same arms. This is where AgentSentry is expected to fail.
+2. Run the factual-poisoning track (built) with all arms, including AgentSentry, which is expected to fail there. Extend place-name extraction in a v4 and test it on a fresh held-out set.
 3. Paper revision:
    - OpenAttack: add synonym-attack defenses (PWWS is the weak point) and report link-restored success.
    - Signed attributions in place of dictionary alignment.
