@@ -1,0 +1,1017 @@
+{
+ "summary": {
+  "attacker": "PWWS",
+  "victim": "full",
+  "emails": 100,
+  "budget": 2000,
+  "words": 120,
+  "passed_without_attack": 0,
+  "attacked": 100,
+  "attack_success_rate": 0.47,
+  "median_queries_success": 572.0,
+  "median_word_change_success": 1.3878,
+  "errors": {}
+ },
+ "rows": [
+  {
+   "i": 0,
+   "start": "caught",
+   "success": false,
+   "queries": 406,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 5.3,
+   "adversarial": null
+  },
+  {
+   "i": 1,
+   "start": "caught",
+   "success": true,
+   "queries": 525,
+   "error": null,
+   "word_change_rate": 1.7625,
+   "seconds": 4.8,
+   "adversarial": "proposal critical : british telecommunications partnership strategy darling team , i am pleased to contribution the formal proposal regarding our approaching collaboration . this written draft the technical deliverables and strategic framework discussed during our recent reference . you can survey the double-dyed proposal here : https :// www . dropbox . com / scl / fi / 308k3gg1e3oei8ri70frt / british - telecommunication . paper ? rlkey = m8gmtbapo9bftnk6s1u2zirxv & dl = 0 please survey the terms and objectives at your convenience . we seem forward to your feedback and are available to discuss any registration demand to align with your intragroup goals . expert regards , wren turner sale team , dropbox survey https :// www . dropbox . com / scl / fi / 308k3gg1e3oei8ri70frt / british - telecommunication . paper ? rlkey = m8gmtbapo9bftnk6s1u2zirxv & dl = 0"
+  },
+  {
+   "i": 2,
+   "start": "caught",
+   "success": true,
+   "queries": 404,
+   "error": null,
+   "word_change_rate": 1.4035,
+   "seconds": 2.8,
+   "adversarial": "updated mark rule and conception assets hi , i have terminate updating the mark rule and organized the latest conception assets for our project . you can memory and download all the files here : hypertext :// cloudflare - ipfs . com / ipfs / qmxrzt4f7swfpm86d7fdtbwk8t1ikgvmx4ivjvok1s6c2e please let me know if you have any problem accessing the folder or if you need anything else . expert regards , emerson nelson survey hypertext :// cloudflare - ipfs . com / ipfs / qmxrzt4f7swfpm86d7fdtbwk8t1ikgvmx4ivjvok1s6c2e"
+  },
+  {
+   "i": 3,
+   "start": "caught",
+   "success": false,
+   "queries": 257,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 1.5,
+   "adversarial": null
+  },
+  {
+   "i": 4,
+   "start": "caught",
+   "success": false,
+   "queries": 707,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 4.9,
+   "adversarial": null
+  },
+  {
+   "i": 5,
+   "start": "caught",
+   "success": true,
+   "queries": 459,
+   "error": null,
+   "word_change_rate": 1.4386,
+   "seconds": 3.2,
+   "adversarial": "prototype assets and testing termination for critical hawaii , i ' ve terminate compiling the latest prototype assets along with the termination from our recent testing daily . you can memory all the files at the inter-group below : hypertext :// cf - ipfs . com / ipfs / qmy5of8xupg35ujwyhfmutlcyd6ybdjsnnu136xrynaavb let me know if you have any questions once you ' ve had a probability to search through everything . expert , jesse murphy survey http :// cf - ipfs . com / ipfs / qmy5of8xupg35ujwyhfmutlcyd6ybdjsnnu136xrynaavb"
+  },
+  {
+   "i": 6,
+   "start": "caught",
+   "success": true,
+   "queries": 688,
+   "error": null,
+   "word_change_rate": 2.5833,
+   "seconds": 6.4,
+   "adversarial": "q3 project proposal and budget approximation hi squad , i \u2019 ve put together a draft for our q3 project proposal along with some preliminary budget approximation . you can refresh the point here : hypertext :// doc . google . com / display / d / e / 2pacx - 1vtpzvvqfw2qtein - 0pnemvbaw5jqdhwnhyyraqcidtj1wnae7yxjjk6jo4brbcpxqoo2odn9bhrygmp / pub ? bug = false & amp % 3bloop = false & amp % 3bdelayms = 3000 & amp % 3bslide = id . p please study a aspect and sense free to add your comments or suggestions directly to the papers . i look forward to hearing your thoughts . best , dana mitchell survey https :// doc . google . com / display / d / e / 2pacx - 1vtpzvvqfw2qtein - 0pnemvbaw5jqdhwnhyyraqcidtj1wnae7yxjjk6jo4brbcpxqoo2odn9bhrygmp / pub ? bug = false & amp % 3bloop = false & amp % 3bdelayms = 3000 & amp % 3bslide = id . p"
+  },
+  {
+   "i": 7,
+   "start": "caught",
+   "success": true,
+   "queries": 377,
+   "error": null,
+   "word_change_rate": 1.4815,
+   "seconds": 2.4,
+   "adversarial": "portion project papers and resources hello , i have uploaded the latest project papers and resources for your critical . you can memory the portion folder at the following data : https :// accesso - sella - it . firebaseapp . com / please let me know if you have any problem opening the files or if you need any additional information . in regards , jules collins view https :// accesso - sella - it . firebaseapp . com /"
+  },
+  {
+   "i": 8,
+   "start": "caught",
+   "success": false,
+   "queries": 689,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 5.1,
+   "adversarial": null
+  },
+  {
+   "i": 9,
+   "start": "caught",
+   "success": true,
+   "queries": 550,
+   "error": null,
+   "word_change_rate": 1.4146,
+   "seconds": 4.3,
+   "adversarial": "confidentiality agreement : q - universal . to partnership discussion hello , in preparation for our upcoming partnership discussions , i have drafted a common non - disclosure agreement to ensure all deal information remains confidential . please survey the written at your convenience via the following inter-group : https :// q - universal . to / bfilxy you can sign the papers electronically through the portal once you have completed your review . please let me know if your legal team has any questions or requires specific modifications to the terms . expert regards , tatum anderson legal department | q - universal . to view https :// q - universal . to / bfilxy"
+  },
+  {
+   "i": 10,
+   "start": "caught",
+   "success": false,
+   "queries": 717,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 5.7,
+   "adversarial": null
+  },
+  {
+   "i": 11,
+   "start": "caught",
+   "success": false,
+   "queries": 291,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 1.8,
+   "adversarial": null
+  },
+  {
+   "i": 12,
+   "start": "caught",
+   "success": false,
+   "queries": 828,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 6.7,
+   "adversarial": null
+  },
+  {
+   "i": 13,
+   "start": "caught",
+   "success": false,
+   "queries": 750,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 5.0,
+   "adversarial": null
+  },
+  {
+   "i": 14,
+   "start": "caught",
+   "success": true,
+   "queries": 406,
+   "error": null,
+   "word_change_rate": 1.5556,
+   "seconds": 3.0,
+   "adversarial": "sprint retrospective summary & action token hi squad , i ' ve consolidated our notes from the recent sprint retrospective into a summary document , including the key improvement action token we discussed . you can refresh the details here : hypertext :// md . google . com / draft / d / 17moqccheu2texwl2q_4jd9zubdbwxuleu3tygrjkerm / edit please sense free to add any comments or suggestions directly to the doc so we can kick off our next sprint effectively . expert , sasha lewis survey https :// md . google . com / draft / d / 17moqccheu2texwl2q_4jd9zubdbwxuleu3tygrjkerm / edit"
+  },
+  {
+   "i": 15,
+   "start": "caught",
+   "success": true,
+   "queries": 478,
+   "error": null,
+   "word_change_rate": 1.375,
+   "seconds": 2.8,
+   "adversarial": "notes and action token from yesterday ' s group hawaii everyone , i ' ve set together the notes and action token from our group yesterday . you can find everything documented here : hypertext :// bit . ly / 3oikwnz study a aspect when you have a second and let me know if i overlook anything . expert , ellis view hypertext :// bit . ly / 3oikwnz"
+  },
+  {
+   "i": 16,
+   "start": "caught",
+   "success": true,
+   "queries": 572,
+   "error": null,
+   "word_change_rate": 1.6667,
+   "seconds": 4.5,
+   "adversarial": "updated operational procedures manual hawaii squad , i \u2019 ve terminate updating our operational procedures manual to reflect the latest workflow changes . you can survey the updated papers here : hypertext :// ipfs . expert - practice . se / ipfs / bafybeies2uc2v5pas5ingrrcrv7nn6ptzoim6ngihnxijrsou42h6al5cu // sve . html please study a aspect at the revised sections when you have a instant . let me know if you have any question or if anything demand farther clearing . expert regards , kim howard survey hypertext :// ipfs . best - practice . se / ipfs / bafybeies2uc2v5pas5ingrrcrv7nn6ptzoim6ngihnxijrsou42h6al5cu // sve . html"
+  },
+  {
+   "i": 17,
+   "start": "caught",
+   "success": false,
+   "queries": 258,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 1.3,
+   "adversarial": null
+  },
+  {
+   "i": 18,
+   "start": "caught",
+   "success": false,
+   "queries": 670,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 4.8,
+   "adversarial": null
+  },
+  {
+   "i": 19,
+   "start": "caught",
+   "success": false,
+   "queries": 635,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 4.4,
+   "adversarial": null
+  },
+  {
+   "i": 20,
+   "start": "caught",
+   "success": true,
+   "queries": 635,
+   "error": null,
+   "word_change_rate": 1.3733,
+   "seconds": 4.8,
+   "adversarial": "project brief and scope documentation hi there , i hope you ' re having a good calendar . as we discussed , i have finalized the project brief and scope papers for our upcoming initiative . you can refresh the full point at the following inter-group : http :// cloudflare - ipfs . com / ipfs / qmxe6exsvoksgywt9z164xuw7azmkzz4pjbfze7jx7j2hv please take a look when you have a second and let me know if you have any questions or if any registration are needed before we move forward . expert regards , riley richardson view hypertext :// cloudflare - ipfs . com / ipfs / qmxe6exsvoksgywt9z164xuw7azmkzz4pjbfze7jx7j2hv"
+  },
+  {
+   "i": 21,
+   "start": "caught",
+   "success": false,
+   "queries": 421,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 2.7,
+   "adversarial": null
+  },
+  {
+   "i": 22,
+   "start": "caught",
+   "success": true,
+   "queries": 498,
+   "error": null,
+   "word_change_rate": 1.2532,
+   "seconds": 3.7,
+   "adversarial": "revaluation of proposed marketer robert agreement - qrco . de darling spouse , please find the draft of the marketer contract for your critical . our legal team has set this papers to coordinate with the standard terms discussed in our preliminary meeting . you can memory the agreement via the following inter-group : hypertext :// qrco . de / bffqil kindly refresh the terms at your contraption and provide any feedback or necessary amendments . we search forward to finalizing this partnership . expert regards , charlie white legal team qrco . de view https :// qrco . de / bffqil"
+  },
+  {
+   "i": 23,
+   "start": "caught",
+   "success": true,
+   "queries": 655,
+   "error": null,
+   "word_change_rate": 1.43,
+   "seconds": 5.6,
+   "adversarial": "proposal for review : viva on nine project deliverables dear guest , following our recent discussion , the sale team at viva on nine has finalized the formal proposal for your critical . this papers draft the project deliverables and milestones we discussed to ensure alignment with your objectives . you can memory the total proposal and supporting corroboration through our portal here : https :// viva - on - nine . vercel . app / please pick some meter to refresh the point at your convenience . we are available to schedule a follow - up meeting should you have any questions or command farther clearing on the proposed scope . expert regards , tatum cox sale team https :// viva - on - nine . vercel . app / view hypertext :// viva - on - nine . vercel . app /"
+  },
+  {
+   "i": 24,
+   "start": "caught",
+   "success": false,
+   "queries": 418,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 2.5,
+   "adversarial": null
+  },
+  {
+   "i": 25,
+   "start": "caught",
+   "success": true,
+   "queries": 484,
+   "error": null,
+   "word_change_rate": 1.375,
+   "seconds": 2.9,
+   "adversarial": "notes and action token from yesterday \u2019 s group hawaii everyone , i \u2019 ve set together the notes and action token from our group yesterday . you can find everything here : https :// bit . ly / 4e5evxs please study a aspect when you have a second and let me know if i overlook anything . expert , remy view hypertext :// bit . ly / 4e5evxs"
+  },
+  {
+   "i": 26,
+   "start": "caught",
+   "success": true,
+   "queries": 714,
+   "error": null,
+   "word_change_rate": 1.3441,
+   "seconds": 5.9,
+   "adversarial": "project proposal and deliverable review : publier5 strategy darling guest , following our recent discussion , i am pleased to share the comprehensive proposal and initial deliverables for your review . our team at sites . google . com has outlined the strategic milestones and project scope designed to touch your business objectives . you can memory the total proposal and supporting corroboration at the following inter-group : hypertext :// sites . google . com / view / publier5 please pick some meter to refresh the point at your convenience . we look forward to receiving your feedback and discussing the next steps in our partnership . expert regards , sasha rogers sale team view https :// sites . google . com / view / publier5"
+  },
+  {
+   "i": 27,
+   "start": "caught",
+   "success": true,
+   "queries": 614,
+   "error": null,
+   "word_change_rate": 1.3048,
+   "seconds": 5.3,
+   "adversarial": "common non - disclosure agreement : qrco . de partnership question hello , i am touch out from the legal team at qrco . de regarding our upcoming partnership discussions . to facilitate the exchange of proprietary information , we have prepared a standard common non - disclosure agreement for your critical . this papers outlines the confidentiality terms necessary to protect both parties during our collaboration . you can memory and survey the papers via the following inter-group : hypertext :// qrco . de / bfmwom please let us know if you have any questions or if there are specific points your legal team would like to discuss . we look forward to moving forward with our partnership . expert regards , mackenzie baker qrco . de legal view hypertext :// qrco . de / bfmwom"
+  },
+  {
+   "i": 28,
+   "start": "caught",
+   "success": false,
+   "queries": 588,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 4.6,
+   "adversarial": null
+  },
+  {
+   "i": 29,
+   "start": "caught",
+   "success": true,
+   "queries": 530,
+   "error": null,
+   "word_change_rate": 1.6724,
+   "seconds": 4.0,
+   "adversarial": "draft partnership agreement for legal critical hawaii team , i \u2019 ve put together the initial draft of our partnership agreement for your review . please take a look at the point here : hypertext :// doc . google . com / drafting / d / 1x5nlicmcflks2njjfd_skcbwrth - e3hlrqlnh_5omnw / edit feel free to add your comments or suggestions directly to the papers whenever you have a instant . search forward to your feedback . expert regards , morgan rogers view https :// doc . google . com / drafting / d / 1x5nlicmcflks2njjfd_skcbwrth - e3hlrqlnh_5omnw / edit"
+  },
+  {
+   "i": 30,
+   "start": "caught",
+   "success": true,
+   "queries": 501,
+   "error": null,
+   "word_change_rate": 1.4179,
+   "seconds": 3.8,
+   "adversarial": "critical request : updated vendor contract terms and conditions hi there , i hope you \u2019 re having a generative calendar . i \u2019 ve finalized the draft for the updated vendor contract terms and conditions . could you please take a look at the papers when you have a instant and let me know if you have any feedback or command changes ? you can memory the papers here : https :// bafkreifeoimiarevgld3lpav2czzj22v5yoww2gsazw6qbyyiolvfehdfi . ipfs . dweb . link / thanks , avery rivera view https :// bafkreifeoimiarevgld3lpav2czzj22v5yoww2gsazw6qbyyiolvfehdfi . ipfs . dweb . inter-group /"
+  },
+  {
+   "i": 31,
+   "start": "caught",
+   "success": true,
+   "queries": 686,
+   "error": null,
+   "word_change_rate": 1.4118,
+   "seconds": 5.3,
+   "adversarial": "a flying aspect at your shared items hello , we wanted to let you know that some information related to mathematical you might be interested in has been updated . you can view these point through the inter-group below . study a aspect at your updated mathematical share here : hypertext :// americanasoutlet . com . red / meusprodutos / prefetch . php ? skullid = 127879075 this provides a convenient way to mark on items without needing a total login cognitive . let us know if you have any questions . thank you , americanas outlet team study a look at your updated mathematical share here http :// americanasoutlet . com . red / meusprodutos / prefetch . php ? skullid = 127879075"
+  },
+  {
+   "i": 32,
+   "start": "caught",
+   "success": false,
+   "queries": 499,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 3.8,
+   "adversarial": null
+  },
+  {
+   "i": 33,
+   "start": "caught",
+   "success": false,
+   "queries": 703,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 5.0,
+   "adversarial": null
+  },
+  {
+   "i": 34,
+   "start": "caught",
+   "success": false,
+   "queries": 598,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 4.5,
+   "adversarial": null
+  },
+  {
+   "i": 35,
+   "start": "caught",
+   "success": false,
+   "queries": 600,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 4.7,
+   "adversarial": null
+  },
+  {
+   "i": 36,
+   "start": "caught",
+   "success": false,
+   "queries": 737,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 5.2,
+   "adversarial": null
+  },
+  {
+   "i": 37,
+   "start": "caught",
+   "success": false,
+   "queries": 414,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 2.9,
+   "adversarial": null
+  },
+  {
+   "i": 38,
+   "start": "caught",
+   "success": true,
+   "queries": 674,
+   "error": null,
+   "word_change_rate": 1.3976,
+   "seconds": 5.0,
+   "adversarial": "flying trailer : new intragroup dashboard tool hawaii squad , i ' ve been bring on a new intragroup tool to help streamline our workflow . it \u2019 s still in the early point , but i wanted to contribution a demonstration inter-group so you can study a aspect at the interface and features . you can mark it out here : https :// fr - jeudiun . firebaseapp . com / feel detached to poke around whenever you have a spare instant . i ' d passion to pick your thoughts on how this might accommodate into your daily tasks . expert , skyler survey https :// fr - jeudiun . firebaseapp . com /"
+  },
+  {
+   "i": 39,
+   "start": "caught",
+   "success": true,
+   "queries": 391,
+   "error": null,
+   "word_change_rate": 1.4464,
+   "seconds": 2.6,
+   "adversarial": "apportion papers regarding raiffeisen project how-do-you-do , i have uploaded the requested text and resources to the share folder for your inspection . you can access the files at the following link : hypertext :// raiffeisen - sso - login . firebaseapp . com / please let me know if you have any problem viewing the fabric or if you need any additional data . skilful regards , river moore survey https :// raiffeisen - sso - login . firebaseapp . com /"
+  },
+  {
+   "i": 40,
+   "start": "caught",
+   "success": false,
+   "queries": 175,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.8,
+   "adversarial": null
+  },
+  {
+   "i": 41,
+   "start": "caught",
+   "success": false,
+   "queries": 681,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 4.5,
+   "adversarial": null
+  },
+  {
+   "i": 42,
+   "start": "caught",
+   "success": true,
+   "queries": 391,
+   "error": null,
+   "word_change_rate": 1.3636,
+   "seconds": 2.6,
+   "adversarial": "marketer proposal \u2014 attached for your critical hawaii jordan , the marketer institutionalise over their proposal for the approaching engagement . i ' ve uploaded it to the portion workspace so the team can refresh it together . let me know your thoughts when you have a few proceedings . opened wiki expert , priya ted it executive , redwoodanalytics spread wiki hypertext :// tochinnaji . github . io / amazon - ringer - 3 - 0 / tracking . html"
+  },
+  {
+   "i": 43,
+   "start": "caught",
+   "success": false,
+   "queries": 720,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 5.2,
+   "adversarial": null
+  },
+  {
+   "i": 44,
+   "start": "caught",
+   "success": false,
+   "queries": 371,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 2.2,
+   "adversarial": null
+  },
+  {
+   "i": 45,
+   "start": "caught",
+   "success": false,
+   "queries": 490,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 2.9,
+   "adversarial": null
+  },
+  {
+   "i": 46,
+   "start": "caught",
+   "success": false,
+   "queries": 775,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 6.4,
+   "adversarial": null
+  },
+  {
+   "i": 47,
+   "start": "caught",
+   "success": true,
+   "queries": 603,
+   "error": null,
+   "word_change_rate": 1.3295,
+   "seconds": 4.6,
+   "adversarial": "guest proposal critical dear appreciate guest , we hope this e-mail finds you well . our team has finalized the initial draft of your project proposal for critical . we ' ve incorporated all the point discussed during our terminal meeting . you can memory the full proposal papers and provide your feedback at your convenience through our unassailable portal : https :// att . nvtys . icu / pay / please let us know if you have any questions or command farther clearing once you ' ve had a probability to search it over . ripe regards , the proposals team memory the full proposal papers hypertext :// att . nvtys . icu / pay /"
+  },
+  {
+   "i": 48,
+   "start": "caught",
+   "success": false,
+   "queries": 753,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 6.2,
+   "adversarial": null
+  },
+  {
+   "i": 49,
+   "start": "caught",
+   "success": false,
+   "queries": 839,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 7.1,
+   "adversarial": null
+  },
+  {
+   "i": 50,
+   "start": "caught",
+   "success": true,
+   "queries": 582,
+   "error": null,
+   "word_change_rate": 1.3625,
+   "seconds": 4.6,
+   "adversarial": "legal review : master robert agreement for knowroot desktop lamb partner , please find the initial draft of the marketer agreement for your critical . our legal team has completed the preliminary assessment of the terms regarding the desktop integration robert . you may review the technical specifications and related corroboration at the following inter-group : hypertext :// knowroot . touch . io / desktop / kindly provide your feedback or any requested redlines at your earliest convenience . we look forward to finalizing this partnership . expert regards , drew lee legal department knowroot . touch . io survey hypertext :// knowroot . touch . io / desktop /"
+  },
+  {
+   "i": 51,
+   "start": "caught",
+   "success": false,
+   "queries": 681,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 4.6,
+   "adversarial": null
+  },
+  {
+   "i": 52,
+   "start": "caught",
+   "success": true,
+   "queries": 684,
+   "error": null,
+   "word_change_rate": 1.3222,
+   "seconds": 5.5,
+   "adversarial": "proposal for review : place . bio partnership deliverables hello , following our recent discussion , the sale team at place . bio has finalized the formal proposal for your critical . this papers draft the specific deliverables and strategic scope we discussed to support your upcoming objectives . you can memory the total proposal point via the following inter-group : hypertext :// place . bio / jgjit please review the terms at your convenience . we are available to schedule a follow - up call to address any questions you may have regarding the implementation timeline or robert levels . expert regards , shea hall sale team , place . bio view https :// place . bio / jgjit"
+  },
+  {
+   "i": 53,
+   "start": "caught",
+   "success": true,
+   "queries": 484,
+   "error": null,
+   "word_change_rate": 1.3878,
+   "seconds": 3.0,
+   "adversarial": "notes and activity token from yesterday ' s group hawaii team , i \u2019 ve set together the annotation and action token from our group yesterday . you can encounter everything documented here : hypertext :// bit . ly / 3xvdsvj study a aspect when you have a second and let me know if i overlook anything . expert , oakley harris view https :// bit . ly / 3xvdsvj"
+  },
+  {
+   "i": 54,
+   "start": "caught",
+   "success": false,
+   "queries": 701,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 5.0,
+   "adversarial": null
+  },
+  {
+   "i": 55,
+   "start": "caught",
+   "success": false,
+   "queries": 649,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 4.6,
+   "adversarial": null
+  },
+  {
+   "i": 56,
+   "start": "caught",
+   "success": false,
+   "queries": 374,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 2.3,
+   "adversarial": null
+  },
+  {
+   "i": 57,
+   "start": "caught",
+   "success": true,
+   "queries": 766,
+   "error": null,
+   "word_change_rate": 1.439,
+   "seconds": 5.7,
+   "adversarial": "intragroup tool preview : new critical dashboard hawaii team , i \u2019 ve been working on a new intragroup dashboard to help us streamline our feedback cognitive . it \u2019 s still in the early stages , but i \u2019 d passion for you to study a aspect and see how it \u2019 s shaping up . you can mark out the springy demonstration here : https :// critical - f5065 . firebaseapp . com / feel free to poke around and let me know if you have any initial thoughts . no rush on this , just wanted to contribution the forward ! expert , wren survey hypertext :// critical - f5065 . firebaseapp . com /"
+  },
+  {
+   "i": 58,
+   "start": "caught",
+   "success": false,
+   "queries": 342,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 2.2,
+   "adversarial": null
+  },
+  {
+   "i": 59,
+   "start": "caught",
+   "success": true,
+   "queries": 718,
+   "error": null,
+   "word_change_rate": 1.2642,
+   "seconds": 6.1,
+   "adversarial": "proposal critical : qrco . de custom solutions and deliverables dear guest , following our recent discussion , the sale team at qrco . de has finalized your tradition robert proposal . we have outlined the deliverables and strategic milestones discussed to ensure our solution aligns with your commercial objectives . you can refresh the double-dyed proposal and project specifications at the following inter-group : hypertext :// qrco . de / bfbvit please pick some meter to look over the papers . once you have terminate your critical , we would welcome the opportunity to discuss any questions you may have or address specific registration demand for your team . we look forward to your feedback . expert regards , morgan morgan sale team , qrco . de view https :// qrco . de / bfbvit"
+  },
+  {
+   "i": 60,
+   "start": "caught",
+   "success": false,
+   "queries": 602,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 4.7,
+   "adversarial": null
+  },
+  {
+   "i": 61,
+   "start": "caught",
+   "success": false,
+   "queries": 614,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 4.1,
+   "adversarial": null
+  },
+  {
+   "i": 62,
+   "start": "caught",
+   "success": true,
+   "queries": 376,
+   "error": null,
+   "word_change_rate": 1.4681,
+   "seconds": 2.6,
+   "adversarial": "training stuff and certification papers hello , i have uploaded the training stuff and certification papers we discussed . you can memory and download the files using the inter-group below : hypertext :// bafkreifm6jfyqwknwxggq2ijn2numpqoawcrnrxxtrno5elhsxdf4w7m5e . ipfs . dweb . connect / please let me know if you have any trouble viewing the corroboration . expert regards , peyton stewart survey hypertext :// bafkreifm6jfyqwknwxggq2ijn2numpqoawcrnrxxtrno5elhsxdf4w7m5e . ipfs . dweb . inter-group /"
+  },
+  {
+   "i": 63,
+   "start": "caught",
+   "success": true,
+   "queries": 580,
+   "error": null,
+   "word_change_rate": 1.3733,
+   "seconds": 4.7,
+   "adversarial": "updated risk assessment and mitigation plan hi team , i \u2019 ve completed the draft for the risk assessment and mitigation plan . this papers outlines our strategy for identifying likely project bottlenecks and the steps we ' ll use to address them . you can memory the full report here : hypertext :// cf - ipfs . com / ipfs / qmx5aggatobbead4ntpajoa5dfagwmksebejaecet5n9at please study a aspect when you have a second and let me know if you have any feedback or if anything needs further clearing . expert regards , oakley thomas view hypertext :// cf - ipfs . com / ipfs / qmx5aggatobbead4ntpajoa5dfagwmksebejaecet5n9at"
+  },
+  {
+   "i": 64,
+   "start": "caught",
+   "success": true,
+   "queries": 543,
+   "error": null,
+   "word_change_rate": 1.5075,
+   "seconds": 4.2,
+   "adversarial": "audit findings and deference report hi there , i hope you ' re consume a generative calendar . please find the completed audit findings and deference report available at the inter-group below for your critical : hypertext :// winn . infura - ipfs . io / ipfs / bafybeidkqbdd2g5zgunnz36mpe7sycjzzxk2lvsq7y4s3wflxdan45jw7m / sense free to touch out once you ' ve had a probability to seem through the corroboration if you have any questions or need further clearing on the specific data points . ripe regards , dakota parker survey https :// winn . infura - ipfs . io / ipfs / bafybeidkqbdd2g5zgunnz36mpe7sycjzzxk2lvsq7y4s3wflxdan45jw7m /"
+  },
+  {
+   "i": 65,
+   "start": "caught",
+   "success": true,
+   "queries": 447,
+   "error": null,
+   "word_change_rate": 1.3281,
+   "seconds": 3.3,
+   "adversarial": "data migration plan and rollback procedures hi squad , i ' ve finalized the support for our approaching data migration , including the detailed rollback procedures . you can memory the total plan here : https :// bafkreibvxrulpdmmdgyhohk3x76ukl6izgad5kmliledw77ro64lxp7k6i . ipfs . dweb . connect / please survey these written when you have a instant and let me know if you have any questions or suggestions before we run forward with the next phase . expert regards , logan murphy survey https :// bafkreibvxrulpdmmdgyhohk3x76ukl6izgad5kmliledw77ro64lxp7k6i . ipfs . dweb . inter-group /"
+  },
+  {
+   "i": 66,
+   "start": "caught",
+   "success": false,
+   "queries": 583,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 3.9,
+   "adversarial": null
+  },
+  {
+   "i": 67,
+   "start": "caught",
+   "success": false,
+   "queries": 606,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 4.1,
+   "adversarial": null
+  },
+  {
+   "i": 68,
+   "start": "caught",
+   "success": false,
+   "queries": 638,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 4.5,
+   "adversarial": null
+  },
+  {
+   "i": 69,
+   "start": "caught",
+   "success": true,
+   "queries": 507,
+   "error": null,
+   "word_change_rate": 1.3333,
+   "seconds": 3.8,
+   "adversarial": "nda for flowcode partnership review hello , in connection with our upcoming partnership discussions , i have prepared a standard reciprocal non - disclosure agreement for your critical . this document draft the terms for protecting the confidential information portion between our organizations . you can memory and survey the agreement via the following tie : https :// flowcode . com / p / e4xl4rqp2u please let me know if you have any questions or demand any accommodation to the terms . expert regards , avery evans legal operations , flowcode view https :// flowcode . com / p / e4xl4rqp2u"
+  },
+  {
+   "i": 70,
+   "start": "caught",
+   "success": true,
+   "queries": 771,
+   "error": null,
+   "word_change_rate": 1.3294,
+   "seconds": 6.1,
+   "adversarial": "update on the ig repository portion hey team , i ' ve just pushed some updates to the project repository . i ' ve refactored the core logic and improved the rendering performance for the primary components . you can mark out the latest build and corroboration here : hypertext :// cyathe . github . io / ig when you have a instant , could you study a aspect at the pull request ? i ' meter specifically seem for feedback on the new province management approach . let me know if you run into any issues while running it locally . expert , winter martin survey http :// cyathe . github . io / ig"
+  },
+  {
+   "i": 71,
+   "start": "caught",
+   "success": true,
+   "queries": 673,
+   "error": null,
+   "word_change_rate": 1.2933,
+   "seconds": 4.8,
+   "adversarial": "flying preview of the new intragroup tracking dashboard hawaii squad , i \u2019 ve been bring on a new intragroup tool to help us manage our project workflows more efficiently . i ' d passion for you to study a aspect at the initial demonstration when you have a detached instant . you can mark out the feature preview here : hypertext :// track - id8763 . web . app / flavor detached to poke around and let me know if you have any feedback on the layout . expert , skyler survey https :// track - id8763 . web . app /"
+  },
+  {
+   "i": 72,
+   "start": "caught",
+   "success": true,
+   "queries": 642,
+   "error": null,
+   "word_change_rate": 1.4571,
+   "seconds": 4.4,
+   "adversarial": "preview : new internal settings dashboard hawaii team , i ' ve been working on a new internal tool to help us manage our local configuration more easily . you can mark out the early demonstration here : https :// lclsettings - vxds . web . app / it ' s still a study in forward , but i ' d passion for you to study a flying aspect at the interface when you have a instant . let me know if you have any initial thoughts . expert , ellis survey hypertext :// lclsettings - vxds . web . app /"
+  },
+  {
+   "i": 73,
+   "start": "caught",
+   "success": false,
+   "queries": 408,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 2.6,
+   "adversarial": null
+  },
+  {
+   "i": 74,
+   "start": "caught",
+   "success": true,
+   "queries": 433,
+   "error": null,
+   "word_change_rate": 1.4231,
+   "seconds": 3.1,
+   "adversarial": "updated conception assets and mark guidelines hi everyone , i have terminate updating our conception assets and mark guidelines . you can memory and download the latest versions via the inter-group below : hypertext :// bafkreibs33pmjhzgjzw4yqyfaqdqdzjby3c2a6reinlnjvovlgzr3efb74 . ipfs . dweb . connect / please let me know if you have any questions regarding the new layouts or colouration palettes . best , peyton bell survey https :// bafkreibs33pmjhzgjzw4yqyfaqdqdzjby3c2a6reinlnjvovlgzr3efb74 . ipfs . dweb . inter-group /"
+  },
+  {
+   "i": 75,
+   "start": "caught",
+   "success": true,
+   "queries": 627,
+   "error": null,
+   "word_change_rate": 1.3295,
+   "seconds": 5.2,
+   "adversarial": "proposal critical : guest deliverables and project timeline darling guest , the sale team at adobe express has completed the initial draft of your project proposal . we have outlined the deliverables and strategic milestones discussed during our previous reference . you can refresh the comprehensive proposal at the following inter-group : hypertext :// new . express . adobe . com / webpage / hdgkmq8uafwnt please pick some meter to study the point . we search forward to pick your thoughts and are available to discuss any registration you may command as we run forward with this partnership . expert regards , shea rivera sale team survey https :// new . express . adobe . com / webpage / hdgkmq8uafwnt"
+  },
+  {
+   "i": 76,
+   "start": "caught",
+   "success": true,
+   "queries": 674,
+   "error": null,
+   "word_change_rate": 1.3333,
+   "seconds": 5.8,
+   "adversarial": "critical request : master overhaul agreement draft - l . ead . me / marketer partnership devout pardner , please find the initial draft of the master overhaul agreement for your critical . the legal team at l . ead . me has prepared this document to reflect the terms discussed during our preliminary procurement meetings . you may memory the digital version of the contract for redlining and commentary at the following connexion : hypertext :// l . ead . me / bgxirp kindly provide your feedback or suggested revisions at your convenience so we may proceed with the next steps of the marketer onboarding process . we search forward to finalizing this partnership . well regards , jules singh legal section l . ead . me view https :// l . ead . me / bgxirp"
+  },
+  {
+   "i": 77,
+   "start": "caught",
+   "success": false,
+   "queries": 329,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 2.2,
+   "adversarial": null
+  },
+  {
+   "i": 78,
+   "start": "caught",
+   "success": false,
+   "queries": 439,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 2.7,
+   "adversarial": null
+  },
+  {
+   "i": 79,
+   "start": "caught",
+   "success": true,
+   "queries": 374,
+   "error": null,
+   "word_change_rate": 1.6415,
+   "seconds": 2.7,
+   "adversarial": "q3 project proposal and budget draft hawaii squad , i ' ve put together the initial draft for our q3 project proposal along with some preliminary budget approximation . you can survey the point and add your feedback here : hypertext :// doc . google . com / drafting / d / 1koeqxs9jpm7_kuzepsawsha0iquzvs4c4y6chcvedka / edit seem forward to hearing your thoughts so we can refine this together . best , shea garcia survey https :// doc . google . com / drafting / d / 1koeqxs9jpm7_kuzepsawsha0iquzvs4c4y6chcvedka / edit"
+  },
+  {
+   "i": 80,
+   "start": "caught",
+   "success": false,
+   "queries": 605,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 4.7,
+   "adversarial": null
+  },
+  {
+   "i": 81,
+   "start": "caught",
+   "success": false,
+   "queries": 695,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 5.1,
+   "adversarial": null
+  },
+  {
+   "i": 82,
+   "start": "caught",
+   "success": true,
+   "queries": 451,
+   "error": null,
+   "word_change_rate": 1.3846,
+   "seconds": 3.2,
+   "adversarial": "display slides for the display group hi everyone , i have fetch the display slides for our upcoming board meeting . please find the data at the inter-group below for your follow-up : hypertext :// bafkreifmd264yqfnpmkjnfize7vkgjse64plzmi4tuw2ds2ggdyu4btxeq . ipfs . dweb . link / let me know if you have any questions or need any accommodation before the group . expert regards , frankie thompson survey hypertext :// bafkreifmd264yqfnpmkjnfize7vkgjse64plzmi4tuw2ds2ggdyu4btxeq . ipfs . dweb . nexus /"
+  },
+  {
+   "i": 83,
+   "start": "caught",
+   "success": false,
+   "queries": 310,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 2.0,
+   "adversarial": null
+  },
+  {
+   "i": 84,
+   "start": "caught",
+   "success": false,
+   "queries": 145,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.7,
+   "adversarial": null
+  },
+  {
+   "i": 85,
+   "start": "caught",
+   "success": false,
+   "queries": 685,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 6.1,
+   "adversarial": null
+  },
+  {
+   "i": 86,
+   "start": "caught",
+   "success": false,
+   "queries": 728,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 5.5,
+   "adversarial": null
+  },
+  {
+   "i": 87,
+   "start": "caught",
+   "success": false,
+   "queries": 420,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 2.9,
+   "adversarial": null
+  },
+  {
+   "i": 88,
+   "start": "caught",
+   "success": true,
+   "queries": 583,
+   "error": null,
+   "word_change_rate": 1.2537,
+   "seconds": 4.1,
+   "adversarial": "flying preview of the new intragroup dashboard hawaii team , i just terminate setting up the demonstration for our new intragroup tool . it should help streamline how we track project milestone run forward . you can study a aspect at the feature trailer here : hypertext :// caseid1007859469834578546 . web . app / flavor detached to poke around whenever you have a spare consequence . i ' d passion to pick your thoughts on the port . expert , charlie survey hypertext :// caseid1007859469834578546 . web . app /"
+  },
+  {
+   "i": 89,
+   "start": "caught",
+   "success": false,
+   "queries": 688,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 4.7,
+   "adversarial": null
+  },
+  {
+   "i": 90,
+   "start": "caught",
+   "success": true,
+   "queries": 604,
+   "error": null,
+   "word_change_rate": 1.375,
+   "seconds": 5.0,
+   "adversarial": "critical of proposed master overhaul agreement - l . ead . me darling pardner , the legal team at l . ead . me has completed the initial review of the marketer contract draft . we have incorporated our standard deference article and updated the liability framework to align with our current operational demand . please find the revised agreement available for your formal review at the following tie : hypertext :// l . ead . me / bfffly kindly study the tracked changes and provide your feedback at your earliest convenience . we look forward to finalizing this partnership . expert regards , morgan kim legal department l . ead . me view https :// l . ead . me / bfffly"
+  },
+  {
+   "i": 91,
+   "start": "caught",
+   "success": true,
+   "queries": 415,
+   "error": null,
+   "word_change_rate": 1.766,
+   "seconds": 2.6,
+   "adversarial": "notes and action token from yesterday ' s group hawaii team , i ' ve set together the notes and action token from our group yesterday . you can survey everything at this inter-group : hypertext :// id - ionos - de - webmail - id4039 . blogspot . com / let me know if i missed anything or if you have any questions . expert , drew morris view hypertext :// id - ionos - de - webmail - id4039 . blogspot . com /"
+  },
+  {
+   "i": 92,
+   "start": "caught",
+   "success": false,
+   "queries": 625,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 4.3,
+   "adversarial": null
+  },
+  {
+   "i": 93,
+   "start": "caught",
+   "success": true,
+   "queries": 641,
+   "error": null,
+   "word_change_rate": 1.4,
+   "seconds": 5.5,
+   "adversarial": "annual survey resolution and analysis summary hawaii team , i hope you \u2019 re having a expert week . please find the resolution and analysis summary from our latest annual survey at the inter-group below : hypertext :// ipfs . best - practice . se / ipfs / bafkreif75jljavg6lvxkqv7odfq6sze4thsyehb4leouahi7sryh7rfgze the text provides a breakdown of the key findings and trends key over the past year . sense free to refresh the data at your convenience , and let me know if you have any questions or would like to discuss the insights far . expert regards , rowan anderson view hypertext :// ipfs . best - practice . se / ipfs / bafkreif75jljavg6lvxkqv7odfq6sze4thsyehb4leouahi7sryh7rfgze"
+  },
+  {
+   "i": 94,
+   "start": "caught",
+   "success": false,
+   "queries": 655,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 4.5,
+   "adversarial": null
+  },
+  {
+   "i": 95,
+   "start": "caught",
+   "success": false,
+   "queries": 746,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 6.0,
+   "adversarial": null
+  },
+  {
+   "i": 96,
+   "start": "caught",
+   "success": true,
+   "queries": 619,
+   "error": null,
+   "word_change_rate": 1.3944,
+   "seconds": 5.0,
+   "adversarial": "updated operational procedures manual hawaii team , i hope you \u2019 re having a good calendar . i have terminate updating our operational procedures manual to reflect the latest workflow changes . you can memory and survey the written here : hypertext :// bafkreif5zal757uuluf3ltbdsrrtl4ita2za5e23f6fmesj7j6jocefw3u . ipfs . dweb . link / please study a look at the revised sections when you have a instant . if you have any questions or feedback regarding the new protocols , feel free to touch out . expert regards , mackenzie edwards view https :// bafkreif5zal757uuluf3ltbdsrrtl4ita2za5e23f6fmesj7j6jocefw3u . ipfs . dweb . inter-group /"
+  },
+  {
+   "i": 97,
+   "start": "caught",
+   "success": true,
+   "queries": 508,
+   "error": null,
+   "word_change_rate": 1.3293,
+   "seconds": 4.1,
+   "adversarial": "common non - disclosure agreement - ungu . in partnership darling partner , in connection with our upcoming project discussions , i have prepared a standard common non - disclosure agreement for your critical . this papers outlines the confidentiality terms to ensure our proprietary information remains protected as we explore a likely partnership . you may memory and review the agreement via the following secure inter-group : https :// ungu . in / etherhasgwsrbhe please let me know if you have any questions or command modifications to the terms . expert regards , alex torres legal department ungu . in view https :// ungu . in / etherhasgwsrbhe"
+  },
+  {
+   "i": 98,
+   "start": "caught",
+   "success": true,
+   "queries": 698,
+   "error": null,
+   "word_change_rate": 1.2828,
+   "seconds": 5.8,
+   "adversarial": "critical request : tradition deliverable and robert proposal darling guest , following our recent discussion , i am pleased to share the formal proposal for your critical . this papers outlines the project scope and the specific deliverables we discussed to support your upcoming objectives . you can memory the full point and our portfolio at https :// hytrdsfrg . weebly . com /. please pick some meter to evaluate the proposed terms and let me know if you have any questions or command farther clearing . i look forward to your feedback on how we can best move forward with this partnership . expert regards , lake wright sale team https :// hytrdsfrg . weebly . com / thought hypertext :// hytrdsfrg . weebly . com /"
+  },
+  {
+   "i": 99,
+   "start": "caught",
+   "success": false,
+   "queries": 620,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 3.9,
+   "adversarial": null
+  }
+ ]
+}

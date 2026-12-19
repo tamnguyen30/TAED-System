@@ -1,0 +1,1017 @@
+{
+ "summary": {
+  "attacker": "DeepWordBug",
+  "victim": "normalized",
+  "emails": 100,
+  "budget": 2000,
+  "words": 120,
+  "passed_without_attack": 0,
+  "attacked": 100,
+  "attack_success_rate": 0.0,
+  "median_queries_success": null,
+  "median_word_change_success": null,
+  "errors": {}
+ },
+ "rows": [
+  {
+   "i": 0,
+   "start": "caught",
+   "success": false,
+   "queries": 75,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.2,
+   "adversarial": null
+  },
+  {
+   "i": 1,
+   "start": "caught",
+   "success": false,
+   "queries": 143,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.3,
+   "adversarial": null
+  },
+  {
+   "i": 2,
+   "start": "caught",
+   "success": false,
+   "queries": 84,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.1,
+   "adversarial": null
+  },
+  {
+   "i": 3,
+   "start": "caught",
+   "success": false,
+   "queries": 63,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.1,
+   "adversarial": null
+  },
+  {
+   "i": 4,
+   "start": "caught",
+   "success": false,
+   "queries": 108,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.2,
+   "adversarial": null
+  },
+  {
+   "i": 5,
+   "start": "caught",
+   "success": false,
+   "queries": 88,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.2,
+   "adversarial": null
+  },
+  {
+   "i": 6,
+   "start": "caught",
+   "success": false,
+   "queries": 158,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.4,
+   "adversarial": null
+  },
+  {
+   "i": 7,
+   "start": "caught",
+   "success": false,
+   "queries": 83,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.1,
+   "adversarial": null
+  },
+  {
+   "i": 8,
+   "start": "caught",
+   "success": false,
+   "queries": 114,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.2,
+   "adversarial": null
+  },
+  {
+   "i": 9,
+   "start": "caught",
+   "success": false,
+   "queries": 118,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.2,
+   "adversarial": null
+  },
+  {
+   "i": 10,
+   "start": "caught",
+   "success": false,
+   "queries": 138,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.3,
+   "adversarial": null
+  },
+  {
+   "i": 11,
+   "start": "caught",
+   "success": false,
+   "queries": 83,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.1,
+   "adversarial": null
+  },
+  {
+   "i": 12,
+   "start": "caught",
+   "success": false,
+   "queries": 131,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.3,
+   "adversarial": null
+  },
+  {
+   "i": 13,
+   "start": "caught",
+   "success": false,
+   "queries": 109,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.2,
+   "adversarial": null
+  },
+  {
+   "i": 14,
+   "start": "caught",
+   "success": false,
+   "queries": 101,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.2,
+   "adversarial": null
+  },
+  {
+   "i": 15,
+   "start": "caught",
+   "success": false,
+   "queries": 71,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.1,
+   "adversarial": null
+  },
+  {
+   "i": 16,
+   "start": "caught",
+   "success": false,
+   "queries": 102,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.2,
+   "adversarial": null
+  },
+  {
+   "i": 17,
+   "start": "caught",
+   "success": false,
+   "queries": 43,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.1,
+   "adversarial": null
+  },
+  {
+   "i": 18,
+   "start": "caught",
+   "success": false,
+   "queries": 109,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.2,
+   "adversarial": null
+  },
+  {
+   "i": 19,
+   "start": "caught",
+   "success": false,
+   "queries": 106,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.2,
+   "adversarial": null
+  },
+  {
+   "i": 20,
+   "start": "caught",
+   "success": false,
+   "queries": 106,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.2,
+   "adversarial": null
+  },
+  {
+   "i": 21,
+   "start": "caught",
+   "success": false,
+   "queries": 78,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.1,
+   "adversarial": null
+  },
+  {
+   "i": 22,
+   "start": "caught",
+   "success": false,
+   "queries": 104,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.2,
+   "adversarial": null
+  },
+  {
+   "i": 23,
+   "start": "caught",
+   "success": false,
+   "queries": 146,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.3,
+   "adversarial": null
+  },
+  {
+   "i": 24,
+   "start": "caught",
+   "success": false,
+   "queries": 68,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.1,
+   "adversarial": null
+  },
+  {
+   "i": 25,
+   "start": "caught",
+   "success": false,
+   "queries": 71,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.1,
+   "adversarial": null
+  },
+  {
+   "i": 26,
+   "start": "caught",
+   "success": false,
+   "queries": 128,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.3,
+   "adversarial": null
+  },
+  {
+   "i": 27,
+   "start": "caught",
+   "success": false,
+   "queries": 139,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.3,
+   "adversarial": null
+  },
+  {
+   "i": 28,
+   "start": "caught",
+   "success": false,
+   "queries": 109,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.2,
+   "adversarial": null
+  },
+  {
+   "i": 29,
+   "start": "caught",
+   "success": false,
+   "queries": 100,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.2,
+   "adversarial": null
+  },
+  {
+   "i": 30,
+   "start": "caught",
+   "success": false,
+   "queries": 98,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.2,
+   "adversarial": null
+  },
+  {
+   "i": 31,
+   "start": "caught",
+   "success": false,
+   "queries": 126,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.2,
+   "adversarial": null
+  },
+  {
+   "i": 32,
+   "start": "caught",
+   "success": false,
+   "queries": 114,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.2,
+   "adversarial": null
+  },
+  {
+   "i": 33,
+   "start": "caught",
+   "success": false,
+   "queries": 115,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.2,
+   "adversarial": null
+  },
+  {
+   "i": 34,
+   "start": "caught",
+   "success": false,
+   "queries": 102,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.2,
+   "adversarial": null
+  },
+  {
+   "i": 35,
+   "start": "caught",
+   "success": false,
+   "queries": 138,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.3,
+   "adversarial": null
+  },
+  {
+   "i": 36,
+   "start": "caught",
+   "success": false,
+   "queries": 118,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.2,
+   "adversarial": null
+  },
+  {
+   "i": 37,
+   "start": "caught",
+   "success": false,
+   "queries": 95,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.2,
+   "adversarial": null
+  },
+  {
+   "i": 38,
+   "start": "caught",
+   "success": false,
+   "queries": 118,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.2,
+   "adversarial": null
+  },
+  {
+   "i": 39,
+   "start": "caught",
+   "success": false,
+   "queries": 85,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.1,
+   "adversarial": null
+  },
+  {
+   "i": 40,
+   "start": "caught",
+   "success": false,
+   "queries": 34,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.0,
+   "adversarial": null
+  },
+  {
+   "i": 41,
+   "start": "caught",
+   "success": false,
+   "queries": 108,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.2,
+   "adversarial": null
+  },
+  {
+   "i": 42,
+   "start": "caught",
+   "success": false,
+   "queries": 83,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.1,
+   "adversarial": null
+  },
+  {
+   "i": 43,
+   "start": "caught",
+   "success": false,
+   "queries": 119,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.2,
+   "adversarial": null
+  },
+  {
+   "i": 44,
+   "start": "caught",
+   "success": false,
+   "queries": 71,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.1,
+   "adversarial": null
+  },
+  {
+   "i": 45,
+   "start": "caught",
+   "success": false,
+   "queries": 74,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.1,
+   "adversarial": null
+  },
+  {
+   "i": 46,
+   "start": "caught",
+   "success": false,
+   "queries": 134,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.3,
+   "adversarial": null
+  },
+  {
+   "i": 47,
+   "start": "caught",
+   "success": false,
+   "queries": 119,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.2,
+   "adversarial": null
+  },
+  {
+   "i": 48,
+   "start": "caught",
+   "success": false,
+   "queries": 142,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.3,
+   "adversarial": null
+  },
+  {
+   "i": 49,
+   "start": "caught",
+   "success": false,
+   "queries": 145,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.3,
+   "adversarial": null
+  },
+  {
+   "i": 50,
+   "start": "caught",
+   "success": false,
+   "queries": 112,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.2,
+   "adversarial": null
+  },
+  {
+   "i": 51,
+   "start": "caught",
+   "success": false,
+   "queries": 107,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.2,
+   "adversarial": null
+  },
+  {
+   "i": 52,
+   "start": "caught",
+   "success": false,
+   "queries": 122,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.2,
+   "adversarial": null
+  },
+  {
+   "i": 53,
+   "start": "caught",
+   "success": false,
+   "queries": 72,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.1,
+   "adversarial": null
+  },
+  {
+   "i": 54,
+   "start": "caught",
+   "success": false,
+   "queries": 110,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.2,
+   "adversarial": null
+  },
+  {
+   "i": 55,
+   "start": "caught",
+   "success": false,
+   "queries": 111,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.2,
+   "adversarial": null
+  },
+  {
+   "i": 56,
+   "start": "caught",
+   "success": false,
+   "queries": 56,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.1,
+   "adversarial": null
+  },
+  {
+   "i": 57,
+   "start": "caught",
+   "success": false,
+   "queries": 120,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.2,
+   "adversarial": null
+  },
+  {
+   "i": 58,
+   "start": "caught",
+   "success": false,
+   "queries": 67,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.1,
+   "adversarial": null
+  },
+  {
+   "i": 59,
+   "start": "caught",
+   "success": false,
+   "queries": 138,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.3,
+   "adversarial": null
+  },
+  {
+   "i": 60,
+   "start": "caught",
+   "success": false,
+   "queries": 118,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.2,
+   "adversarial": null
+  },
+  {
+   "i": 61,
+   "start": "caught",
+   "success": false,
+   "queries": 91,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.2,
+   "adversarial": null
+  },
+  {
+   "i": 62,
+   "start": "caught",
+   "success": false,
+   "queries": 72,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.1,
+   "adversarial": null
+  },
+  {
+   "i": 63,
+   "start": "caught",
+   "success": false,
+   "queries": 107,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.2,
+   "adversarial": null
+  },
+  {
+   "i": 64,
+   "start": "caught",
+   "success": false,
+   "queries": 104,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.2,
+   "adversarial": null
+  },
+  {
+   "i": 65,
+   "start": "caught",
+   "success": false,
+   "queries": 92,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.2,
+   "adversarial": null
+  },
+  {
+   "i": 66,
+   "start": "caught",
+   "success": false,
+   "queries": 92,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.2,
+   "adversarial": null
+  },
+  {
+   "i": 67,
+   "start": "caught",
+   "success": false,
+   "queries": 93,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.2,
+   "adversarial": null
+  },
+  {
+   "i": 68,
+   "start": "caught",
+   "success": false,
+   "queries": 105,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.2,
+   "adversarial": null
+  },
+  {
+   "i": 69,
+   "start": "caught",
+   "success": false,
+   "queries": 103,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.2,
+   "adversarial": null
+  },
+  {
+   "i": 70,
+   "start": "caught",
+   "success": false,
+   "queries": 118,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.2,
+   "adversarial": null
+  },
+  {
+   "i": 71,
+   "start": "caught",
+   "success": false,
+   "queries": 105,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.2,
+   "adversarial": null
+  },
+  {
+   "i": 72,
+   "start": "caught",
+   "success": false,
+   "queries": 104,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.2,
+   "adversarial": null
+  },
+  {
+   "i": 73,
+   "start": "caught",
+   "success": false,
+   "queries": 79,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.1,
+   "adversarial": null
+  },
+  {
+   "i": 74,
+   "start": "caught",
+   "success": false,
+   "queries": 77,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.1,
+   "adversarial": null
+  },
+  {
+   "i": 75,
+   "start": "caught",
+   "success": false,
+   "queries": 122,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.3,
+   "adversarial": null
+  },
+  {
+   "i": 76,
+   "start": "caught",
+   "success": false,
+   "queries": 140,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.3,
+   "adversarial": null
+  },
+  {
+   "i": 77,
+   "start": "caught",
+   "success": false,
+   "queries": 66,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.1,
+   "adversarial": null
+  },
+  {
+   "i": 78,
+   "start": "caught",
+   "success": false,
+   "queries": 74,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.1,
+   "adversarial": null
+  },
+  {
+   "i": 79,
+   "start": "caught",
+   "success": false,
+   "queries": 90,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.2,
+   "adversarial": null
+  },
+  {
+   "i": 80,
+   "start": "caught",
+   "success": false,
+   "queries": 104,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.2,
+   "adversarial": null
+  },
+  {
+   "i": 81,
+   "start": "caught",
+   "success": false,
+   "queries": 114,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.2,
+   "adversarial": null
+  },
+  {
+   "i": 82,
+   "start": "caught",
+   "success": false,
+   "queries": 77,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.1,
+   "adversarial": null
+  },
+  {
+   "i": 83,
+   "start": "caught",
+   "success": false,
+   "queries": 64,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.1,
+   "adversarial": null
+  },
+  {
+   "i": 84,
+   "start": "caught",
+   "success": false,
+   "queries": 35,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.0,
+   "adversarial": null
+  },
+  {
+   "i": 85,
+   "start": "caught",
+   "success": false,
+   "queries": 124,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.3,
+   "adversarial": null
+  },
+  {
+   "i": 86,
+   "start": "caught",
+   "success": false,
+   "queries": 121,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.2,
+   "adversarial": null
+  },
+  {
+   "i": 87,
+   "start": "caught",
+   "success": false,
+   "queries": 70,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.1,
+   "adversarial": null
+  },
+  {
+   "i": 88,
+   "start": "caught",
+   "success": false,
+   "queries": 92,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.2,
+   "adversarial": null
+  },
+  {
+   "i": 89,
+   "start": "caught",
+   "success": false,
+   "queries": 100,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.2,
+   "adversarial": null
+  },
+  {
+   "i": 90,
+   "start": "caught",
+   "success": false,
+   "queries": 125,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.3,
+   "adversarial": null
+  },
+  {
+   "i": 91,
+   "start": "caught",
+   "success": false,
+   "queries": 88,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.1,
+   "adversarial": null
+  },
+  {
+   "i": 92,
+   "start": "caught",
+   "success": false,
+   "queries": 101,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.2,
+   "adversarial": null
+  },
+  {
+   "i": 93,
+   "start": "caught",
+   "success": false,
+   "queries": 115,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.2,
+   "adversarial": null
+  },
+  {
+   "i": 94,
+   "start": "caught",
+   "success": false,
+   "queries": 112,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.2,
+   "adversarial": null
+  },
+  {
+   "i": 95,
+   "start": "caught",
+   "success": false,
+   "queries": 153,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.3,
+   "adversarial": null
+  },
+  {
+   "i": 96,
+   "start": "caught",
+   "success": false,
+   "queries": 101,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.2,
+   "adversarial": null
+  },
+  {
+   "i": 97,
+   "start": "caught",
+   "success": false,
+   "queries": 111,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.2,
+   "adversarial": null
+  },
+  {
+   "i": 98,
+   "start": "caught",
+   "success": false,
+   "queries": 130,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.3,
+   "adversarial": null
+  },
+  {
+   "i": 99,
+   "start": "caught",
+   "success": false,
+   "queries": 86,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.1,
+   "adversarial": null
+  }
+ ]
+}
