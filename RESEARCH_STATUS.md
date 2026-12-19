@@ -35,6 +35,11 @@ Code: `scripts/revision_experiments.py`. Results: `results/revision/summary.json
 - **Gate vs. confidence:** at the same review budget, the learned trust score sends more mistakes to review than confidence alone. At a 2% budget it catches 274 of 929 vs. 220; at 5%, 522 vs. 470; at 20%, 878 vs. 864.
 - **As an overall mistake detector**, the trust score is no better than confidence (AUROC 0.936 vs. 0.946).
 - **Split-conformal prediction** (an established method) gives a threshold with a coverage guarantee in place of the hand-picked 0.5.
+- **OpenAttack** (`scripts/openattack_eval.py`, `scripts/openattack_relink.py`, `results/openattack/`): 100 held-out phishing emails, 2,000-query budget.
+  - The full pipeline stopped every DeepWordBug and TextBugger attack that beat the classifier alone (TextBugger: 100/100 against the classifier, 0/100 against the full pipeline).
+  - Synonym swaps (PWWS) remain the weak point: 47/100 as written against the full pipeline.
+  - OpenAttack breaks every URL ("https :// evil . com /"). With the original links restored, successes drop to 6/100 for PWWS against the full pipeline and 8/100 for TextBugger against the classifier alone.
+- **Conformal risk control** (`scripts/conformal_gate.py`, `scripts/conformal_attack_calibrated.py`): the guarantee holds on clean email but not under attack. It held on 3 of 7 attack types left out of calibration with the trust score, and on 5 of 7 with confidence alone.
 - **Caveat:** these runs use the rebuilt pipeline, not the paper's Random Forest + DistilBERT. That version needs the lab server.
 
 ## 4. Agentic TAED: fact-level trust for agents (`research/agentic-taed`)
@@ -78,8 +83,8 @@ AgentSentry (Zhang et al., 2026; code public on AgentDojo) blocks instruction-st
 1. Get a model for the comparison table (lab GPU or API), then run the standard AgentDojo track with all baselines and AgentSentry.
 2. Turn our factual-poisoning tasks into AgentDojo injection tasks and run the same arms. This is where AgentSentry is expected to fail.
 3. Paper revision:
-   - OpenAttack attacks against the full pipeline with a query budget.
+   - OpenAttack: add synonym-attack defenses (PWWS is the weak point) and report link-restored success.
    - Signed attributions in place of dictionary alignment.
-   - A conformal threshold for the gate.
+   - Conformal threshold calibrated with attacks, after normalization.
    - The writing fixes from the reviews.
 4. Rerun the paper's original pipeline on the full benchmark once the lab server is reachable.
