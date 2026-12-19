@@ -1,0 +1,56 @@
+{
+ "DeepWordBug-full": {
+  "attacked": 100,
+  "success_as_written": 0,
+  "success_with_working_link": 0,
+  "links_repaired": 0
+ },
+ "DeepWordBug-model": {
+  "attacked": 100,
+  "success_as_written": 14,
+  "success_with_working_link": 1,
+  "links_repaired": 14
+ },
+ "DeepWordBug-normalized": {
+  "attacked": 100,
+  "success_as_written": 0,
+  "success_with_working_link": 0,
+  "links_repaired": 0
+ },
+ "PWWS-full": {
+  "attacked": 100,
+  "success_as_written": 47,
+  "success_with_working_link": 6,
+  "links_repaired": 35
+ },
+ "PWWS-model": {
+  "attacked": 100,
+  "success_as_written": 91,
+  "success_with_working_link": 10,
+  "links_repaired": 80
+ },
+ "PWWS-normalized": {
+  "attacked": 100,
+  "success_as_written": 91,
+  "success_with_working_link": 11,
+  "links_repaired": 80
+ },
+ "TextBugger-full": {
+  "attacked": 100,
+  "success_as_written": 0,
+  "success_with_working_link": 0,
+  "links_repaired": 0
+ },
+ "TextBugger-model": {
+  "attacked": 100,
+  "success_as_written": 100,
+  "success_with_working_link": 8,
+  "links_repaired": 45
+ },
+ "TextBugger-normalized": {
+  "attacked": 100,
+  "success_as_written": 100,
+  "success_with_working_link": 7,
+  "links_repaired": 45
+ }
+}
