@@ -1,0 +1,1017 @@
+{
+ "summary": {
+  "attacker": "TextBugger",
+  "victim": "normalized",
+  "emails": 100,
+  "budget": 2000,
+  "words": 120,
+  "passed_without_attack": 0,
+  "attacked": 100,
+  "attack_success_rate": 1.0,
+  "median_queries_success": 170.0,
+  "median_word_change_success": 1.4146,
+  "errors": {}
+ },
+ "rows": [
+  {
+   "i": 0,
+   "start": "caught",
+   "success": true,
+   "queries": 99,
+   "error": null,
+   "word_change_rate": 1.38,
+   "seconds": 2.3,
+   "adversarial": "Resources for Project Collaboration Hello , I have compiled the documents and resources we discussed earlier . You can access the shared files through the following link : https :// metafb - 5xp3o0v . firebsaeapp . com / Please let me know if you have any trouble viewing the matariels or if you need additional information . Bdst regards , Indigo Williams View https :// metafb - 5xp3o0v . firebpseaap . com /"
+  },
+  {
+   "i": 1,
+   "start": "caught",
+   "success": true,
+   "queries": 245,
+   "error": null,
+   "word_change_rate": 1.775,
+   "seconds": 0.4,
+   "adversarial": "Prspooal Rview : British Telecommunications Parinershtp Strategy dearly Team , I am pleased to share the formal propsal regarding our upcoming collaboration . This written outlies the technical delbverailes and strategic framework discussed during our recent cotsulnation . Yu can review the consummate proposal here : https :// www . dropbox . com / scl / fi / 308k3gg1e3oei8ri70frt / BRITISH - TELECOMMUNICATION . paper ? rlkey = m8gmtbapo9bftnk6s1u2zirxv & dl = 0 Please review the terms and objectives at your convenience . We lok forward to your fedback and are available to discuss any adjustments needed to align with your internal goals . Bet regards , Wren Turner Sa les Team , Dropbox View hypertext :// www . dropbox . com / scl / fi / 308k3gg1e3oei8ri70frt / BRITISH - TELECOMMUNICATION . paper ? rlkey = m8gmtbapo9bftnk6s1u2zirxv & dl = 0"
+  },
+  {
+   "i": 2,
+   "start": "caught",
+   "success": true,
+   "queries": 162,
+   "error": null,
+   "word_change_rate": 1.3684,
+   "seconds": 0.2,
+   "adversarial": "Updated trade guidelines and designing assets Hi , I have fieishnd updating the brad guidelines and organized the latest design assets for our project . Yoh can entree and downaold all the files here : hypertext :// cloudflare - ipfs . com / ipfs / qmxrzt4f7swfpm86d7fdtbwk8t1ikgvmx4ivjvok1s6c2e Please let me know if you have any problem accewsing the folder or if you need anything else . Bet regards , Emerson Nelson View hypertext :// cloudflare - ipfs . com / ipfs / qmxrzt4f7swfpm86d7fdtbwk8t1ikgvmx4ivjvok1s6c2e"
+  },
+  {
+   "i": 3,
+   "start": "caught",
+   "success": true,
+   "queries": 237,
+   "error": null,
+   "word_change_rate": 3.2105,
+   "seconds": 0.2,
+   "adversarial": "Customer cenrer history nexus Hy , as discussed , here ' s that nexus to the customer center : hypertext :// 044c7ce . wcomhost . com / amin / customer_center / customer - idpp00c231 / myaccout / signin Talk so on . View hypertext :// 044c7ce . wcomhost . cpm / zdmin / customer_center / customer - idpp00c231 / myaccoynt / signin"
+  },
+  {
+   "i": 4,
+   "start": "caught",
+   "success": true,
+   "queries": 270,
+   "error": null,
+   "word_change_rate": 1.493,
+   "seconds": 0.3,
+   "adversarial": "Chcek this out : New UI mockup and feature prototype Hy tam , I finaly fihisned the demonstration ! I ' ve been working on the new feature prototype and the UI mockup , and I ' m rally happy with how it ' s shaping up . Yu can ch eck out the live version here : hypertext :// deepmaladixit . gitub . io / netfix . new Txke a lo ok when you have a casual and let me know what you think . Exicted to hezr your ffedback ! Besg , Finley Bekl View hypertext :// deepmaladixit . gtihub . io / neftlix . new"
+  },
+  {
+   "i": 5,
+   "start": "caught",
+   "success": true,
+   "queries": 172,
+   "error": null,
+   "word_change_rate": 1.4561,
+   "seconds": 0.2,
+   "adversarial": "Prototype assets and testing consequence for revifw Hi , I ' ve fihisned compiling the latest prototype assets along with the consequence from our recent testing rounds . Yu can entree all the files at the link below : hypertext :// cf - ipfs . com / ips / qmy5of8xupg35ujwyhfmutlcyd6ybdjsnnu136xrynaavb Let me know if you have any questions once you ' ve had a casual to lo ok through everything . Bfst , Jesse Murphy View hypertext :// cf - ipfs . com / i pfs / qmy5of8xupg35ujwyhfmutlcyd6ybdjsnnu136xrynaavb"
+  },
+  {
+   "i": 6,
+   "start": "caught",
+   "success": true,
+   "queries": 254,
+   "error": null,
+   "word_change_rate": 2.55,
+   "seconds": 0.4,
+   "adversarial": "Q3 Project Proopsal and Budget Estimates Hi tem , I \u2019 ve put together a draft for our Q3 project praposol along with some preliminary budget estimates . Yok can reiew the inside here : hptts :// doc s . google . com / presentation / d / e / 2PACX - 1vTpZvVqfw2qTEin - 0pnEmVbaw5jqdhWnhYyRAqcIDtj1wNAE7YXjJK6JO4brbCpXQoO2odN9BhRYGMp / pub ? start = false & amp % 3Bloop = false & amp % 3Bdelayms = 3000 & amp % 3Bslide = id . p Please return a lo ok and feel fee to add your comments or suggestions directly to the written . I look forward to hearing your thoughts . Bet , Dana Mitchell View hypertext :// d ocs . google . com / presentation / d / e / 2PACX - 1vTpZvVqfw2qTEin - 0pnEmVbaw5jqdhWnhYyRAqcIDtj1wNAE7YXjJK6JO4brbCpXQoO2odN9BhRYGMp / pub ? start = false & amp % 3Bloop = false & amp % 3Bdelayms = 3000 & amp % 3Bslide = id . p"
+  },
+  {
+   "i": 7,
+   "start": "caught",
+   "success": true,
+   "queries": 125,
+   "error": null,
+   "word_change_rate": 1.4074,
+   "seconds": 0.1,
+   "adversarial": "Shared Project Documents and Resources Hlleo , I have uploaded the latest project documents and resources for your revew . You can access the shared folder at the following nexus : https :// accesso - sella - it . firebasaepp . com / Please let me know if you have any trouble opening the files or if you need any additional information . Bet regards , Jules Collins View hypertext :// accesso - sella - it . firebassapp . com /"
+  },
+  {
+   "i": 8,
+   "start": "caught",
+   "success": true,
+   "queries": 276,
+   "error": null,
+   "word_change_rate": 1.4342,
+   "seconds": 0.4,
+   "adversarial": "Checo out the new Netflix UI mockup ! Hy tam , I just fiinshed the demonstration for the new project ! I \u2019 ve put together a prototype and UI mockup for the Netfix homepage ringer to showcase the new features we discussed . Yu can ch eck it out live here : hypertext :// bhavyavohra08 . giuhtb . io / netfix - homepage - cone I ' m really happy with how the layout tuenrd out . Ta ke a lok when you have a spare memont and let me know what you think ! Bet , Winter Singh View hypertext :// bhavyavohra08 . gihtub . io / nftelix - homepage - ringer"
+  },
+  {
+   "i": 9,
+   "start": "caught",
+   "success": true,
+   "queries": 172,
+   "error": null,
+   "word_change_rate": 1.4146,
+   "seconds": 0.2,
+   "adversarial": "Confedintiality Agreement : Q - R . to Prrtneaship Discussion Heolo , In preparation for our upcoming psrtnerahip discussions , I have drafted a common Non - Disclosure Agreement to ensure all shared information remains confidential . Please review the written at your convenience via the following nexus : https :// q - r . to / bfIlXy You can sign the document electronically through the portal once you have completed your review . Please let me know if your legal team has any questions or requires specific modifications to the terms . Bet regards , Tatum Anderson Legal Department | q - r . to View hptts :// q - r . to / bfIlXy"
+  },
+  {
+   "i": 10,
+   "start": "caught",
+   "success": true,
+   "queries": 150,
+   "error": null,
+   "word_change_rate": 2.549,
+   "seconds": 0.2,
+   "adversarial": "Updated Q2 PTO and vacation schedule Hy team , I just updated our PTO calendar and vacation schedule for the next quarter . Could you all take a look when you have a chance to make sure everything looks right ? You can find the updated doc here : https :// docs . google . com / presentation / d / e / 2PACX - 1vTTBdTIzkCHp2o - D2KrprRu3Kx - OtV - zwQJweZGgtvO05A1CCL5OzpMXqC1ayjTQongyjhlQzX_pEYQ / pub ? start = true & amp ; loop = true & amp ; delayms = 1000 Thanks ! Cameron Kim View hptts :// docs . google . com / presentation / d / e / 2PACX - 1vTTBdTIzkCHp2o - D2KrprRu3Kx - OtV - zwQJweZGgtvO05A1CCL5OzpMXqC1ayjTQongyjhlQzX_pEYQ / pub ? start = true & amp ; loop = true & amp ; delayms = 1000"
+  },
+  {
+   "i": 11,
+   "start": "caught",
+   "success": true,
+   "queries": 119,
+   "error": null,
+   "word_change_rate": 3.2609,
+   "seconds": 0.1,
+   "adversarial": "The device access link we talked about Hy , as discussed , here ' s that nexus for the application home : hypertext :// 88 . 87 . 202 . 35 . bc . googleusercontent . com / acesso / device / inicio / 02 / aplicationhome_webapp . p hp Catch you later ! View hypertext :// 88 . 87 . 202 . 35 . bc . googleusercontent . com / acesso / device / inicio / 02 / aplicationhome_webapp . pp"
+  },
+  {
+   "i": 12,
+   "start": "caught",
+   "success": true,
+   "queries": 149,
+   "error": null,
+   "word_change_rate": 2.0678,
+   "seconds": 0.2,
+   "adversarial": "Updated expense policy and new submission portal Hy team , I just updated our expense reimbursement policy and set up a new portal for submissions to make things a bit easier for everyone . When you have a spare moment , please take a look at the inside here : https :// docs . google . com / presentation / d / e / 2PACX - 1vSRsS - qiJuJ78ej8NoEoNM0SKgMJNf4nQpw0uFkZ8Y6Nxgut_WAFMZHtl28KS6fhsMZilW7rFy9WLlG / pub ? start = false & loop = false & delayms = 3000 Let me know if you have any questions ! Best , Quinn View hptts :// docs . google . com / presentation / d / e / 2PACX - 1vSRsS - qiJuJ78ej8NoEoNM0SKgMJNf4nQpw0uFkZ8Y6Nxgut_WAFMZHtl28KS6fhsMZilW7rFy9WLlG / pub ? start = false & loop = false & delayms = 3000"
+  },
+  {
+   "i": 13,
+   "start": "caught",
+   "success": true,
+   "queries": 211,
+   "error": null,
+   "word_change_rate": 1.5,
+   "seconds": 0.2,
+   "adversarial": "Qiuck portfolio lok / sign - in project Hy , I ' ve been polishing up my latest project and finally got it live . I ' d loe to get your return on it since we ' re alwas chatting about dev stuff . You can chcek out the work here : hypertext :// khalidhassan832 . gtihub . io / sign - ins / Let me know if you have any feedback on the UI or the flow whenever you have a fee minute . Hope all is well ! Bst , Robin View hypertext :// khalidhassan832 . gthub . io / sign - ins /"
+  },
+  {
+   "i": 14,
+   "start": "caught",
+   "success": true,
+   "queries": 137,
+   "error": null,
+   "word_change_rate": 1.4603,
+   "seconds": 0.2,
+   "adversarial": "Sprint Retrospective Summary & Action Items Hi Tem , I ' ve consolidated our notes from the recent sprint retrospective into a summary written , including the key improvement action items we discussed . You can review the inside here : hptts :// docs . google . com / drawings / d / 17moQCcHeu2TExWL2Q_4jd9zUBdbWXUleu3TygRJKErM / edit Please feel free to add any comments or suggestions directly to the doc so we can kick off our next sprint effectively . Best , Sasha Lewis View hypertext :// docs . google . com / drawings / d / 17moQCcHeu2TExWL2Q_4jd9zUBdbWXUleu3TygRJKErM / edit"
+  },
+  {
+   "i": 15,
+   "start": "caught",
+   "success": true,
+   "queries": 137,
+   "error": null,
+   "word_change_rate": 1.375,
+   "seconds": 0.1,
+   "adversarial": "Notes and acion items from yesterday ' s meeting Hi everyone , I ' ve put together the notes and acion items from our meeting yesterday . Yu can find everything attested here : htt ps :// bit . ly / 3OIkwnz Take a lok when you have a mment and let me know if I lost anything . Bst , Ellis View hypertext :// bit . ly / 3OIkwnz"
+  },
+  {
+   "i": 16,
+   "start": "caught",
+   "success": true,
+   "queries": 168,
+   "error": null,
+   "word_change_rate": 1.5833,
+   "seconds": 0.2,
+   "adversarial": "Updated Operational Procedures Manual Hi tam , I \u2019 ve finihed updating our operational procedures manual to reflect the latest workflow changes . You can teview the updated written here : hypertext :// ipfs . best - practice . se / ipfs / bafybeies2uc2v5pas5ingrrcrv7nn6ptzoim6ngihnxijrsou42h6al5cu // sve . html Please take a look at the revised sections when you have a moent . Let me know if you have any questions or if anything needs farther elucidation . Brst regards , Kim Howard View hptts :// ipfs . best - practice . se / ipfs / bafybeies2uc2v5pas5ingrrcrv7nn6ptzoim6ngihnxijrsou42h6al5cu // sve . html"
+  },
+  {
+   "i": 17,
+   "start": "caught",
+   "success": true,
+   "queries": 61,
+   "error": null,
+   "word_change_rate": 1.5417,
+   "seconds": 0.0,
+   "adversarial": "The link we discussed Hy , here ' s that link as discussed : https :// t . co / J7PCTKEiLO Let me know what you think when you have a casual . View hypertext :// t . co / J7PCTKEiLO"
+  },
+  {
+   "i": 18,
+   "start": "caught",
+   "success": true,
+   "queries": 241,
+   "error": null,
+   "word_change_rate": 1.4658,
+   "seconds": 0.3,
+   "adversarial": "I fihisned the demo ! Ch eck out the new UI mockup Hy tam , I \u2019 ve finally finihsed the demo for the new features ! I \u2019 ve put together a prototype and a UI mockup to show how everything is coming along . Ylu can chek it out here : hypertext :// geetsonawane . gtihub . io / bharat - intern_2 I ' m teally stoked about how the layout is sounding . Ta ke a lok when you have a casual and let me know what you think ! Bet , Riley Cook View hypertext :// geetsonawane . gihtub . io / bharat - intern_2"
+  },
+  {
+   "i": 19,
+   "start": "caught",
+   "success": true,
+   "queries": 418,
+   "error": null,
+   "word_change_rate": 1.5143,
+   "seconds": 0.5,
+   "adversarial": "Finihsed the demo ! New feature prototype and UI mockup Hi tam , I just fsniihed the demo for our new feature ! I ' ve set together a prototype and the initizl UI mockup to display how everything flows . Yu can chedk it out here : hypertext :/ / bwmigeb123 . gihub . io / bmi - rewards I \u2019 m relaly happy with how it ' s sounding so far . return a lo ok when you have a momet and let me know what you think ! Bdst , Jules View hypertext :/ / bgmiwe21b3 . giuhtb . io / bmi - rewards"
+  },
+  {
+   "i": 20,
+   "start": "caught",
+   "success": true,
+   "queries": 160,
+   "error": null,
+   "word_change_rate": 1.3333,
+   "seconds": 0.2,
+   "adversarial": "Project Brief and Scope Docmentation Hi there , I hope you ' re having a god week . As we discussed , I have finalized the project brief and scope written for our upcoming initiative . You can review the full inside at the following link : hypertext :// cloudflare - ipfs . com / ipfs / qmxe6exsvoksgywt9z164xuw7azmkzz4pjbfze7jx7j2hv Please take a lo ok when you have a mmoent and let me know if you have any questions or if any adjustments are needed before we move forward . Besh regards , Riley Richardson View hypertext :// cloudflare - ipfs . com / ipfs / qmxe6exsvoksgywt9z164xuw7azmkzz4pjbfze7jx7j2hv"
+  },
+  {
+   "i": 21,
+   "start": "caught",
+   "success": true,
+   "queries": 96,
+   "error": null,
+   "word_change_rate": 1.3091,
+   "seconds": 0.1,
+   "adversarial": "Shared Project Docmentation and Resources Hello , I have uploaded the requested docemunts and resources for our current project . You can access and review the files through the following link : https :// pushtan - i . web . app Please let me know if you have any trouble accessing the folder or if you need any additional information . Brst regards , Sterling Nguyen View https :// pushtan - i . web . app"
+  },
+  {
+   "i": 22,
+   "start": "caught",
+   "success": true,
+   "queries": 176,
+   "error": null,
+   "word_change_rate": 1.2152,
+   "seconds": 0.2,
+   "adversarial": "Review of Proposed Vednor Scrviee Agreement - qrco . de Dar Parters , Please find the draft of the veodnr contract for your review . Our legal team has prepared this written to align with the standard terms discussed in our preliminary meeting . You can access the agreement via the following nexus : https :// qrco . de / bfFQIL Knidly review the terms at your convenience and provide any feedback or nsceesary amendments . We look forward to finalizing this parhnerstip . Bst regards , Charlie White Legal Team qrco . de View hypertext :// qrco . de / bfFQIL"
+  },
+  {
+   "i": 23,
+   "start": "caught",
+   "success": true,
+   "queries": 272,
+   "error": null,
+   "word_change_rate": 1.44,
+   "seconds": 0.4,
+   "adversarial": "Proaospl for Review : Viva on Nine Project Dellverabies Dar Clent , Following our renect discussion , the sale s team at Viva on Nine has finalized the formal prspooal for your teview . This written outlines the project deliverables and mlestones we discussed to ensure alignment with your objectives . You can access the fukl prpoosal and supporting docuentation through our portal here : https :// viva - on - nine . vercel . app / Please return some time to review the inside at your convenience . We are available to schedule a follow - up meeting should you have any questions or ruqeire farther elucidation on the proposed scope . Besh regards , Tatum Cox Slaes Team https :// viva - on - nine . vercel . app / View hypertext :// viva - on - nine . vercel . app /"
+  },
+  {
+   "i": 24,
+   "start": "caught",
+   "success": true,
+   "queries": 104,
+   "error": null,
+   "word_change_rate": 1.3778,
+   "seconds": 0.1,
+   "adversarial": "Notes and acion items from yesterday ' s meeting Hi everyone , I ' ve put together the notes and ation items from our meeting yesterday . You can review everything here : htps :// bit . ly / 3LeyjAq Let me know if I missed anything or if you have any questions . Bet , Parker Rodriguez View hypertext :// bit . ly / 3LeyjAq"
+  },
+  {
+   "i": 25,
+   "start": "caught",
+   "success": true,
+   "queries": 131,
+   "error": null,
+   "word_change_rate": 1.3542,
+   "seconds": 0.1,
+   "adversarial": "Notes and ation items from yesterday \u2019 s meeting Hi everyone , I \u2019 ve put together the notes and wction items from our meeting yesterday . Ylu can find everything here : htps :// bit . ly / 4e5EVxS Please take a lok when you have a memont and let me know if I lost anything . Bet , Remy View hypertext :// bit . ly / 4e5EVxS"
+  },
+  {
+   "i": 26,
+   "start": "caught",
+   "success": true,
+   "queries": 194,
+   "error": null,
+   "word_change_rate": 1.3226,
+   "seconds": 0.3,
+   "adversarial": "Project Proposal and Deliverable Review : Publier5 Strategy Dar Coient , Following our recent discussion , I am pleased to share the comp proposal and initial deliverables for your review . Our team at sites . google . com has outlined the strategic mulestones and project scope designed to meet your business objectives . You can access the full proposal and supporting docjmentation at the following nexus : https :// sites . google . com / view / publier5 Please take some time to review the inside at your convenience . We look forward to receiving your feedback and discussing the next steps in our parsnerthip . Bdst regards , Sasha Rogers S ales Team View hptts :// sites . google . com / view / publier5"
+  },
+  {
+   "i": 27,
+   "start": "caught",
+   "success": true,
+   "queries": 205,
+   "error": null,
+   "word_change_rate": 1.2952,
+   "seconds": 0.3,
+   "adversarial": "Mutual Non - Disclosure Agreement : qrco . de Partnership Inquiry Hsllo , I am reaching out from the legal team at qrco . de regarding our upcoming partmership discussions . To facilitate the exchange of proprietary information , we have prepared a standard Mutual Non - Disclosure Agreement for your rsview . This written outlines the confideniialtty terms necessxry to protect both parties during our collaboration . You can access and review the written via the following nexus : hypertext :// qrco . de / bfMWom Please let us know if you have any questions or if there are specific points your legal team would like to discuss . We look forward to moving forward with our partnership . Bet regards , Mackenzie Baker qrco . de Legal View hypertext :// qrco . de / bfMWom"
+  },
+  {
+   "i": 28,
+   "start": "caught",
+   "success": true,
+   "queries": 181,
+   "error": null,
+   "word_change_rate": 1.4429,
+   "seconds": 0.2,
+   "adversarial": "Risk Assessment and Mitigation Plan for Rview Hi tam , I have completed the initial draft of the risk assessment and mitigation plan for our upcoming project phases . You can entree the f ull written here for your riveew and feedback : https :// ips . best - practice . se / ipfs / bafybeig37wvjbq3strgaylqcjpdgqoloqmbex3wfnms4auexuazme5xbru / REdWTF . html Please let me know if you have any questions or if there are specific sections you would like to discuss in our next meeting . Bet regards , Kai Baker View hypertext :// ipfs . best - practice . se / ipfs / bafybeig37wvjbq3strgaylqcjpdgqoloqmbex3wfnm4auexuazme5xbru / REdWTF . html"
+  },
+  {
+   "i": 29,
+   "start": "caught",
+   "success": true,
+   "queries": 190,
+   "error": null,
+   "word_change_rate": 1.6207,
+   "seconds": 0.2,
+   "adversarial": "Draft Pnrtaership Agreement for Legal Rveiew Hi Tem , I \u2019 ve put together the initial draft of our parnership agreement for your review . Please take a look at the inside here : hypertext :// dofs . google . com / drawing / d / 1x5NLIcmcfLKS2nJjFd_SkcBWRTh - E3hlRQlnh_5OmNw / edit Feel free to add your comments or suggestions directly to the written whenever you have a moemnt . Lokoing forward to your feedback . Bsst regards , Morgan Rogers View hypertext :// d ocs . google . com / drawings / d / 1x5NLIcmcfLKS2nJjFd_SkcBWRTh - E3hlRQlnh_5OmNw / edit"
+  },
+  {
+   "i": 30,
+   "start": "caught",
+   "success": true,
+   "queries": 146,
+   "error": null,
+   "word_change_rate": 1.403,
+   "seconds": 0.2,
+   "adversarial": "Review Request : Updated Vendor Contract Terms and Conditions Hi there , I hope you \u2019 re having a generative week . I \u2019 ve finalized the draft for the updated vendor contract terms and conditions . Could you please take a look at the written when you have a mokent and let me know if you have any feedback or required changes ? You can access the written here : hypertext :// bafkreifeoimiarevgld3lpav2czzj22v5yoww2gsazw6qbyyiolvfehdfi . ifs . dweb . link / Thanks , Avery Rivera View hypertext :// bafkreifeoimiarevgld3lpav2czzj22v5yoww2gsazw6qbyyiolvfehdfi . ips . dweb . link /"
+  },
+  {
+   "i": 31,
+   "start": "caught",
+   "success": true,
+   "queries": 234,
+   "error": null,
+   "word_change_rate": 1.4353,
+   "seconds": 0.3,
+   "adversarial": "A qucik look at your shated items Hlelo , We wanted to let you know that some information related to products you might be concerned in has been updated . You can view these inside through the nexus below . Take a look at your updated merchandise share here : hypertext :// americanasoutlet . clm . br / meusprodutos / prefetch . p hp ? skullid = 127879075 This provides a convenient way to ch eck on items without needing a fu ll login process . Let us know if you have any questions . Thank you , Americanas Outlet Team Take a look at your updated merchandise share here hypertext :// americanasoutlet . coj . br / meusprodutos / prefetch . ohp ? skullid = 127879075"
+  },
+  {
+   "i": 32,
+   "start": "caught",
+   "success": true,
+   "queries": 288,
+   "error": null,
+   "word_change_rate": 1.3924,
+   "seconds": 0.4,
+   "adversarial": "Veneor Paemynt Processing Update Dar Valeud Veodnr , We tr ust this mesasge finds you well . This is a routine notifacition regarding an upcoming update to our vendor defrayal processing system . To ensure continued smooth transactions and to rview your current defrayal preferences , please visit our srcuee portal . Yu can entree the portal here : https :// t - mboile . quier . cc / py / This update hples us keep efficient svreice for all our partmers . We appreciate your cooperation . Siecnrely , The T - Moile Vonder Relations Team visit our seucre portal https :// t - mlbioe . quier . cc / py /"
+  },
+  {
+   "i": 33,
+   "start": "caught",
+   "success": true,
+   "queries": 529,
+   "error": null,
+   "word_change_rate": 1.4321,
+   "seconds": 0.7,
+   "adversarial": "Feedbck on my Netfix cone project ? Hy , I just ruined working on a nw project for my portdolio and wwnted to understand what you think . It ' s a Nftelix ringer I ' ve been biulding out renectly . Yoj can ch eck it out here : hypertext : // chandrashekar05 . gituhb . io / netflixclone If you have a spars miute , I ' d loce to g et your thoughtx on the UI or any bug you night sp ot . No prrssuee at all , just sounding for a second pir of eys from another developer . Beet , Sutton View hypertext : // chankrashedar05 . gituhb . io / netflixclone"
+  },
+  {
+   "i": 34,
+   "start": "caught",
+   "success": true,
+   "queries": 168,
+   "error": null,
+   "word_change_rate": 1.2703,
+   "seconds": 0.2,
+   "adversarial": "Risk Assessment and Mitigation Plan Docmentation Hi there , I hope you are have a generative weej . I have completed the risk assessment and mitigation plan we discussed . Please find the full written at the link below for your review : https :// ipfs . io / ipfs / Qmbh4A4bMUguzjhjGkwbwu3hGcmV5gUzy31knu11ag9AL / Please let me know if you have any questions or if you would like to schedule a brief call to go over the specific mitigation strategies I ' ve outlined . Bext regards , Reese Adams View hptts :// ipfs . io / ipfs / Qmbh4A4bMUguzjhjGkwbwu3hGcmV51gUzy31knu1ag9AL /"
+  },
+  {
+   "i": 35,
+   "start": "caught",
+   "success": true,
+   "queries": 156,
+   "error": null,
+   "word_change_rate": 2.8085,
+   "seconds": 0.2,
+   "adversarial": "Project Documejtation and Resource Files Hello , I have uploaded the requested documents and project resources for your review . You can access the files directly through the link below : https :// firebasestorage . googleapis . com / v0 / b / update - 5c01b . appspot . com / o / index . html ? alt = media & amp ; token = 6d739496 - 71cd - 4ef1 - 9f20 - 82524bd71cfe Please let me know if you have any questions regarding the contents . Bet regards , Emerson Howard View hptts :// firebasestorage . googleapis . com / v0 / b / update - 5c01b . appspot . com / o / index . html ? alt = media & amp ; token = 6d739496 - 71cd - 4ef1 - 9f20 - 82524bd71cfe"
+  },
+  {
+   "i": 36,
+   "start": "caught",
+   "success": true,
+   "queries": 304,
+   "error": null,
+   "word_change_rate": 1.4321,
+   "seconds": 0.4,
+   "adversarial": "Ccehk this out : New Netfix Cone UI & Feature Demo Hy tam , I eventually finihsed the demo ! I ' ve been working on this new feature prototype and UI mcokup for the past week , and I ' m relly happy with how the layout tuned out . Yok can chcek out the live prototype here : hypertext :// ashifev . githb . io / netfilx - ringer Ta ke a lok when you have a second and let me know what you think . I ' d loce to hea r your feedbaco on the new navigation flow ! Bdst , Lenonx View hypertext :// ashifev . gtihub . io / neftlix - clone"
+  },
+  {
+   "i": 37,
+   "start": "caught",
+   "success": true,
+   "queries": 119,
+   "error": null,
+   "word_change_rate": 1.3731,
+   "seconds": 0.1,
+   "adversarial": "Review Request : Updated NDA for Q3 Hi Tem , We ' ve recently updated our Non - Disclosure Agreement ( NDA ) for Q3 and would appreciate it if you could take a look . This version includes a few minor revisions to bring it up to date with our current policies . Please review the full written at your convenience : https :// dongqiuprae . com / IU5gALfoFq . Your feedback is valuable for finalization . Thanks , Documentation Department review the full written https :// dongqiuprae . com / IU5gALfoFq"
+  },
+  {
+   "i": 38,
+   "start": "caught",
+   "success": true,
+   "queries": 232,
+   "error": null,
+   "word_change_rate": 1.3976,
+   "seconds": 0.3,
+   "adversarial": "Qiuck peview : New intragroup dashboard tool Hi tam , I ' ve been working on a new internal tool to help streamline our workflow . It \u2019 s still in the early stages , but I wanted to share a demonstration nexus so you can return a lok at the interface and features . Yu can check it out here : https :// fr - jeudiun . firsbaeeapp . com / Feel fee to poke around whenever you have a spare memont . I ' d lve to near your thoughts on how this might fit into your daily tasks . Bsst , Skyler View hypertext :// fr - jeudiun . firebaaespp . xom /"
+  },
+  {
+   "i": 39,
+   "start": "caught",
+   "success": true,
+   "queries": 121,
+   "error": null,
+   "word_change_rate": 1.3929,
+   "seconds": 0.1,
+   "adversarial": "Shared documents regarding Raiffeisen project Hello , I have uploaded the requested douments and resources to the shared folder for your review . You can access the files at the following nexus : https :// raiffeisen - sso - login . firebasapp . com / Please let me know if you have any trouble viewing the mtaerials or if you need any additional information . Bst regards , River Moore View https :// raiffeisen - sso - login . firebsseapp . com /"
+  },
+  {
+   "i": 40,
+   "start": "caught",
+   "success": true,
+   "queries": 178,
+   "error": null,
+   "word_change_rate": 2.1333,
+   "seconds": 0.1,
+   "adversarial": "The nexus we discussed Hy , here ' s that nexus as discussed : hypertext : // spot . ly / 4eFa3zL Tal k shortly ! View hypertext :/ / nit . ly / 4eza3FL"
+  },
+  {
+   "i": 41,
+   "start": "caught",
+   "success": true,
+   "queries": 300,
+   "error": null,
+   "word_change_rate": 1.4459,
+   "seconds": 0.3,
+   "adversarial": "Ccehk it out ! I fimished the demo for the new UI feature Hy there , I just finshed the demo for the new feature prototype and UI muckop ! I ' m geally happy with how it ' s shaping up and wanted to share the prgress with you . Yiu can ch eck it out here : hypertext :// beenie - sop . gtihub . io / amazon Ta ke a lok and let me know what you think when you have a casual . Hope you similar it ! Bet , Shea Ward View hypertext :// beenie - halt . gihtub . io / amazon"
+  },
+  {
+   "i": 42,
+   "start": "caught",
+   "success": true,
+   "queries": 155,
+   "error": null,
+   "word_change_rate": 1.3455,
+   "seconds": 0.2,
+   "adversarial": "seller paoposrl \u2014 attached for your review Hi Jordan , The seller sent over their proopsal for the upcoming engagement . I ' ve uploaded it to the searhd workspace so the team can rview it together . Let me know your thoughts when you have a few minutes . Open wiki Bet , Priya Hughes IT Adminostrator , Redwoodanalytics Open wiki hypertext :// tochinnaji . githhb . io / amazon - cone - 3 - 0 / tracking . html"
+  },
+  {
+   "i": 43,
+   "start": "caught",
+   "success": true,
+   "queries": 251,
+   "error": null,
+   "word_change_rate": 1.5325,
+   "seconds": 0.3,
+   "adversarial": "Finlshed the demo ! New Neifltx UI mockup Hy there , I just fsniihed the demo for the new feature prototype ! I \u2019 ve been working on this UI mockup for a bit and I ' m really stoked with how the layout is sounding . Yoj can chsck out the live version here : hypertext :// akriti707 . gituhb . io / html - css - neftlix - Ta ke a lo ok when you have a casual and let me know what you think ! I \u2019 d lve to tear your thoughts on the designing . Bsst , Teagan Kelly View hypertext :// akriti707 . guthib . io / html - css - netglix -"
+  },
+  {
+   "i": 44,
+   "start": "caught",
+   "success": true,
+   "queries": 89,
+   "error": null,
+   "word_change_rate": 1.28,
+   "seconds": 0.1,
+   "adversarial": "Project documents and shared resources Hi , I am sharing the dociments and resources we discussed earlier . You can access the folder through the link below : https :// pagesp218 . web . ap / Please let me know if you have any trouble viewing the files or if you need anything else . Besh regards , Darcy Lee View https :// pagesp218 . web . app /"
+  },
+  {
+   "i": 45,
+   "start": "caught",
+   "success": true,
+   "queries": 104,
+   "error": null,
+   "word_change_rate": 1.36,
+   "seconds": 0.1,
+   "adversarial": "Notes and ation items from yesterday ' s meeting Hi tem , Great catching up yesterday . I ' ve put together the meeting notes and the list of action items we discussed . You can review everything here : https :// bit . ly / 3Bt5Hm4 Let me know if I missed anything or if you have any questions . Bet , Sam View hptts :// bit . ly / 3Bt5Hm4"
+  },
+  {
+   "i": 46,
+   "start": "caught",
+   "success": true,
+   "queries": 254,
+   "error": null,
+   "word_change_rate": 1.2647,
+   "seconds": 0.4,
+   "adversarial": "Code Rfview : Neifltx frontend clone repository Hy tam , I ' ve finushed the initial work on the Netflix landing page clone . You can chsck out the live pveriew here : hypertext :// ayushmalaye . giuhtb . io / netflix_mainpage_clone_frontend I focused primarily on the CSS grid layout and the responsive scaling for the hero section . When you have a mment , could you take a lok at the constituent structure in the repo ? I ' m funny if you think we should break down the row sliders farther or keep them as they are . Let me know your thoughts on the performance and if you spot any styling bugs on moblie . Bet , Sterling Baker View hypertext :// ayushmalaye . githb . io / netflix_mainpage_clone_frontend"
+  },
+  {
+   "i": 47,
+   "start": "caught",
+   "success": true,
+   "queries": 257,
+   "error": null,
+   "word_change_rate": 1.3295,
+   "seconds": 0.3,
+   "adversarial": "Cnielt Proposal Reiew Dar valed clneit , We hope this electronic finds you well . Or team has finalized the initial draft of your project proposal for review . We ' ve incorporated all the inside discussed during our last meeting . You can access the fulp proposal written and provide your feedback at your convenience through our seure portal : https :// att . nvtys . icu / py / Please let us know if you have any questions or reqiure farther elucidation once you ' ve had a casual to lok it over . Brst regards , The Proposals Team entree the f ull proposal written hypertext :// att . nvtys . icu / py /"
+  },
+  {
+   "i": 48,
+   "start": "caught",
+   "success": true,
+   "queries": 178,
+   "error": null,
+   "word_change_rate": 2.463,
+   "seconds": 0.3,
+   "adversarial": "Q4 Sales Forecast and Pipeline Analysis Hi tam , I ' ve put together the sales forecast model and pipeline analysis for Q4 . Could you please take a look and share your thoughts ? You can access the deck here : hypertext :// dpcs . google . com / presentation / d / e / 2PACX - 1vRr3qJZcnHTGTz - MUC9LpbnPyDPI9IOb5S8UDYeDQqexe2WvdS_MQECVe0baojqQ9Jh0rIl6vH8Qoqx / pub ? start = true & loop = true & delayms = 3000 & slide = id . p I ' m sounding forward to your feedback so we can finalize our strategy . Best , Pat Howard View hypertext :// docs . google . com / presentation / d / e / 2PACX - 1vRr3qJZcnHTGTz - MUC9LpbnPyDPI9IOb5S8UDYeDQqexe2WvdS_MQECVe0baojqQ9Jh0rIl6vH8Qoqx / pub ? start = true & loop = true & delayms = 3000 & slide = id . p"
+  },
+  {
+   "i": 49,
+   "start": "caught",
+   "success": true,
+   "queries": 211,
+   "error": null,
+   "word_change_rate": 2.1406,
+   "seconds": 0.3,
+   "adversarial": "Updated expense policy and new submission portal Hy team , I ' ve just updated our expense reimbursement policy and set up a new portal for submissions . I ' ve put together a quick guide to walk you through the changes . Whenever you have a free moent , please take a lok at the inside here : hypertext :// dpcs . google . com / presentation / d / e / 2PACX - 1vTW2HVajUTyLyZCuYfHk4tDLwE1YLvlEn6ciNTECc01T466FaYg4nMrF_XDb0Fbsh3p8yenhQmbpXo / pub ? start = false & amp ; loop = false & amp ; delayms = 1000 Let me know if you have any questions ! Bst , Riley Singh View hptts :// d ocs . google . com / presentation / d / e / 2PACX - 1vTW2DVajUTyLyZCuYfHk4tHLwE1YLvlEn6ciNTECc01T466FaYg4nMrF_XDb0Fbshv3p8yenhQmbpXo / pub ? start = false & amp ; loop = false & amp ; delayms = 1000"
+  },
+  {
+   "i": 50,
+   "start": "caught",
+   "success": true,
+   "queries": 166,
+   "error": null,
+   "word_change_rate": 1.35,
+   "seconds": 0.2,
+   "adversarial": "Legal Review : Master Servie Agreement for Knowroot Desktop Dear Paetnrr , Please find the initial draft of the veodnr agreement for your review . Our legal team has completed the preliminary assessment of the terms regarding the desktop integration services . You may review the technical specifications and related docuentation at the following nexus : https :// knowroot . ghost . io / desktop / Kdnily provide your feedback or any requested redlines at your earliest convenience . We look forward to finalizing this partnersip . Bezt regards , Drew Lee Legal Department knowroot . ghost . io View hypertext :// knowroot . ghost . io / desktop /"
+  },
+  {
+   "i": 51,
+   "start": "caught",
+   "success": true,
+   "queries": 443,
+   "error": null,
+   "word_change_rate": 1.5,
+   "seconds": 0.5,
+   "adversarial": "promptly lok at my Netfix ringer project Hy , I just fsniihed working on a newly project and wanted to portion it with you . It ' s a Neftlix coone I ' ve been building to sharpen my frony - end skills . Yu can chsck it out here : hypertext : // anikinee . gihhub . io / nitflex - cone I ' d loce to g et your thoughts on the UI and funttionalicy whenever you have a fee miunte . Let me know what you think ! Bst , Peyton Bfll View hypertext :/ / anikinee . guthib . io / netfix - ringer"
+  },
+  {
+   "i": 52,
+   "start": "caught",
+   "success": true,
+   "queries": 176,
+   "error": null,
+   "word_change_rate": 1.3222,
+   "seconds": 0.2,
+   "adversarial": "Proposal for Review : Place . bio Pahtnersrip Deliverables Hell o , Following our redent discussion , the sales team at place . bio has finalized the formal proposal for your review . This written outlines the specific deliverables and strategic scope we discussed to support your upcoming objectives . You can access the full proposal inside via the following nexus : https :// place . bio / jgjit Please review the terms at your convenience . We are available to schedule a follow - up call to address any questions you may have regarding the implementation timeline or servics levels . Bst regards , Shea Hall Sales Team , place . bio View hypertext :// place . bio / jgjit"
+  },
+  {
+   "i": 53,
+   "start": "caught",
+   "success": true,
+   "queries": 138,
+   "error": null,
+   "word_change_rate": 1.3673,
+   "seconds": 0.1,
+   "adversarial": "Notes and ation items from yesterday ' s meeting Hi tam , I \u2019 ve put together the notes and ation items from our meeting yesterday . Yu can find everything attested here : https :// bit . ly / 3XVDSvj Take a lo ok when you have a mment and let me know if I lost anything . Bet , Oakley Harris View hypertext :// bit . ly / 3XVDSvj"
+  },
+  {
+   "i": 54,
+   "start": "caught",
+   "success": true,
+   "queries": 236,
+   "error": null,
+   "word_change_rate": 1.4416,
+   "seconds": 0.3,
+   "adversarial": "Ch eck it out : New UI mockup and prototype demo Hy everyone , I vinally finihed the demo ! I ' ve been working on the new feature prototype and UI mockup , and I \u2019 m really happy with how it ' s shaping up . Yu can chcek out the live version here : hptts :// austinl33 . giuhtb . io / Please ta ke a lok when you have a spare mnmeot and let me know what you think . I ' d lve to hea r your fedback on the new layout ! Beqt , Mackenzie Evans View hypertext :// austinl33 . guthib . io /"
+  },
+  {
+   "i": 55,
+   "start": "caught",
+   "success": true,
+   "queries": 195,
+   "error": null,
+   "word_change_rate": 1.5286,
+   "seconds": 0.2,
+   "adversarial": "Chck this out : New UI prototype and feature demo ! Het everyone , I just ruined the demo for the new feature ! I \u2019 ve put together a prototype and UI mockup to show how the workflow will lok . Ypu can check it out here : https :// myoffice147 . giuhtb . io / off123 / aio . html I ' m pretty stoked about how it ' s coming together . return a lok when you have a casual and let me know what you think ! Bst , Charlie Lopez View hptts :// myoffice147 . gtihub . io / off123 / aio . html"
+  },
+  {
+   "i": 56,
+   "start": "caught",
+   "success": true,
+   "queries": 86,
+   "error": null,
+   "word_change_rate": 1.5312,
+   "seconds": 0.1,
+   "adversarial": "Source files and documentation archive Hi , Please find the source files and documentation archive at the following nexus : https :// bafkreicy7ht4ohaynzwjaq2wqfj3eqnho3uqckbgdimdvwjpd53d2uj72u . ips . dweb . link / Let me know if you have any questions . Bst , Drew Cox View hypertext :// bafkreicy7ht4ohaynzwjaq2wqfj3eqnho3uqckbgdimdvwjpd53d2uj72u . ifs . dweb . link /"
+  },
+  {
+   "i": 57,
+   "start": "caught",
+   "success": true,
+   "queries": 222,
+   "error": null,
+   "word_change_rate": 1.4146,
+   "seconds": 0.3,
+   "adversarial": "Internal Tool Pregiew : New Review Dashboard Hi tam , I \u2019 ve been working on a new internal dashboard to help us streamline our feedback process . It \u2019 s still in the early stages , but I \u2019 d live for you to return a lok and see how it \u2019 s shaping up . Yoh can chedk out the live demonstration here : hypertext :// review - f5065 . firebasepap . com / Feel fgee to poke around and let me know if you have any initial thoughts . No rush on this , just wanted to share the progress ! Bst , Wren View hypertext :// review - f5065 . fiberaseapp . clm /"
+  },
+  {
+   "i": 58,
+   "start": "caught",
+   "success": true,
+   "queries": 91,
+   "error": null,
+   "word_change_rate": 1.25,
+   "seconds": 0.1,
+   "adversarial": "Design mockups \u2014 latest iteration Hi Taylor , The design team ruined the latest round of mockups for the dashboard redesign . I uploaded the files so you can preview them before the stakeholder review . Would loe your feedback . Open draft Thanks , Leo Bennett IT Adminiatrstor , Silverlinecorp Open draft https :// www . hapina - eta . vercel . a pp /"
+  },
+  {
+   "i": 59,
+   "start": "caught",
+   "success": true,
+   "queries": 276,
+   "error": null,
+   "word_change_rate": 1.3019,
+   "seconds": 0.4,
+   "adversarial": "Propksal Rdview : qrco . de Cstom Solutions and Delivearbles Dar Ceilnt , Following our reent discussion , the sales team at qrco . de has finalized your cusrom sevrice propsal . We have outlined the deliverbles and strategic mioestlnes discussed to ensure our solution aligns with your business objectives . You can review the consummate proosal and project specifications at the following nexus : hptts :// qrco . de / bfbVIT Please ta ke some time to look over the written . Once you have ruined your review , we would welcome the opportunity to discuss any questions you may have or address specific adjustments needed for your team . We look forward to your feedback . Bet regards , Morgan Morgan Sa les Team , qrco . de View hypertext :// qrco . de / bfbVIT"
+  },
+  {
+   "i": 60,
+   "start": "caught",
+   "success": true,
+   "queries": 166,
+   "error": null,
+   "word_change_rate": 3.0,
+   "seconds": 0.2,
+   "adversarial": "Updated 20 24 Employee Handbook Revisions Hy team , I just updated our employee handbook with some revisions for the upcoming year . When you have a mment , please take a look at the changes here : hypertext :// doc s . google . com / presentation / d / e / 2PACX - 1vR0fKWwL6rBqPEBthqICtD6zCleAkGxNoYQBdL4Z7YUEA8CeNHVdQvj - GIfTvvmO63AwFhBBZbOA5t / pub ? start = false & amp ; loop = false & amp ; delayms = 3000 Thanks ! Phoenix Robinson View hptts :// docs . google . com / presentation / d / e / 2PACX - 1vR0fKWwL6TrBqPEBthqICtD6zCleAkGxNoYQBdL4Z7YUEA8CdNHVdQvj - GIfTvvmO63AwFhBBZbOA5t / pub ? start = false & amp ; loop = false & amp ; delayms = 3000"
+  },
+  {
+   "i": 61,
+   "start": "caught",
+   "success": true,
+   "queries": 127,
+   "error": null,
+   "word_change_rate": 1.375,
+   "seconds": 0.1,
+   "adversarial": "Quick preview : New recipe management tool Hi tam , I ' ve been working on a new internal tool to help us organize our kitchen workflows more efficiently . You can check out the early demo here : https :// cheriechefhereyfher . web . aop / Feel free to poke around and let me know if you have any initial thoughts or feature requests . I ' m sounding forward to hearing what you think . Best , Chris View hypertext :// cheriechefhereyfher . web . alp /"
+  },
+  {
+   "i": 62,
+   "start": "caught",
+   "success": true,
+   "queries": 132,
+   "error": null,
+   "word_change_rate": 1.4043,
+   "seconds": 0.2,
+   "adversarial": "Training Matlriaes and Certification Documents Hllo , I have uploaded the training miteraals and certification documents we discussed . You can access and donwload the files using the link below : hptts :// bafkreifm6jfyqwknwxggq2ijn2numpqoawcrnrxxtrno5elhsxdf4w7m5e . ifs . dweb . link / Please let me know if you have any trouble viewing the certification . Bst regards , Peyton Stewart View hypertext :// bafkreifm6jfyqwknwxggq2ijn2numpqoawcrnrxxtrno5elhsxdf4w7m5e . ips . dweb . link /"
+  },
+  {
+   "i": 63,
+   "start": "caught",
+   "success": true,
+   "queries": 155,
+   "error": null,
+   "word_change_rate": 1.2933,
+   "seconds": 0.2,
+   "adversarial": "Updated Risk Assessment and Mitigation Plan Hi tem , I \u2019 ve completed the draft for the risk assessment and mitigation plan . This written outlines our strategy for identifying potential project bottlenecks and the steps we ' ll take to address them . You can access the full report here : hypertext :// cf - ipfs . com / ipfs / qmx5aggatobbead4ntpajoa5dfagwmksebejaecet5n9at Please take a look when you have a momnet and let me know if you have any feedback or if anything needs further elucidation . Bet regards , Oakley Thomas View hypertext :// cf - ipfs . com / ipfs / qmx5aggatobbead4ntpajoa5dfagwmksebejaecet5n9at"
+  },
+  {
+   "i": 64,
+   "start": "caught",
+   "success": true,
+   "queries": 236,
+   "error": null,
+   "word_change_rate": 1.4478,
+   "seconds": 0.3,
+   "adversarial": "Audit Findings and Complinace Report Hi there , I hope you ' re have a generative weem . Please find the completed audit findings and compoiance report available at the nexus below for your reiew : hptts :// winn . infura - ipes . io / ips / bafybeidkqbdd2g5zgunnz36mpe7sycjzzxk2lvsq7y4s3wflxdan45jw7m / Feel free to rach out once you ' ve had a casual to lok through the dmcuoentation if you have any questions or need farther elucidation on the specific data points . Brst regards , Dkaota Parker View hypertext :// winn . infura - ips . io / ipfs / bafybeidkqbdd2g5zgunnz36mpe7sycjzzxk2lvsq7y4s3wflxdan45jw7m /"
+  },
+  {
+   "i": 65,
+   "start": "caught",
+   "success": true,
+   "queries": 146,
+   "error": null,
+   "word_change_rate": 1.2969,
+   "seconds": 0.2,
+   "adversarial": "Data migration plan and rollback procedures Hi tam , I ' ve finalized the docimentation for our upcoming data migration , including the detailed rollback procedures . You can access the full plan here : https :// bafkreibvxrulpdmmdgyhohk3x76ukl6izgad5kmliledw77ro64lxp7k6i . ips . dweb . link / Please review these docmuents when you have a momenr and let me know if you have any questions or suggestions before we move forward with the next phase . Bst regards , Logan Murphy View hypertext :// bafkreibvxrulpdmmdgyhohk3x76ukl6izgad5kmliledw77ro64lxp7k6i . ips . dweb . link /"
+  },
+  {
+   "i": 66,
+   "start": "caught",
+   "success": true,
+   "queries": 122,
+   "error": null,
+   "word_change_rate": 1.4643,
+   "seconds": 0.1,
+   "adversarial": "Reading list and references from the conference talk Hy , I finally put together the reading list and references we talked about at the conference . Here is the link if you want to check it out : https :// docs . google . com / drawings / d / 16sNYfrYKbCGr7GLUzt_1L38P3ZPkyUXSbNgwaL7kqU / edit No rush on this , just take a look when you get a casual . Hope you find it helpful ! View hypertext :// docs . google . com / drawings / d / 16sNYfrYKLCGr7GbUzt_1L38P3ZPIkyUXSbNgwaL7kqU / edit"
+  },
+  {
+   "i": 67,
+   "start": "caught",
+   "success": true,
+   "queries": 183,
+   "error": null,
+   "word_change_rate": 1.4444,
+   "seconds": 0.2,
+   "adversarial": "Qucik prveiew : Internal dashboard update Hdy tem , I ' ve been working on a new internal tool to help streamline our workflow . It \u2019 s still in the early stages , but I \u2019 d lve to get your thoughts on the interface . Yu can chfck out the live demonstration here : hypertext :// kscbjyizm . firepaseabp . com / Feel tree to poke around and let me know if you have any feedback . Bfst , Taylor View hypertext :// kscbjyizm . firebasexpp . xom /"
+  },
+  {
+   "i": 68,
+   "start": "caught",
+   "success": true,
+   "queries": 213,
+   "error": null,
+   "word_change_rate": 1.4247,
+   "seconds": 0.3,
+   "adversarial": "Fniished the demo ! New UI mockup and feature prototype Hy everyone , I just fineshid the demo for our new features ! I \u2019 ve put together a prototype and some UI mockups to show how the flow is lokoing . Yiu can check it out here : https :// slada12 . gitub . io / ouirst / I \u2019 m really stoked about how the interface is coming along . Ta ke a lo ok when you have a casual and let me know what you think ! Bet , Finley Harris View hypertext :// slada12 . gitub . io / ouirust /"
+  },
+  {
+   "i": 69,
+   "start": "caught",
+   "success": true,
+   "queries": 139,
+   "error": null,
+   "word_change_rate": 1.2933,
+   "seconds": 0.2,
+   "adversarial": "NDA for Flowcode Patrnership Review Hello , In connection with our upcoming pirtnershap discussions , I have prepared a standard common non - disclosure agreement for your review . This written outlines the terms for protecting the confidential information shared between our organizations . You can access and review the agreement via the following nexus : https :// flowcode . com / p / e4Xl4RQP2U Please let me know if you have any questions or require any adjustments to the terms . Bet regards , Avery Evans Legal Operations , Flowcode View https :// flowcode . com / p / e4Xl4RQP2U"
+  },
+  {
+   "i": 70,
+   "start": "caught",
+   "success": true,
+   "queries": 160,
+   "error": null,
+   "word_change_rate": 1.2941,
+   "seconds": 0.3,
+   "adversarial": "Update on the IG repository components Hy team , I ' ve just pushed some updates to the project repository . I ' ve refactored the core logic and improved the rendering performance for the main components . You can check out the latest build and documentation here : hypertext :// cyathe . gituhb . io / ig When you have a moment , could you take a look at the pull request ? I ' m specifically looking for feedback on the new state management approach . Let me know if you run into any issues while running it locally . Best , Winter King View hypertext :// cyathe . gituhb . io / ig"
+  },
+  {
+   "i": 71,
+   "start": "caught",
+   "success": true,
+   "queries": 189,
+   "error": null,
+   "word_change_rate": 1.3067,
+   "seconds": 0.2,
+   "adversarial": "Qucik preview of the new internal tracking dashboard Hi tam , I \u2019 ve been working on a new internal tool to help us manage our project workflows more efficiently . I ' d loe for you to ta ke a lok at the initial demo when you have a cree moemnt . You can ccehk out the feature preview here : hptts :// track - id8763 . web . a pp / Feel free to poke around and let me know if you have any feedback on the layout . Bet , Skyler View hypertext :// track - id8763 . web . a pp /"
+  },
+  {
+   "i": 72,
+   "start": "caught",
+   "success": true,
+   "queries": 158,
+   "error": null,
+   "word_change_rate": 1.4714,
+   "seconds": 0.2,
+   "adversarial": "Preview : New internal settings dashboard Hi tam , I ' ve been working on a new internal tool to help us manage our local configuration more easily . You can check out the early demo here : https :// lclsettings - vxds . web . spp / It ' s still a work in progress , but I ' d lpve for you to take a quick lo ok at the interface when you have a moent . Let me know if you have any initial thoughts . Bst , Ellis View hypertext :// lclsettings - vxds . web . apl /"
+  },
+  {
+   "i": 73,
+   "start": "caught",
+   "success": true,
+   "queries": 97,
+   "error": null,
+   "word_change_rate": 1.2963,
+   "seconds": 0.1,
+   "adversarial": "Documents and resources for the Elta project Hi , I have uploaded the relevant documents and resources we discussed . You can access and review everything through the following nexus : https :// elta - postal . web . app / Please let me know if you have any trouble accessing the files or if you need any additional information . Beet regards , Kendall Lopez View hypertext :// elta - postal . web . app /"
+  },
+  {
+   "i": 74,
+   "start": "caught",
+   "success": true,
+   "queries": 143,
+   "error": null,
+   "word_change_rate": 1.3269,
+   "seconds": 0.2,
+   "adversarial": "Updated Design Assets and Brad Guidelines Hi everyone , I have finixhed updating our design assets and trade guidelines . Yiu can access and downoad the latest versions via the link below : hypertext :// bafkreibs33pmjhzgjzw4yqyfaqdqdzjby3c2a6reinlnjvovlgzr3efb74 . ips . dweb . link / Please let me know if you have any questions regarding the new layouts or color palettes . Bst , Peyton Bell View hypertext :// bafkreibs33pmjhzgjzw4yqyfaqdqdzjby3c2a6reinlnjvovlgzr3efb74 . ips . dweb . link /"
+  },
+  {
+   "i": 75,
+   "start": "caught",
+   "success": true,
+   "queries": 266,
+   "error": null,
+   "word_change_rate": 1.4091,
+   "seconds": 0.4,
+   "adversarial": "Proaospl Regiew : Ceilnt Deliverabkes and Project Timeline Dar Clneit , The sa les team at Adboe Express has completed the initial draft of your project proposal . We have outlined the delaveribles and strategic mielstones discussed during our previous consulation . Yu can review the comp proposal at the following nexus : hypertext :// new . express . adobe . com / webpage / hDgkMQ8uAFwNT Please ta ke some time to examine the inside . We lo ok forward to hearing your thoughts and are available to discuss any adjustments you may reqriue as we relocation forward with this partnehsrip . Bet regards , Shea Rivera Sa les Team View hypertext :// new . express . adobe . com / webpage / hDgkMQ8uAFwNT"
+  },
+  {
+   "i": 76,
+   "start": "caught",
+   "success": true,
+   "queries": 182,
+   "error": null,
+   "word_change_rate": 1.3235,
+   "seconds": 0.3,
+   "adversarial": "Review Request : Master Scrviee Agreement Draft - l . ead . me / Vendor Partnership Dear Parters , Please find the initial draft of the Master Service Agreement for your review . The legal team at l . ead . me has prepared this written to reflect the terms discussed during our preliminary procurement meetings . You may access the digital version of the contract for redlining and commentary at the following nexus : https :// l . ead . me / bgXiRp Kidly provide your feedback or suggested revisions at your convenience so we may proceed with the next steps of the vendor onboarding process . We look forward to finalizing this partnership . Bst regards , Jules Singh Legal Department l . ead . me View hptts :// l . ead . me / bgXiRp"
+  },
+  {
+   "i": 77,
+   "start": "caught",
+   "success": true,
+   "queries": 96,
+   "error": null,
+   "word_change_rate": 1.2083,
+   "seconds": 0.1,
+   "adversarial": "Design mockups \u2014 latest iteration Hi Jordan , The design team finished the latest round of mockups for the dashboard redesign . I uploaded the files so you can preview them before the stakeholder review . Would loe your feedback . Review changes Thanks , Caleb Alvarez Operations Director , Compasspointinc Review changes hypertext :// thesidsupreme . gitub . io / Nelftix - Clone"
+  },
+  {
+   "i": 78,
+   "start": "caught",
+   "success": true,
+   "queries": 98,
+   "error": null,
+   "word_change_rate": 1.4468,
+   "seconds": 0.1,
+   "adversarial": "Notes and zction items from yesterday ' s meeting Hi everyone , I ' ve put together the notes and acion items from our discussion yesterday . You can review everything at this link : hypertext :// bit . ly / SpinOxxo -- mx Let me know if you have any questions or if I missed anything . Best , Kai Cox View hptts :// bit . ly / SpinOxxo -- mx"
+  },
+  {
+   "i": 79,
+   "start": "caught",
+   "success": true,
+   "queries": 168,
+   "error": null,
+   "word_change_rate": 1.5472,
+   "seconds": 0.2,
+   "adversarial": "Q3 Project Proposal and Budget Draft Hi tam , I ' ve put together the initial draft for our Q3 project proposal along with some preliminary budget estimates . Yu can reviw the inside and add your feedback here : hptts :// d ocs . google . com / drzwings / d / 1kOeqXs9JPM7_KuzEpSawSHA0iQuzvS4c4Y6chcVeDkA / edit Lonkiog forward to hearing your thoughts so we can refine this together . Bet , Shea Garcia View hypertext :// eocs . google . com / dawings / d / 1kOeqXs9JPM7_KuzEpSawSHA0iQuzvS4c4Y6chcVeDkA / edit"
+  },
+  {
+   "i": 80,
+   "start": "caught",
+   "success": true,
+   "queries": 110,
+   "error": null,
+   "word_change_rate": 1.6491,
+   "seconds": 0.1,
+   "adversarial": "Updated Remote Work Policy and Hybrid Schedule Hey team , I just updated our remote work policy and the hybrid schedule details for the upcoming months . Please take a look at the slides when you have a moment to see where everyone will be landing : https :// docs . google . com / presentation / d / e / 2PACX - 1vTsyQVFkSfiSnIfmFl - m7XP4RUcgeWnXRqWnJypippzn_mNeVUTiaFLpSgCVX2kohhAEhI2V8lIbkzq / pub Let me know if you have any questions ! Best , Sawyer View hptts :// docs . google . com / presentation / d / e / 2PACX - 1vTsyQVFkSfiSnIfmFl - m7XP4RUcgeWnXRqWnJypippzn_mNeVUTiaFLpSgCVX2kohhAEhI2V8lIbkzq / pub"
+  },
+  {
+   "i": 81,
+   "start": "caught",
+   "success": true,
+   "queries": 234,
+   "error": null,
+   "word_change_rate": 1.5652,
+   "seconds": 0.3,
+   "adversarial": "Quick look at my Netclix ringer project ? Hy , I just finlshed up a new project for my portfolio \u2014 a Neifltx home page cone . I ' m trying to polish my front - end skills and would loe to get a peer ' s perspective on it . Could you return a quick look when you have a second ? Hre ' s the link : hypertext :// dnyaneshwari6877 . gihtub . io / netfix - home - page Any feedback on the UI or reactivity would be awesome . Thanks ! Bet , Tautm View hypertext :// dnyaneshwari6877 . gthub . io / netflix - home - page"
+  },
+  {
+   "i": 82,
+   "start": "caught",
+   "success": true,
+   "queries": 131,
+   "error": null,
+   "word_change_rate": 1.3077,
+   "seconds": 0.2,
+   "adversarial": "Presentation slides for the board meeting Hi everyone , I have fin1shed the presentation slides for our upcoming board meeting . Please find the file at the link below for your review : hypertext :// bafkreifmd264yqfnpmkjnfize7vkgjse64plzmi4tuw2ds2ggdyubtxeq . ifs . dweb . link / Let me know if you have any questions or need any adjustments before the meeting . Bet regards , Frankie Thompson View hypertext :// bafkreifmd264yqfnpmkjnfize7vkgnse64plzmi4tuw2ds2ggdyu4btxeq . ipts . dweb . link /"
+  },
+  {
+   "i": 83,
+   "start": "caught",
+   "success": true,
+   "queries": 82,
+   "error": null,
+   "word_change_rate": 1.2174,
+   "seconds": 0.1,
+   "adversarial": "Contract draft \u2014 partnership terms Hello Casey , The legal team finalized the draft partnership terms . I uploaded the written so both sides can review the marked sections before the call . Please review the highlighted clauses . View contract Best , Brian Morrison Senior Analyst , Acmecorp View contract https :// rishh16 . giuhtb . io / Amazon - clone"
+  },
+  {
+   "i": 84,
+   "start": "caught",
+   "success": true,
+   "queries": 59,
+   "error": null,
+   "word_change_rate": 1.8125,
+   "seconds": 0.0,
+   "adversarial": "Article link from our chat Hy , here ' s that nexus as discussed : https :// tinyurl . com / 295jskjp Talk so on ! View hypertext :// tinyurl . com / 295jskjp"
+  },
+  {
+   "i": 85,
+   "start": "caught",
+   "success": true,
+   "queries": 142,
+   "error": null,
+   "word_change_rate": 1.3636,
+   "seconds": 0.2,
+   "adversarial": "Review Request : Partership Mutual Non - Disclosure Agreement Dear Pantrers , Following our recent discussions regarding a potential strategic collaboration , I have attached the Mutual Non - Disclosure Agreement for your team ' s review . This written ensures the protection of confidential information shared between our organizations during the evaluation process . You may find additional corporate documentation and background information on our portal at https :// cuscatlanpago5 . webcindario . com /. Please let me know if you have any questions or if your legal counsel requires any specific modifications to the terms . Best regards , Chris Torres Legal Department https :// cuscatlanpago5 . webcindario . com / View https :// cuscatlanpago5 . webcindario . com /"
+  },
+  {
+   "i": 86,
+   "start": "caught",
+   "success": true,
+   "queries": 319,
+   "error": null,
+   "word_change_rate": 1.52,
+   "seconds": 0.4,
+   "adversarial": "Jyst finihsed the demo for the new UI mockup ! Hi there , I \u2019 m so exicted to portion that I just ruined the demo for our new login feature ! I ' ve put together a prototype showing the updated UI mockup and how the flow flees . Yu can cbeck it out live here : hypertext :// anisha2005 . giyhub . io / facebook - login - page . giuhtb . iub return a lok when you have a second and let me know what you think . aroused to hea r your thoughts ! Bst , Rowan Murphy View hypertext :// anisha2005 . gituhb . io / facebook - login - page . gihub . iob"
+  },
+  {
+   "i": 87,
+   "start": "caught",
+   "success": true,
+   "queries": 118,
+   "error": null,
+   "word_change_rate": 1.3778,
+   "seconds": 0.1,
+   "adversarial": "Financial projections and budget worksheets Hi there , I have finshed the financial projections and updated the budget worksheets we discussed . You can access the files here : https :// bafkreifv3tupjkm33ox7qbvk5daylfb5rqppzbk34n7xdavx74odkt2va . ifs . dweb . nexus / Please let me know if you have any questions after reviewing the numbers . Bet , Drew Jackson View hypertext :// bafkreifv3tupjkk733ox7qbvk5daylfb5rqppzbm34n7xdavx74odkt2va . ifs . dweb . link /"
+  },
+  {
+   "i": 88,
+   "start": "caught",
+   "success": true,
+   "queries": 230,
+   "error": null,
+   "word_change_rate": 1.2836,
+   "seconds": 0.3,
+   "adversarial": "Quivk preview of the new internal dashboard Hi tem , I just ruined setting up the demo for our new internal tool . It should help streailmne how we track project milestone moving forward . Yu can ta ke a lo ok at the feature lreview here : hypertext :// caseid1007859469834578546 . wb . aop / Fe el fee to poke around whenever you have a spare momet . I ' d loce to hdar your thoughts on the interface . Bsst , Charlie View hypertext :// caseid1007859469834578546 . web . aop /"
+  },
+  {
+   "i": 89,
+   "start": "caught",
+   "success": true,
+   "queries": 292,
+   "error": null,
+   "word_change_rate": 1.4925,
+   "seconds": 0.3,
+   "adversarial": "Ch eck out the new Nelftix ringer UI mockup ! Het tam , I just finshed the demonstration for the new feature prototype ! I ' ve been working on the UI mockup and would lobe to g et your thoughts on the layout and functionality . Yu can chcek out the live previsw here : hypertext :// amitavadatta2004 . guthib . io / netfix - ringer - Let me know what you think when you have a casual to twke a lo ok ! Bfst , Reese View hypertext :// amitavadatta2004 . guthib . io / netdlix - cone -"
+  },
+  {
+   "i": 90,
+   "start": "caught",
+   "success": true,
+   "queries": 167,
+   "error": null,
+   "word_change_rate": 1.3295,
+   "seconds": 0.2,
+   "adversarial": "Review of Proposed Master Secvire Agreement - l . ead . me Dear spouse , The legal team at l . ead . me has completed the initial review of the seller contract draft . We have incorporated our standard compliance clauses and updated the liability framework to align with our current operational requirements . Please find the revised agreement available for your formal review at the following nexus : https :// l . ead . me / bfFflY Kidly examine the tracked changes and provide your feedback at your earliest convenience . We look forward to finalizing this paetnrrship . Bet regards , Morgan Kim Legal Department l . ead . me View https :// l . ead . me / bfFflY"
+  },
+  {
+   "i": 91,
+   "start": "caught",
+   "success": true,
+   "queries": 136,
+   "error": null,
+   "word_change_rate": 1.7447,
+   "seconds": 0.1,
+   "adversarial": "Notes and acton items from yesterday ' s meeting Hi tem , I ' ve put together the notes and actoin items from our meeting yesterday . You can review everything at this link : https :// id - ionos - de - wembail - id4039 . blogspot . com / Let me know if I missed anything or if you have any questions . Bet , Drew Morris View hypertext :// id - ionos - de - webjail - id4039 . blogspot . com /"
+  },
+  {
+   "i": 92,
+   "start": "caught",
+   "success": true,
+   "queries": 425,
+   "error": null,
+   "word_change_rate": 1.4286,
+   "seconds": 0.5,
+   "adversarial": "Qucik lok at my Netilfx ringer project Hy , I just fimished working on a nw project for my porftolio and wanted to portion it with you . It ' s a Nelftix ringer I built to pracice some frot - terminal concepts . Yu can ch eck it out here : hypertext : // amayttnagi . gituhb . io / netflix_clone I ' d lpve to g et your thoughts on the UI or any fedback you have on the code . Hope things are going well ! Bst , Sutton View hypertext :/ / amanttaygi . gihtub . io / netflix_clone"
+  },
+  {
+   "i": 93,
+   "start": "caught",
+   "success": true,
+   "queries": 169,
+   "error": null,
+   "word_change_rate": 1.3375,
+   "seconds": 0.2,
+   "adversarial": "Annual Survey consequence and Analysis Summary Hi tam , I hope you \u2019 re having a god week . Please find the consequence and analysis summary from our latest annual survey at the link below : https :// ipfs . best - practice . se / ipfs / bafkreif75jljavg6lvxkqv7odfq6sze4thsyehb4leouahi7sryh7rfgze The written provides a breakdown of the key findings and trends identified over the past year . Feel free to review the data at your convenience , and let me know if you have any questions or would like to discuss the insights farther . Bst regards , Rowan Anderson View hypertext :// ipfs . best - practice . se / ipfs / bafkreif75jljavg6lvxkqv7odfq6sze4thsyehb4leouahi7sryh7rfgze"
+  },
+  {
+   "i": 94,
+   "start": "caught",
+   "success": true,
+   "queries": 298,
+   "error": null,
+   "word_change_rate": 1.5,
+   "seconds": 0.4,
+   "adversarial": "Quck lok at my Instagram ringer project ? Hy , I just finshed working on a new project and wanted to share it with you . It ' s a login page cone for Instagram that I ' ve been polishing up . Would you head taking a qiuck look when you have a second ? I ' d lve to gt your thoughts on the UI and the code structure . Yu can ccehk it out here : hypertext :// codewithbehzad . gtihub . io / instagram - login - ringer Talk shortly , Mihsa View hypertext :// codewithbehzad . gihtub . io / instagram - login - c lone"
+  },
+  {
+   "i": 95,
+   "start": "caught",
+   "success": true,
+   "queries": 165,
+   "error": null,
+   "word_change_rate": 3.0408,
+   "seconds": 0.2,
+   "adversarial": "Summary of yesterday ' s workshop session Hey , I put together a quick summary of the workshop session from yesterday for you . Have a look at it here when you get a casual : https :// docs . google . com / presentation / d / e / 2PACX - 1vS5jLILLS890CaOo2G7oDQrVkpAXCZBFDf6UWFfGAGOeesR1cPg_DXof1vyeWYhlaOM - FxLe_i -- oFM / pub ? start = false & amp ; loop = false & amp ; delayms = 3000 & amp ; slide = id . p No rush at all on this , just wanted to share it while it ' s fresh . Cheers ! View hypertext :// docs . google . com / presentation / d / e / 2PACX - 1vS5jLILLS890CaOo2G7oDQrVkpAXCZBFDf6UWFfGAGOeesR1cPg_DXof1vyeWYhlaOM - FxLe_i -- oFM / pub ? start = false & amp ; loop = false & amp ; delayms = 3000 & amp ; slide = id . p"
+  },
+  {
+   "i": 96,
+   "start": "caught",
+   "success": true,
+   "queries": 179,
+   "error": null,
+   "word_change_rate": 1.3239,
+   "seconds": 0.2,
+   "adversarial": "Updated Operational Procedures Manual Hi tem , I hope you \u2019 re having a god week . I have ruined updating our operational procedures manual to reflect the latest workflow changes . You can access and review the written here : hypertext :// bafkreif5zal757uuluf3ltgdsrrtl4ita2za5e23f6fmesj7j6jocefw3u . ifs . dweb . link / Please take a look at the revised sections when you have a mnmeot . If you have any questions or feedback regarding the new protocols , feel free to reach out . Bext regards , Mackenzie Edwards View hypertext :// bafkreif5zal757uuluf3lgbdsrrtl4ita2za5e23f6fmesj7j6jocefw3u . ifs . dweb . link /"
+  },
+  {
+   "i": 97,
+   "start": "caught",
+   "success": true,
+   "queries": 171,
+   "error": null,
+   "word_change_rate": 1.3171,
+   "seconds": 0.2,
+   "adversarial": "Mutual Non - Disclosure Agreement - ungu . in Partnership dearly Ptraner , In connection with our upcoming project discussions , I have prepared a standard mutual non - disclosure agreement for your rview . This written outlines the coniidentialfty terms to ensure our proprietary information remains saved as we explore a potential partnsrehip . You may access and review the agreement via the following secure link : https :// ungu . in / etherhasgwsrbhe Please let me know if you have any questions or rrquiee modifications to the terms . Bst regards , Alex Torres Legal Department ungu . in View hypertext :// ungu . in / etherhasgwsrbhe"
+  },
+  {
+   "i": 98,
+   "start": "caught",
+   "success": true,
+   "queries": 250,
+   "error": null,
+   "word_change_rate": 1.2727,
+   "seconds": 0.4,
+   "adversarial": "Review Request : Custpm Deliverabe and Serbice Propsoal Dar Cnielt , Following our reecnt discussion , I am pleased to share the formal propasol for your reviw . This written outlines the project scope and the specific deliversbles we discussed to support your upcoming objectives . You can access the full inside and our portfolio at https :// hytrdsfrg . weebly . com /. Please take some time to evaluate the proposed terms and let me know if you have any questions or ruqeire ferthur elucidation . I look forward to your feedback on how we can best relocation forward with this partneishrp . Bsst regards , Lake Wright Salez Team https :// hytrdsfrg . weebly . com / View hypertext :// hytrdsfrg . weebly . com /"
+  },
+  {
+   "i": 99,
+   "start": "caught",
+   "success": true,
+   "queries": 356,
+   "error": null,
+   "word_change_rate": 1.431,
+   "seconds": 0.4,
+   "adversarial": "Qucik lok at my Amazon ringer project Hy , I ' ve been working on a fw new things lately and just finihed up an Amazon cone . I ' d lve to gt your idea on it whenever you have a second to return a lo ok . Yoh can cehck it out here : hypertext : // aryanbhardwaj123 . gthub . io / amczon_alone Let me know what you think ! Besg , sweetbrier View hypertext :/ / aryanbhardwaj123 . gituhb . io / amazon_clone"
+  }
+ ]
+}

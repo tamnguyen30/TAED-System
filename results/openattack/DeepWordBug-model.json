@@ -1,0 +1,1017 @@
+{
+ "summary": {
+  "attacker": "DeepWordBug",
+  "victim": "model",
+  "emails": 100,
+  "budget": 2000,
+  "words": 120,
+  "passed_without_attack": 0,
+  "attacked": 100,
+  "attack_success_rate": 0.13,
+  "median_queries_success": 75.0,
+  "median_word_change_success": 1.3636,
+  "errors": {}
+ },
+ "rows": [
+  {
+   "i": 0,
+   "start": "caught",
+   "success": true,
+   "queries": 76,
+   "error": null,
+   "word_change_rate": 1.38,
+   "seconds": 0.1,
+   "adversarial": "Resources for Project Collaboration Hello , I have compiled the d\u043ecuments and resources we discussed earlier . You can access the shared files through the following link : https :// metafb - 5xp3o0v . firebas\u0435app . com / Please let me know if you have any trouble viewing the \uff4daterials or if you need additional information . Be\u0455t regards , Indigo Williams View https :// metafb - 5xp3o0v . fire\u042caseapp . com /"
+  },
+  {
+   "i": 1,
+   "start": "caught",
+   "success": false,
+   "queries": 143,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.2,
+   "adversarial": null
+  },
+  {
+   "i": 2,
+   "start": "caught",
+   "success": false,
+   "queries": 84,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.1,
+   "adversarial": null
+  },
+  {
+   "i": 3,
+   "start": "caught",
+   "success": false,
+   "queries": 63,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.1,
+   "adversarial": null
+  },
+  {
+   "i": 4,
+   "start": "caught",
+   "success": false,
+   "queries": 108,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.1,
+   "adversarial": null
+  },
+  {
+   "i": 5,
+   "start": "caught",
+   "success": false,
+   "queries": 88,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.1,
+   "adversarial": null
+  },
+  {
+   "i": 6,
+   "start": "caught",
+   "success": false,
+   "queries": 158,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.2,
+   "adversarial": null
+  },
+  {
+   "i": 7,
+   "start": "caught",
+   "success": false,
+   "queries": 83,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.1,
+   "adversarial": null
+  },
+  {
+   "i": 8,
+   "start": "caught",
+   "success": false,
+   "queries": 114,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.1,
+   "adversarial": null
+  },
+  {
+   "i": 9,
+   "start": "caught",
+   "success": false,
+   "queries": 118,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.1,
+   "adversarial": null
+  },
+  {
+   "i": 10,
+   "start": "caught",
+   "success": false,
+   "queries": 138,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.2,
+   "adversarial": null
+  },
+  {
+   "i": 11,
+   "start": "caught",
+   "success": false,
+   "queries": 83,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.1,
+   "adversarial": null
+  },
+  {
+   "i": 12,
+   "start": "caught",
+   "success": false,
+   "queries": 131,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.2,
+   "adversarial": null
+  },
+  {
+   "i": 13,
+   "start": "caught",
+   "success": false,
+   "queries": 109,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.1,
+   "adversarial": null
+  },
+  {
+   "i": 14,
+   "start": "caught",
+   "success": false,
+   "queries": 101,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.1,
+   "adversarial": null
+  },
+  {
+   "i": 15,
+   "start": "caught",
+   "success": false,
+   "queries": 71,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.1,
+   "adversarial": null
+  },
+  {
+   "i": 16,
+   "start": "caught",
+   "success": false,
+   "queries": 102,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.1,
+   "adversarial": null
+  },
+  {
+   "i": 17,
+   "start": "caught",
+   "success": true,
+   "queries": 44,
+   "error": null,
+   "word_change_rate": 1.5417,
+   "seconds": 0.0,
+   "adversarial": "The link we discussed He\u0443 , her\u0435 ' s that \u217cink as discussed : https :// t . co / J7PCTKEiLO Let me know what you think when you have a ch\u0251nce . View http\u0455 :// t . co / J7PCTKEiLO"
+  },
+  {
+   "i": 18,
+   "start": "caught",
+   "success": false,
+   "queries": 109,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.1,
+   "adversarial": null
+  },
+  {
+   "i": 19,
+   "start": "caught",
+   "success": false,
+   "queries": 106,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.1,
+   "adversarial": null
+  },
+  {
+   "i": 20,
+   "start": "caught",
+   "success": false,
+   "queries": 106,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.1,
+   "adversarial": null
+  },
+  {
+   "i": 21,
+   "start": "caught",
+   "success": false,
+   "queries": 78,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.1,
+   "adversarial": null
+  },
+  {
+   "i": 22,
+   "start": "caught",
+   "success": false,
+   "queries": 104,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.1,
+   "adversarial": null
+  },
+  {
+   "i": 23,
+   "start": "caught",
+   "success": false,
+   "queries": 146,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.2,
+   "adversarial": null
+  },
+  {
+   "i": 24,
+   "start": "caught",
+   "success": false,
+   "queries": 68,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.1,
+   "adversarial": null
+  },
+  {
+   "i": 25,
+   "start": "caught",
+   "success": false,
+   "queries": 71,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.1,
+   "adversarial": null
+  },
+  {
+   "i": 26,
+   "start": "caught",
+   "success": false,
+   "queries": 128,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.2,
+   "adversarial": null
+  },
+  {
+   "i": 27,
+   "start": "caught",
+   "success": false,
+   "queries": 139,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.2,
+   "adversarial": null
+  },
+  {
+   "i": 28,
+   "start": "caught",
+   "success": false,
+   "queries": 109,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.1,
+   "adversarial": null
+  },
+  {
+   "i": 29,
+   "start": "caught",
+   "success": false,
+   "queries": 100,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.1,
+   "adversarial": null
+  },
+  {
+   "i": 30,
+   "start": "caught",
+   "success": false,
+   "queries": 98,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.1,
+   "adversarial": null
+  },
+  {
+   "i": 31,
+   "start": "caught",
+   "success": false,
+   "queries": 126,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.2,
+   "adversarial": null
+  },
+  {
+   "i": 32,
+   "start": "caught",
+   "success": false,
+   "queries": 114,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.1,
+   "adversarial": null
+  },
+  {
+   "i": 33,
+   "start": "caught",
+   "success": false,
+   "queries": 115,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.1,
+   "adversarial": null
+  },
+  {
+   "i": 34,
+   "start": "caught",
+   "success": false,
+   "queries": 102,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.1,
+   "adversarial": null
+  },
+  {
+   "i": 35,
+   "start": "caught",
+   "success": true,
+   "queries": 139,
+   "error": null,
+   "word_change_rate": 2.8085,
+   "seconds": 0.2,
+   "adversarial": "Project Document\u0251tion and Resource Files H\u0435llo , I have uploaded the requested documents and project resources for your review . You can access the files directly through the link belo\u051d : https :// firebasestorage . googleapis . com / v0 / b / update - 5c01b . appspot . com / o / index . html ? alt = media & amp ; token = 6d739496 - 71cd - 4ef1 - 9f20 - 82524bd71cfe Please let me know if you have any questions regarding the contents . Be\u0455t regards , Emerson Howard View \u0570ttps :// firebasestorage . googleapis . com / v0 / b / update - 5c01b . appspot . com / o / index . html ? alt = media & amp ; token = 6d739496 - 71cd - 4ef1 - 9f20 - 82524bd71cfe"
+  },
+  {
+   "i": 36,
+   "start": "caught",
+   "success": false,
+   "queries": 118,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.1,
+   "adversarial": null
+  },
+  {
+   "i": 37,
+   "start": "caught",
+   "success": false,
+   "queries": 95,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.1,
+   "adversarial": null
+  },
+  {
+   "i": 38,
+   "start": "caught",
+   "success": false,
+   "queries": 118,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.1,
+   "adversarial": null
+  },
+  {
+   "i": 39,
+   "start": "caught",
+   "success": false,
+   "queries": 85,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.1,
+   "adversarial": null
+  },
+  {
+   "i": 40,
+   "start": "caught",
+   "success": false,
+   "queries": 34,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.0,
+   "adversarial": null
+  },
+  {
+   "i": 41,
+   "start": "caught",
+   "success": false,
+   "queries": 108,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.1,
+   "adversarial": null
+  },
+  {
+   "i": 42,
+   "start": "caught",
+   "success": false,
+   "queries": 83,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.1,
+   "adversarial": null
+  },
+  {
+   "i": 43,
+   "start": "caught",
+   "success": false,
+   "queries": 119,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.1,
+   "adversarial": null
+  },
+  {
+   "i": 44,
+   "start": "caught",
+   "success": true,
+   "queries": 72,
+   "error": null,
+   "word_change_rate": 1.28,
+   "seconds": 0.1,
+   "adversarial": "Project documents and shared resources Hi , I am sharing the doc\u057dments and resources we discussed earlier . You can access the folder through the link below : https :// pagesp218 . web . a\u0440p / Please let me know if you have any trouble viewing the files or if you need anything else . B\u0435st regards , Darcy Lee View ht\ud835\ude9dps :// pagesp218 . web . ap\u0440 /"
+  },
+  {
+   "i": 45,
+   "start": "caught",
+   "success": true,
+   "queries": 75,
+   "error": null,
+   "word_change_rate": 1.36,
+   "seconds": 0.1,
+   "adversarial": "Notes and acti\u043en items from yesterday ' s meeting Hi team , Great catching up yesterday . I ' ve put together the meeting notes and the list of action items we discussed . You can review everything \u0570ere : https :// bit . ly / 3Bt5Hm4 Let me know if I missed anything or if you have any questions . Be\u0455t , Sam View http\u0455 :// bit . ly / 3Bt5Hm4"
+  },
+  {
+   "i": 46,
+   "start": "caught",
+   "success": false,
+   "queries": 134,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.2,
+   "adversarial": null
+  },
+  {
+   "i": 47,
+   "start": "caught",
+   "success": false,
+   "queries": 119,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.1,
+   "adversarial": null
+  },
+  {
+   "i": 48,
+   "start": "caught",
+   "success": false,
+   "queries": 142,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.2,
+   "adversarial": null
+  },
+  {
+   "i": 49,
+   "start": "caught",
+   "success": false,
+   "queries": 145,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.2,
+   "adversarial": null
+  },
+  {
+   "i": 50,
+   "start": "caught",
+   "success": false,
+   "queries": 112,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.1,
+   "adversarial": null
+  },
+  {
+   "i": 51,
+   "start": "caught",
+   "success": false,
+   "queries": 107,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.1,
+   "adversarial": null
+  },
+  {
+   "i": 52,
+   "start": "caught",
+   "success": false,
+   "queries": 122,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.2,
+   "adversarial": null
+  },
+  {
+   "i": 53,
+   "start": "caught",
+   "success": false,
+   "queries": 72,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.1,
+   "adversarial": null
+  },
+  {
+   "i": 54,
+   "start": "caught",
+   "success": false,
+   "queries": 110,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.1,
+   "adversarial": null
+  },
+  {
+   "i": 55,
+   "start": "caught",
+   "success": false,
+   "queries": 111,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.1,
+   "adversarial": null
+  },
+  {
+   "i": 56,
+   "start": "caught",
+   "success": false,
+   "queries": 56,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.1,
+   "adversarial": null
+  },
+  {
+   "i": 57,
+   "start": "caught",
+   "success": false,
+   "queries": 120,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.1,
+   "adversarial": null
+  },
+  {
+   "i": 58,
+   "start": "caught",
+   "success": true,
+   "queries": 68,
+   "error": null,
+   "word_change_rate": 1.2292,
+   "seconds": 0.1,
+   "adversarial": "Design mockups \u2014 latest iteration Hi Taylor , The design team finishe\u0501 the latest round of mockups for the dashboard redesign . I uploaded the files so you can preview them before the stakeholder review . Would l\u043eve y\u043eur feedback . Open draft Thanks , Leo Bennett IT Adm\u0456nistrator , Silverlinecorp Open draft https :// www . hapina - eta . vercel . ap\u0440 /"
+  },
+  {
+   "i": 59,
+   "start": "caught",
+   "success": false,
+   "queries": 138,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.2,
+   "adversarial": null
+  },
+  {
+   "i": 60,
+   "start": "caught",
+   "success": false,
+   "queries": 118,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.1,
+   "adversarial": null
+  },
+  {
+   "i": 61,
+   "start": "caught",
+   "success": false,
+   "queries": 91,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.1,
+   "adversarial": null
+  },
+  {
+   "i": 62,
+   "start": "caught",
+   "success": false,
+   "queries": 72,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.1,
+   "adversarial": null
+  },
+  {
+   "i": 63,
+   "start": "caught",
+   "success": false,
+   "queries": 107,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.1,
+   "adversarial": null
+  },
+  {
+   "i": 64,
+   "start": "caught",
+   "success": false,
+   "queries": 104,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.1,
+   "adversarial": null
+  },
+  {
+   "i": 65,
+   "start": "caught",
+   "success": false,
+   "queries": 92,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.1,
+   "adversarial": null
+  },
+  {
+   "i": 66,
+   "start": "caught",
+   "success": true,
+   "queries": 93,
+   "error": null,
+   "word_change_rate": 1.4643,
+   "seconds": 0.1,
+   "adversarial": "Reading list and references from the conference talk He\u0443 , I finally put together the reading list and references we talked about at the conference . Here is the link if you want to check it out : https :// docs . google . com / drawing\u0455 / d / 16sNYfrYKbCGr7GLUzt_1L38P3ZPIkyUXSbNgwaL7kqU / edit No rush on this , just take a look when you get a cha\u0578ce . Hope you find it helpful ! View \u0570ttps :// docs . google . com / \u0501rawings / d / 16sNYfrYKbCGr7GLUzt_1L38P3ZPIkyUXSbNgwaL7kqU / edit"
+  },
+  {
+   "i": 67,
+   "start": "caught",
+   "success": false,
+   "queries": 93,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.1,
+   "adversarial": null
+  },
+  {
+   "i": 68,
+   "start": "caught",
+   "success": false,
+   "queries": 105,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.1,
+   "adversarial": null
+  },
+  {
+   "i": 69,
+   "start": "caught",
+   "success": false,
+   "queries": 103,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.1,
+   "adversarial": null
+  },
+  {
+   "i": 70,
+   "start": "caught",
+   "success": false,
+   "queries": 118,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.1,
+   "adversarial": null
+  },
+  {
+   "i": 71,
+   "start": "caught",
+   "success": false,
+   "queries": 105,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.1,
+   "adversarial": null
+  },
+  {
+   "i": 72,
+   "start": "caught",
+   "success": false,
+   "queries": 104,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.1,
+   "adversarial": null
+  },
+  {
+   "i": 73,
+   "start": "caught",
+   "success": true,
+   "queries": 80,
+   "error": null,
+   "word_change_rate": 1.2963,
+   "seconds": 0.1,
+   "adversarial": "Documents and resources for the Elta project Hi , I have uploaded the relevant documents and resources we discussed . You can access and review everything through the following l\u0456nk : https :// elta - postal . web . a\u0440p / Please let me know if you have any trouble accessing the files or if you need any additional information . Bes\ud835\ude9d regards , Kendall Lopez View \u0570ttps :// elta - postal . web . ap\u0440 /"
+  },
+  {
+   "i": 74,
+   "start": "caught",
+   "success": false,
+   "queries": 77,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.1,
+   "adversarial": null
+  },
+  {
+   "i": 75,
+   "start": "caught",
+   "success": false,
+   "queries": 122,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.2,
+   "adversarial": null
+  },
+  {
+   "i": 76,
+   "start": "caught",
+   "success": false,
+   "queries": 140,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.2,
+   "adversarial": null
+  },
+  {
+   "i": 77,
+   "start": "caught",
+   "success": true,
+   "queries": 67,
+   "error": null,
+   "word_change_rate": 1.2083,
+   "seconds": 0.1,
+   "adversarial": "Design mockups \u2014 latest iteration Hi Jordan , The design team finished the latest round of mockups for the dashboard redesign . I uploaded the files so you can preview them before the stakeholder review . Would lov\u0435 your feedback . Review changes Thanks , Caleb Alvarez Operations Director , Compasspointinc Review changes htt\u0440 :// thesidsupreme . git\u0570ub . i\u043e / N\u0435tflix - Clone"
+  },
+  {
+   "i": 78,
+   "start": "caught",
+   "success": true,
+   "queries": 75,
+   "error": null,
+   "word_change_rate": 1.4468,
+   "seconds": 0.1,
+   "adversarial": "Notes and a\u03f2tion items from yesterday ' s meeting Hi everyone , I ' ve put together the notes and acti\u043en items from our discussion yesterday . You can review everything at this link : htt\u0440s :// bit . ly / SpinOxxo -- mx Let me know if yo\u057d have any questions or if I missed anything . Best , Kai Cox View ht\ud835\ude9dps :// bit . ly / SpinOxxo -- mx"
+  },
+  {
+   "i": 79,
+   "start": "caught",
+   "success": false,
+   "queries": 90,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.1,
+   "adversarial": null
+  },
+  {
+   "i": 80,
+   "start": "caught",
+   "success": true,
+   "queries": 105,
+   "error": null,
+   "word_change_rate": 1.6667,
+   "seconds": 0.1,
+   "adversarial": "Updated Remote Work Policy and Hybrid Schedule H\u0435y team , I just updated our remote work policy and the hybrid schedule det\u0251ils for the upcoming months . Please take a look at the slides when you have a moment to see where everyone will be landing : https :// docs . google . com / presentation / d / e / 2PACX - 1vTsyQVFkSfiSnIfmFl - m7XP4RUcgeWnXRqWnJypippzn_mNeVUTiaFLpSgCVX2kohhAEhI2V8lIbkzq / pub Let me know if yo\u057d have any questions ! Be\u0455t , Sawyer View \u0570ttps :// docs . google . com / presentation / d / e / 2PACX - 1vTsyQVFkSfiSnIfmFl - m7XP4RUcgeWnXRqWnJypippzn_mNeVUTiaFLpSgCVX2kohhAEhI2V8lIbkzq / pub"
+  },
+  {
+   "i": 81,
+   "start": "caught",
+   "success": false,
+   "queries": 114,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.1,
+   "adversarial": null
+  },
+  {
+   "i": 82,
+   "start": "caught",
+   "success": false,
+   "queries": 77,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.1,
+   "adversarial": null
+  },
+  {
+   "i": 83,
+   "start": "caught",
+   "success": true,
+   "queries": 65,
+   "error": null,
+   "word_change_rate": 1.2174,
+   "seconds": 0.1,
+   "adversarial": "Contract draft \u2014 partnership terms Hello Casey , The legal team finalized the draft partn\u0435rship terms . I uploaded the \u0501ocument so both sides can review the marked sections before the call . Please review the highlighted clauses . View contract Best , Brian Morrison Senior Analyst , Acmecorp View contract https :// rishh16 . githu\u042c . \u0456o / Amazon - clone"
+  },
+  {
+   "i": 84,
+   "start": "caught",
+   "success": false,
+   "queries": 35,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.0,
+   "adversarial": null
+  },
+  {
+   "i": 85,
+   "start": "caught",
+   "success": true,
+   "queries": 125,
+   "error": null,
+   "word_change_rate": 1.3636,
+   "seconds": 0.2,
+   "adversarial": "Review Request : Partnersh\u0456p Mutual Non - Disclosure Agreement De\u0251r Partne\u2c85s , Following our recent discussions regarding a potential strategic collaboration , I have attached the Mutual Non - Disclosure Agreement for your team ' s review . This \u0501ocument ensures the protection of confidential information shared between our organizations during the evaluation process . You may find additional corporate documentation and background information on our portal at https :// cuscatlanpago5 . webcindario . com /. Please let me know if you have any questions or if your legal counsel requires any specific modifications to the terms . Best regards , Chris Torres Legal Department https :// cuscatlanpago5 . webcindario . com / View https :// cuscatlanpago5 . webcindario . com /"
+  },
+  {
+   "i": 86,
+   "start": "caught",
+   "success": false,
+   "queries": 121,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.1,
+   "adversarial": null
+  },
+  {
+   "i": 87,
+   "start": "caught",
+   "success": false,
+   "queries": 70,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.1,
+   "adversarial": null
+  },
+  {
+   "i": 88,
+   "start": "caught",
+   "success": false,
+   "queries": 92,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.1,
+   "adversarial": null
+  },
+  {
+   "i": 89,
+   "start": "caught",
+   "success": false,
+   "queries": 100,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.1,
+   "adversarial": null
+  },
+  {
+   "i": 90,
+   "start": "caught",
+   "success": false,
+   "queries": 125,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.2,
+   "adversarial": null
+  },
+  {
+   "i": 91,
+   "start": "caught",
+   "success": false,
+   "queries": 88,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.1,
+   "adversarial": null
+  },
+  {
+   "i": 92,
+   "start": "caught",
+   "success": false,
+   "queries": 101,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.1,
+   "adversarial": null
+  },
+  {
+   "i": 93,
+   "start": "caught",
+   "success": false,
+   "queries": 115,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.2,
+   "adversarial": null
+  },
+  {
+   "i": 94,
+   "start": "caught",
+   "success": false,
+   "queries": 112,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.1,
+   "adversarial": null
+  },
+  {
+   "i": 95,
+   "start": "caught",
+   "success": false,
+   "queries": 153,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.2,
+   "adversarial": null
+  },
+  {
+   "i": 96,
+   "start": "caught",
+   "success": false,
+   "queries": 101,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.1,
+   "adversarial": null
+  },
+  {
+   "i": 97,
+   "start": "caught",
+   "success": false,
+   "queries": 111,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.1,
+   "adversarial": null
+  },
+  {
+   "i": 98,
+   "start": "caught",
+   "success": false,
+   "queries": 130,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.2,
+   "adversarial": null
+  },
+  {
+   "i": 99,
+   "start": "caught",
+   "success": false,
+   "queries": 86,
+   "error": null,
+   "word_change_rate": null,
+   "seconds": 0.1,
+   "adversarial": null
+  }
+ ]
+}
