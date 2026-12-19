@@ -59,9 +59,12 @@ class TAEDVictim(oa.Classifier):
         t = self.normalize(text)
         if self.mode == "normalized":
             return self.s._classify_phishing_risk(t)["confidence"]
-        r = self.s.analyze_email(text)  # full pipeline (it strips zero-width itself)
-        p = r["confidence"] if r["prediction"] == "PHISHING" else 1 - r["confidence"]
-        return 1.0 if r["escalate"] else p
+        # full pipeline on normalized text: classifier + rule override + trust gate
+        r = self.s.analyze_email(t)
+        p = self.s._classify_phishing_risk(t)["confidence"]
+        if r["escalate"]:
+            return 1.0
+        return max(p, 0.51) if r["prediction"] == "PHISHING" else min(p, 0.49)
 
     def get_prob(self, input_):
         p = np.array([self._caught_prob(x) for x in input_])
