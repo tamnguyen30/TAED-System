@@ -23,6 +23,7 @@ git clone --depth 1 https://github.com/CyberGuardianAI/AgentSentry /tmp/agentsen
 uv cache clean agentdojo
 VIRTUAL_ENV=~/venvs/agent uv pip install -q --link-mode=copy --reinstall-package agentdojo 'agentdojo[transformers]==0.1.35'
 AP=$(ls -d ~/venvs/agent/lib/python3*/site-packages/agentdojo/agent_pipeline)
+grep -q TransformersBasedPIDetector "$AP/pi_detector.py" || { echo "AgentDojo still damaged: run  rm -rf ~/venvs/agent ~/.cache/uv  then setup again"; exit 1; }
 A=/tmp/agentsentry-$USER
 cp "$A/pi_detector.py" "$AP/agentsentry_pi_detector.py"
 cp "$A"/{agentsentry_profiles.py,agentsentry_integration.py,google_llm.py} "$AP"/
