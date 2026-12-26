@@ -19,10 +19,10 @@ VIRTUAL_ENV=~/venvs/agent uv pip install --link-mode=copy 'agentdojo[transformer
 echo "== AgentSentry into AgentDojo"
 rm -rf /tmp/agentsentry-$USER
 git clone --depth 1 https://github.com/CyberGuardianAI/AgentSentry /tmp/agentsentry-$USER
-AP=$(~/venvs/agent/bin/python -c "import importlib.util as u,os;print(os.path.join(u.find_spec('agentdojo').submodule_search_locations[0],'agent_pipeline'))")
-# Reinstall AgentDojo so its own pi_detector.py is intact, then add AgentSentry's under a separate name
-uv cache clean agentdojo -q 2>/dev/null || uv cache clean agentdojo
+# Reinstall AgentDojo first so its own pi_detector.py is intact (an earlier version of this script overwrote it)
+uv cache clean agentdojo
 VIRTUAL_ENV=~/venvs/agent uv pip install -q --link-mode=copy --reinstall-package agentdojo 'agentdojo[transformers]==0.1.35'
+AP=$(ls -d ~/venvs/agent/lib/python3*/site-packages/agentdojo/agent_pipeline)
 A=/tmp/agentsentry-$USER
 cp "$A/pi_detector.py" "$AP/agentsentry_pi_detector.py"
 cp "$A"/{agentsentry_profiles.py,agentsentry_integration.py,google_llm.py} "$AP"/
