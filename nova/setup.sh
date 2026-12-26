@@ -13,7 +13,7 @@ echo "== code"
 git -C ~/taed-system pull --ff-only
 
 echo "== Python env"
-uv venv --python 3.12 ~/venvs/agent
+[ -x ~/venvs/agent/bin/python ] || uv venv --python 3.12 ~/venvs/agent
 VIRTUAL_ENV=~/venvs/agent uv pip install 'agentdojo[transformers]==0.1.35' 'openai==3.46.0' pyyaml
 
 echo "== AgentSentry into AgentDojo"
@@ -25,7 +25,14 @@ cp /tmp/agentsentry-$USER/{pi_detector.py,agentsentry_profiles.py,agentsentry_in
 echo "== Ollama (user install, no root)"
 if [ ! -x ~/ollama/bin/ollama ]; then
   mkdir -p ~/ollama
-  curl -fL https://ollama.com/download/ollama-linux-amd64.tgz | tar -xz -C ~/ollama
+  curl -fL -o /tmp/ollama-$USER.tar.zst https://ollama.com/download/ollama-linux-amd64.tar.zst
+  if command -v zstd >/dev/null; then
+    tar --zstd -xf /tmp/ollama-$USER.tar.zst -C ~/ollama
+  else  # no zstd on the system: decompress with Python
+    VIRTUAL_ENV=~/venvs/agent uv pip install -q zstandard
+    ~/venvs/agent/bin/python -c "import zstandard,tarfile,os;tarfile.open(fileobj=zstandard.ZstdDecompressor().stream_reader(open('/tmp/ollama-'+os.environ['USER']+'.tar.zst','rb')),mode='r|').extractall(os.path.expanduser('~/ollama'))"
+  fi
+  rm -f /tmp/ollama-$USER.tar.zst
 fi
 ~/ollama/bin/ollama --version || true
 echo "SETUP DONE"
