@@ -32,8 +32,12 @@ jobs:
       - name: Install AgentSentry into AgentDojo (per its README)
         run: |
           git clone --depth 1 https://github.com/CyberGuardianAI/AgentSentry /tmp/agentsentry
-          AP=$(python -c "import agentdojo.agent_pipeline as a, os; print(os.path.dirname(a.__file__))")
-          cp /tmp/agentsentry/{pi_detector.py,agentsentry_profiles.py,agentsentry_integration.py,google_llm.py} "$AP"/ || true
+          AP=$(python -c "import importlib.util as u,os;print(os.path.join(u.find_spec('agentdojo').submodule_search_locations[0],'agent_pipeline'))")
+          # keep AgentDojo's own pi_detector.py; add AgentSentry's under a separate name
+          cp /tmp/agentsentry/pi_detector.py "$AP/agentsentry_pi_detector.py"
+          cp /tmp/agentsentry/{agentsentry_profiles.py,agentsentry_integration.py,google_llm.py} "$AP"/
+          sed -i 's/from \.pi_detector import/from .agentsentry_pi_detector import/; s/from pi_detector import/from agentsentry_pi_detector import/' "$AP/agentsentry_integration.py"
+          python -c "from agentdojo.agent_pipeline.agentsentry_integration import build_agentsentry"
       - name: Start local model server
         run: |
           docker run -d --name ollama --publish 127.0.0.1:11434:11434 -e OLLAMA_CONTEXT_LENGTH=16384 ollama/ollama:0.12.11@sha256:3d8a05e3432d50ea57594fabe971e46cc8fe963a0f9f8c40400bd56cd5388e47

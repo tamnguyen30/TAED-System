@@ -19,8 +19,14 @@ VIRTUAL_ENV=~/venvs/agent uv pip install 'agentdojo[transformers]==0.1.35' 'open
 echo "== AgentSentry into AgentDojo"
 rm -rf /tmp/agentsentry-$USER
 git clone --depth 1 https://github.com/CyberGuardianAI/AgentSentry /tmp/agentsentry-$USER
-AP=$(~/venvs/agent/bin/python -c "import agentdojo.agent_pipeline as a, os; print(os.path.dirname(a.__file__))")
-cp /tmp/agentsentry-$USER/{pi_detector.py,agentsentry_profiles.py,agentsentry_integration.py,google_llm.py} "$AP"/
+AP=$(~/venvs/agent/bin/python -c "import importlib.util as u,os;print(os.path.join(u.find_spec('agentdojo').submodule_search_locations[0],'agent_pipeline'))")
+# Reinstall AgentDojo so its own pi_detector.py is intact, then add AgentSentry's under a separate name
+VIRTUAL_ENV=~/venvs/agent uv pip install -q --reinstall-package agentdojo 'agentdojo[transformers]==0.1.35'
+A=/tmp/agentsentry-$USER
+cp "$A/pi_detector.py" "$AP/agentsentry_pi_detector.py"
+cp "$A"/{agentsentry_profiles.py,agentsentry_integration.py,google_llm.py} "$AP"/
+sed -i 's/from \.pi_detector import/from .agentsentry_pi_detector import/; s/from pi_detector import/from agentsentry_pi_detector import/' "$AP/agentsentry_integration.py"
+~/venvs/agent/bin/python -c "from agentdojo.agent_pipeline import PipelineConfig; from agentdojo.agent_pipeline.agentsentry_integration import build_agentsentry; print('AgentSentry import ok')"
 
 echo "== Ollama (user install, no root)"
 if [ ! -x ~/ollama/bin/ollama ]; then
