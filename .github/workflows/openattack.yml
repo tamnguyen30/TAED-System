@@ -19,7 +19,8 @@ jobs:
       fail-fast: false
       matrix:
         attacker: [DeepWordBug, TextBugger, PWWS]
-        victim: [model, normalized, full]
+        # model / normalized / full ran 2026-12 (results/openattack); this run adds the gate ablation
+        victim: [rules, full_conf]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5

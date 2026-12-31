@@ -35,6 +35,9 @@ from rebuild_benchmark import load  # noqa: E402
 ZW = re.compile("[\u200b\u200c\u200d\u2060\ufeff\u00ad]")
 
 
+CONF_GATE_THRESHOLD = 0.925645
+
+
 class BudgetExceeded(Exception):
     pass
 
@@ -59,10 +62,19 @@ class TAEDVictim(oa.Classifier):
         t = self.normalize(text)
         if self.mode == "normalized":
             return self.s._classify_phishing_risk(t)["confidence"]
-        # full pipeline on normalized text: classifier + rule override + trust gate
+        # full pipeline on normalized text: classifier + rule override + gate
         r = self.s.analyze_email(t)
         p = self.s._classify_phishing_risk(t)["confidence"]
-        if r["escalate"]:
+        if self.mode == "full_conf":
+            # same pipeline, but the Trust Gate is replaced by a confidence-only gate escalating the
+            # same share of clean validation email as the deployed gate (4.57%: C <= 0.925645;
+            # measured by scripts/gate_vs_confidence_normalized.py's calibration split)
+            esc = max(p, 1 - p) <= CONF_GATE_THRESHOLD
+        elif self.mode == "rules":
+            esc = False  # classifier + rule override, no gate
+        else:
+            esc = r["escalate"]
+        if esc:
             return 1.0
         return max(p, 0.51) if r["prediction"] == "PHISHING" else min(p, 0.49)
 
@@ -104,7 +116,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--pnc", required=True)
     ap.add_argument("--attacker", choices=list(ATTACKERS), required=True)
-    ap.add_argument("--victim", choices=["model", "normalized", "full"], required=True)
+    ap.add_argument("--victim", choices=["model", "normalized", "full", "rules", "full_conf"], required=True)
     ap.add_argument("--n", type=int, default=100, help="phishing emails attacked")
     ap.add_argument("--words", type=int, default=120, help="emails are cut to this many words")
     ap.add_argument("--budget", type=int, default=2000, help="max victim queries per email")
