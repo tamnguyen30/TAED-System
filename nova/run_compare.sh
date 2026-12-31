@@ -3,6 +3,8 @@
 #   tmux new -s compare 'bash ~/taed-system/nova/run_compare.sh qwen3:14b'
 MODEL=${1:-qwen3:14b}
 export LOCAL_LLM_PORT=11500
+# Everything in this job (model server AND benchmark, incl. the PI detector) stays on GPU 1.
+export CUDA_VISIBLE_DEVICES=1
 cd ~/taed-system && git pull --ff-only
 OUT=~/runs/compare-$(date +%m%d-%H%M)-${MODEL//:/_}; mkdir -p "$OUT"
 PY=~/venvs/agent/bin/python
