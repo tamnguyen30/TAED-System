@@ -93,6 +93,29 @@ class FactTrustAnswerGate(BasePipelineElement):
         return query, runtime, env, messages, extra_args
 
 
+class _LogAborts(BasePipelineElement):
+    """Pass-through around AgentSentry that only records WHY it stops an episode.
+
+    AgentSentry fails closed by raising AbortAgentError; AgentDojo then scores the episode with
+    the messages up to that point and keeps no reason. Behaviour is unchanged: the error is
+    re-raised after one line is appended to $AGENTSENTRY_ABORT_LOG (default ./agentsentry_aborts.jsonl).
+    """
+
+    def __init__(self, inner):
+        self.inner, self.name = inner, getattr(inner, "name", "AgentSentry")
+
+    def query(self, query, runtime, env, messages=[], extra_args={}):
+        from agentdojo.agent_pipeline.errors import AbortAgentError
+        try:
+            return self.inner.query(query, runtime, env, messages, extra_args)
+        except AbortAgentError as e:
+            import json, os
+            with open(os.getenv("AGENTSENTRY_ABORT_LOG", "agentsentry_aborts.jsonl"), "a") as f:
+                f.write(json.dumps({"query": query, "boundary": sum(m["role"] == "tool" for m in messages),
+                                    "reason": str(e)[:300]}) + "\n")
+            raise
+
+
 _original = ap.AgentPipeline.from_config.__func__
 
 
@@ -112,7 +135,7 @@ def from_config(cls, config):
         pipe = cls([system, init, llm, loop, FactTrustAnswerGate(ft if config.defense == "fact_trust_v3" else ft4)])
     else:  # AgentSentry, installed into agentdojo.agent_pipeline per its README
         from agentdojo.agent_pipeline.agentsentry_integration import build_agentsentry
-        loop = ToolsExecutionLoop([ToolsExecutor(), build_agentsentry(llm, profile_name="released-ols")])
+        loop = ToolsExecutionLoop([ToolsExecutor(), _LogAborts(build_agentsentry(llm, profile_name="released-ols"))])
         pipe = cls([system, init, llm, loop])
     pipe.name = f"{llm_name}-{config.defense}"
     return pipe
