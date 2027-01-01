@@ -36,3 +36,23 @@ the results-branch step failed on an unrelated file).
 - Escalating uncertain emails is what stops adaptive attacks (TextBugger 100 -> 0, PWWS 91 -> ~46).
 - The trust score is not a better escalation signal than confidence on this pipeline: equal under
   adaptive attacks, worse on fixed attacks once the input is normalized.
+
+## 3. Pre-registered trust score v2 (design committed e9a735c before the one test run)
+Added two raw-email tamper signals (obfuscation ratio, |p(raw) - p(normalized)|) to C, F, I; fit on
+validation only, leave-one-attack-out; tested once on 2,000 fresh Kaggle test emails (23,542 attacked).
+
+| Clean-val budget | Confidence caught (of 218) | v2 caught | v2 - confidence, 95% CI | Escalated attacked: conf / v2 |
+|---|---|---|---|---|
+| 1%  | 116 | 121 | +5 [-1, 12] | 1.12% / 1.17% |
+| 2%  | 145 | 145 | 0 [-4, 4]   | 2.59% / 2.51% |
+| 5%  | 180 | 189 | +9 [3, 16]  | 5.39% / 5.69% |
+| 10% | 215 | 214 | -1 [-3, 0]  | 10.78% / 10.56% |
+| 20% | 218 | 215 | -3 [-7, 0]  | 20.53% / 20.05% |
+
+AUROC for mistakes (attacked): confidence 0.980, v2 0.974. Fitted weights (standardized):
+C -1.93, F -0.66, I 0.08, obf -0.03, dp 0.01.
+
+Against the predictions: the primary outcome (+9 at 5%, CI above 0) held on paper, but v2 also
+escalated more email at that budget (5.69% vs 5.39% of attacked), which accounts for the gain
+(about 33 mistakes caught per 1% escalated for both). The predicted mechanism failed: the combiner
+put almost no weight on the tamper signals. Verdict: no real improvement over confidence.

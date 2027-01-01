@@ -1,0 +1,217 @@
+{
+ "design_sha": "bd1d32f7395d6d76",
+ "n_val": 10104,
+ "n_test": 25542,
+ "n_test_attacked": 23542,
+ "mistakes": {
+  "clean": 17,
+  "attacked": 218
+ },
+ "weights_all": {
+  "C": -1.925,
+  "F": -0.658,
+  "I": 0.079,
+  "obf": -0.028,
+  "dp": 0.013
+ },
+ "auroc_mistakes_attacked": {
+  "confidence": 0.98,
+  "trust_v2_loao": 0.9739
+ },
+ "budgets": {
+  "1%": {
+   "confidence": {
+    "caught_attacked": 116,
+    "caught_clean": 10,
+    "escalated_clean": 0.008,
+    "escalated_attacked": 0.0112,
+    "correct_attacked_escalated": 0.0063
+   },
+   "trust_v2_loao": {
+    "caught_attacked": 121,
+    "caught_clean": 11,
+    "escalated_clean": 0.009,
+    "escalated_attacked": 0.0117,
+    "correct_attacked_escalated": 0.0066
+   },
+   "trust_v2_all": {
+    "caught_attacked": 125,
+    "caught_clean": 11,
+    "escalated_clean": 0.009,
+    "escalated_attacked": 0.0119,
+    "correct_attacked_escalated": 0.0065
+   },
+   "loao_minus_confidence": {
+    "diff": 5,
+    "ci95": [
+     -1,
+     12
+    ]
+   }
+  },
+  "2%": {
+   "confidence": {
+    "caught_attacked": 145,
+    "caught_clean": 11,
+    "escalated_clean": 0.022,
+    "escalated_attacked": 0.0259,
+    "correct_attacked_escalated": 0.0197
+   },
+   "trust_v2_loao": {
+    "caught_attacked": 145,
+    "caught_clean": 11,
+    "escalated_clean": 0.0215,
+    "escalated_attacked": 0.0251,
+    "correct_attacked_escalated": 0.0189
+   },
+   "trust_v2_all": {
+    "caught_attacked": 145,
+    "caught_clean": 11,
+    "escalated_clean": 0.0215,
+    "escalated_attacked": 0.0253,
+    "correct_attacked_escalated": 0.0191
+   },
+   "loao_minus_confidence": {
+    "diff": 0,
+    "ci95": [
+     -4,
+     4
+    ]
+   }
+  },
+  "5%": {
+   "confidence": {
+    "caught_attacked": 180,
+    "caught_clean": 13,
+    "escalated_clean": 0.042,
+    "escalated_attacked": 0.0539,
+    "correct_attacked_escalated": 0.0463
+   },
+   "trust_v2_loao": {
+    "caught_attacked": 189,
+    "caught_clean": 15,
+    "escalated_clean": 0.0455,
+    "escalated_attacked": 0.0569,
+    "correct_attacked_escalated": 0.0488
+   },
+   "trust_v2_all": {
+    "caught_attacked": 188,
+    "caught_clean": 15,
+    "escalated_clean": 0.0455,
+    "escalated_attacked": 0.0565,
+    "correct_attacked_escalated": 0.0485
+   },
+   "loao_minus_confidence": {
+    "diff": 9,
+    "ci95": [
+     3,
+     16
+    ]
+   }
+  },
+  "10%": {
+   "confidence": {
+    "caught_attacked": 215,
+    "caught_clean": 17,
+    "escalated_clean": 0.0915,
+    "escalated_attacked": 0.1078,
+    "correct_attacked_escalated": 0.0987
+   },
+   "trust_v2_loao": {
+    "caught_attacked": 214,
+    "caught_clean": 17,
+    "escalated_clean": 0.0895,
+    "escalated_attacked": 0.1056,
+    "correct_attacked_escalated": 0.0965
+   },
+   "trust_v2_all": {
+    "caught_attacked": 215,
+    "caught_clean": 17,
+    "escalated_clean": 0.0895,
+    "escalated_attacked": 0.1034,
+    "correct_attacked_escalated": 0.0943
+   },
+   "loao_minus_confidence": {
+    "diff": -1,
+    "ci95": [
+     -3,
+     0
+    ]
+   }
+  },
+  "20%": {
+   "confidence": {
+    "caught_attacked": 218,
+    "caught_clean": 17,
+    "escalated_clean": 0.18,
+    "escalated_attacked": 0.2053,
+    "correct_attacked_escalated": 0.196
+   },
+   "trust_v2_loao": {
+    "caught_attacked": 215,
+    "caught_clean": 17,
+    "escalated_clean": 0.199,
+    "escalated_attacked": 0.2005,
+    "correct_attacked_escalated": 0.1914
+   },
+   "trust_v2_all": {
+    "caught_attacked": 215,
+    "caught_clean": 17,
+    "escalated_clean": 0.199,
+    "escalated_attacked": 0.1893,
+    "correct_attacked_escalated": 0.1801
+   },
+   "loao_minus_confidence": {
+    "diff": -3,
+    "ci95": [
+     -7,
+     0
+    ]
+   }
+  }
+ },
+ "per_attack_5pct": {
+  "homoglyph": {
+   "mistakes": 43,
+   "confidence": 34,
+   "trust_v2_loao": 34,
+   "trust_v2_all": 39
+  },
+  "leetspeak": {
+   "mistakes": 48,
+   "confidence": 40,
+   "trust_v2_loao": 45,
+   "trust_v2_all": 44
+  },
+  "zero_width": {
+   "mistakes": 51,
+   "confidence": 39,
+   "trust_v2_loao": 45,
+   "trust_v2_all": 39
+  },
+  "fake_domain": {
+   "mistakes": 4,
+   "confidence": 3,
+   "trust_v2_loao": 3,
+   "trust_v2_all": 3
+  },
+  "url_shorten": {
+   "mistakes": 7,
+   "confidence": 7,
+   "trust_v2_loao": 7,
+   "trust_v2_all": 7
+  },
+  "prompt_injection": {
+   "mistakes": 17,
+   "confidence": 13,
+   "trust_v2_loao": 13,
+   "trust_v2_all": 13
+  },
+  "noise_insertion": {
+   "mistakes": 48,
+   "confidence": 44,
+   "trust_v2_loao": 42,
+   "trust_v2_all": 43
+  }
+ }
+}
